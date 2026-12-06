@@ -1,0 +1,202 @@
+[
+  {
+    "id": "l-n2-01",
+    "level": 2,
+    "type": "task",
+    "title_vi": "Lịch công tác thay đổi",
+    "situation": "会社で男の人と女の人が話しています。",
+    "q": "女の人はこのあとまず何をしますか。",
+    "lines": [
+      {"s": "M", "jp": "木村さん、来週の大阪出張の件なんだけど、先方から連絡があって、打ち合わせが一日早くなったんだ。"},
+      {"s": "F", "jp": "水曜日になったということですね。では、新幹線とホテルの予約を変更しなければなりませんね。"},
+      {"s": "M", "jp": "うん。ただ、ホテルは会社が契約しているところだから、総務に頼めば変えてもらえるよ。"},
+      {"s": "F", "jp": "わかりました。では、新幹線のほうは私が変更しておきます。"},
+      {"s": "M", "jp": "それと、打ち合わせで使う見積書なんだけど、先方が新しい条件で出し直してほしいそうなんだ。"},
+      {"s": "F", "jp": "そうですか。それはいつまでに必要ですか。"},
+      {"s": "M", "jp": "出発前に部長に確認してもらわないといけないから、何よりも先にそれをお願いできるかな。乗り物の手配は後でいいから。"},
+      {"s": "F", "jp": "かしこまりました。すぐに取りかかります。"}
+    ],
+    "options": ["新幹線の予約を変更する", "総務にホテルの変更を頼む", "新しい条件で見積書を作る", "部長に出張の日程を伝える"],
+    "answer": 2,
+    "explain": "Người nam nhờ làm lại bảng báo giá \"trước hết mọi việc\" vì cần trưởng phòng duyệt trước khi đi, việc đặt vé để sau. Bẫy: đổi vé Shinkansen là việc cô định làm lúc đầu; khách sạn thì nhờ phòng tổng vụ.",
+    "translation": "Nam: Chị Kimura, về chuyến công tác Osaka tuần sau, phía đối tác vừa liên lạc, buổi họp được dời lên sớm một ngày.\nNữ: Tức là thành thứ Tư phải không ạ. Vậy phải đổi vé Shinkansen và đặt phòng khách sạn nhỉ.\nNam: Ừ. Nhưng khách sạn là chỗ công ty có hợp đồng, nhờ phòng tổng vụ là họ đổi cho.\nNữ: Tôi hiểu rồi. Vậy phần Shinkansen tôi sẽ đổi.\nNam: Còn nữa, bảng báo giá dùng trong buổi họp, phía đối tác muốn mình làm lại theo điều kiện mới.\nNữ: Vậy ạ. Cái đó cần trước khi nào ạ?\nNam: Trước khi đi phải để trưởng phòng duyệt, nên chị làm cái đó trước tiên giúp tôi được không? Việc đặt phương tiện để sau cũng được.\nNữ: Vâng ạ. Tôi bắt tay vào làm ngay."
+  },
+  {
+    "id": "l-n2-02",
+    "level": 2,
+    "type": "task",
+    "title_vi": "Đổi địa điểm tiệc chào mừng",
+    "situation": "男の人と女の人が電話で話しています。",
+    "q": "男の人はこのあと何をしますか。",
+    "lines": [
+      {"s": "F", "jp": "もしもし、森さん？来月の新人歓迎会の会場の件なんですけど、予約していたレストランから、改装工事でその日は営業できないと連絡が来たんです。"},
+      {"s": "M", "jp": "えっ、それは困りましたね。ほかの店を探さないと。"},
+      {"s": "F", "jp": "ええ。駅の近くのホテルの宴会場も考えたんですが、予算を大きく超えてしまうので。"},
+      {"s": "M", "jp": "じゃあ、去年使った居酒屋はどうですか。あそこなら人数も入りますし。"},
+      {"s": "F", "jp": "実はもう問い合わせてみて、その日はあいているそうなんです。ただ、正式に予約する前に、参加者に場所が変わることを知らせておいたほうがいいかと思って。"},
+      {"s": "M", "jp": "そうですね。じゃあ、僕から全員にメールで連絡しておきます。"},
+      {"s": "F", "jp": "お願いします。予約は私のほうでしておきますので。"}
+    ],
+    "options": ["参加者に場所の変更を知らせる", "居酒屋を正式に予約する", "ホテルの宴会場を予約する", "居酒屋が空いているか問い合わせる"],
+    "answer": 0,
+    "explain": "Người nam nhận gửi email báo cho tất cả người tham gia về việc đổi địa điểm. Bẫy: đặt chính thức quán nhậu là việc của người nữ; hỏi chỗ trống thì cô đã làm rồi; phòng tiệc khách sạn vượt ngân sách.",
+    "translation": "Nữ: A lô, anh Mori à? Về địa điểm tiệc chào mừng nhân viên mới tháng sau, nhà hàng mình đã đặt vừa báo là hôm đó họ sửa chữa nên không mở cửa.\nNam: Hả, vậy thì gay rồi. Phải tìm quán khác thôi.\nNữ: Vâng. Tôi cũng tính đến phòng tiệc của khách sạn gần ga, nhưng vượt ngân sách quá nhiều.\nNam: Vậy quán nhậu năm ngoái mình dùng thì sao? Chỗ đó đủ chỗ cho chừng ấy người.\nNữ: Thật ra tôi đã hỏi thử rồi, hôm đó họ còn trống. Có điều trước khi đặt chính thức, tôi nghĩ nên báo cho người tham gia biết là đổi địa điểm.\nNam: Đúng vậy. Thế để tôi gửi email báo cho tất cả mọi người.\nNữ: Nhờ anh nhé. Việc đặt chỗ để tôi lo."
+  },
+  {
+    "id": "l-n2-03",
+    "level": 2,
+    "type": "point",
+    "title_vi": "Từ chối chuyển công tác",
+    "situation": "会社で男の人と女の人が話しています。",
+    "q": "女の人はどうして海外支社への異動を断りましたか。",
+    "lines": [
+      {"s": "M", "jp": "聞いたよ。シンガポール支社への異動の話、断ったんだって？もったいない気がするけど。"},
+      {"s": "F", "jp": "ええ、自分でもずいぶん迷ったんです。"},
+      {"s": "M", "jp": "家族のことが心配だったとか？"},
+      {"s": "F", "jp": "家族はむしろ、行ってきなさいと言ってくれたんです。言葉も、現地では英語ができれば十分だそうですし。"},
+      {"s": "M", "jp": "じゃあ、どうして。"},
+      {"s": "F", "jp": "今担当しているプロジェクトが、来年の春に完成する予定なんです。立ち上げから関わってきたので、どうしても最後まで自分の手でやり遂げたくて。"},
+      {"s": "M", "jp": "なるほどね。また機会はあるよ。"},
+      {"s": "F", "jp": "ええ、部長も次の募集のときには声をかけるとおっしゃってくださいました。"}
+    ],
+    "options": ["家族に反対されたから", "語学に自信がなかったから", "部長に止められたから", "今のプロジェクトを最後まで担当したいから"],
+    "answer": 3,
+    "explain": "Cô muốn tự tay hoàn thành dự án mình theo từ đầu, dự kiến xong mùa xuân năm sau. Bẫy: gia đình lại ủng hộ cô đi; tiếng Anh là đủ; trưởng phòng không ngăn mà còn hứa lần sau sẽ gọi cô.",
+    "translation": "Nam: Tôi nghe rồi. Chị từ chối vụ chuyển sang chi nhánh Singapore à? Tôi thấy hơi tiếc.\nNữ: Vâng, chính tôi cũng đắn đo mãi.\nNam: Chị lo chuyện gia đình à?\nNữ: Gia đình thì ngược lại, còn bảo tôi cứ đi đi. Ngôn ngữ thì nghe nói ở đó biết tiếng Anh là đủ.\nNam: Vậy thì sao?\nNữ: Dự án tôi đang phụ trách dự kiến sẽ hoàn thành vào mùa xuân năm sau. Tôi tham gia từ lúc khởi động nên dù thế nào cũng muốn tự tay làm đến cùng.\nNam: Ra vậy. Rồi sẽ còn cơ hội mà.\nNữ: Vâng, trưởng phòng cũng nói lần tuyển sau sẽ gọi tôi."
+  },
+  {
+    "id": "l-n2-04",
+    "level": 2,
+    "type": "point",
+    "title_vi": "Sản phẩm bán chậm",
+    "situation": "男の人と女の人が新しい商品について話しています。",
+    "q": "男の人は、売り上げが伸びないいちばんの原因は何だと言っていますか。",
+    "lines": [
+      {"s": "F", "jp": "新しい掃除機、評判はいいのに、売り上げがなかなか伸びませんね。"},
+      {"s": "M", "jp": "うん。値段が高すぎるんじゃないかという意見も出てるけど、僕はそうは思わないんだ。"},
+      {"s": "F", "jp": "確かに、同じような機能のほかの会社の製品と比べても、それほど変わりませんよね。"},
+      {"s": "M", "jp": "問題は、店頭でこの商品の良さが伝わっていないことだと思う。音が静かなのが一番の特長なのに、店の中はうるさいから、試してもその違いがわからないんだよ。"},
+      {"s": "F", "jp": "なるほど。デザインについてはどうですか。若い人には地味だという声もありますが。"},
+      {"s": "M", "jp": "それも多少はあるかもしれないけど、大きな問題じゃないと思うよ。"},
+      {"s": "F", "jp": "では、売り場での見せ方を工夫する必要がありますね。"}
+    ],
+    "options": ["値段が高すぎること", "商品の良さが店で伝わらないこと", "デザインが地味なこと", "ほかの会社の製品より機能が少ないこと"],
+    "answer": 1,
+    "explain": "Theo người nam, ưu điểm chạy êm không truyền tải được ở cửa hàng vì trong tiệm ồn. Bẫy: giá cao thì anh không đồng tình; thiết kế đơn điệu chỉ là vấn đề nhỏ; chức năng ngang hàng đối thủ.",
+    "translation": "Nữ: Máy hút bụi mới được đánh giá tốt mà doanh số mãi không tăng nhỉ.\nNam: Ừ. Có ý kiến cho rằng giá đắt quá, nhưng tôi không nghĩ vậy.\nNữ: Đúng là so với sản phẩm cùng chức năng của công ty khác thì cũng không chênh mấy.\nNam: Tôi nghĩ vấn đề là ở cửa hàng, ưu điểm của sản phẩm này không truyền tải được. Điểm mạnh nhất là chạy êm, nhưng trong tiệm ồn nên thử cũng không nhận ra khác biệt.\nNữ: Ra vậy. Còn thiết kế thì sao ạ? Cũng có ý kiến là với người trẻ thì hơi đơn điệu.\nNam: Cái đó có lẽ cũng có phần nào, nhưng tôi nghĩ không phải vấn đề lớn.\nNữ: Vậy thì cần cải tiến cách trưng bày ở quầy bán nhỉ."
+  },
+  {
+    "id": "l-n2-05",
+    "level": 2,
+    "type": "response",
+    "title_vi": "Xin lùi hạn gửi kế hoạch",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "F", "jp": "部長、本日中に企画書をお送りする予定でしたが、明日の午前中でもよろしいでしょうか。"}
+    ],
+    "options": ["うん、今日中に送っておいたよ。", "ああ、昼までに届くなら構わないよ。", "いや、明日の午前中にもう届いたよ。"],
+    "answer": 1,
+    "explain": "Cấp dưới xin lùi hạn đến sáng mai; trưởng phòng đồng ý \"nếu tới trước trưa thì được\". (1) nhầm người gửi; (3) \"sáng mai đã tới rồi\" sai thì.",
+    "translation": "Nữ: Thưa trưởng phòng, tôi định gửi bản kế hoạch trong hôm nay, nhưng sáng mai có được không ạ?\n(1) Ừ, tôi đã gửi trong hôm nay rồi.\n(2) À, nếu tới trước trưa thì không sao.\n(3) Không, sáng mai đã tới rồi."
+  },
+  {
+    "id": "l-n2-06",
+    "level": 2,
+    "type": "response",
+    "title_vi": "Hỏi tiến độ việc đã nhờ",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "M", "jp": "先日お願いした件、その後いかがでしょうか。"}
+    ],
+    "options": ["ええ、お願いしてよかったです。", "いえいえ、どういたしまして。", "申し訳ありません、もう少しお時間をいただけますか。"],
+    "answer": 2,
+    "explain": "Bị hỏi tiến độ việc được nhờ, đáp xin thêm thời gian là tự nhiên. (1) là lời của người đã nhờ; (2) là câu đáp lời cảm ơn, lạc ngữ cảnh.",
+    "translation": "Nam: Việc tôi nhờ hôm trước, sau đó thế nào rồi ạ?\n(1) Vâng, nhờ anh thật là đúng.\n(2) Không có gì đâu ạ.\n(3) Thành thật xin lỗi, anh có thể cho tôi thêm chút thời gian không ạ?"
+  },
+  {
+    "id": "l-n2-07",
+    "level": 2,
+    "type": "gist",
+    "title_vi": "Đánh giá làm việc từ xa",
+    "situation": "テレビで経済の専門家が話しています。",
+    "q": "専門家が最も言いたいことは何ですか。",
+    "lines": [
+      {"s": "M", "jp": "在宅勤務が広がってから、社員がきちんと働いているか不安だという経営者の声をよく耳にします。"},
+      {"s": "M", "jp": "そのため、パソコンの操作記録を細かく確認する会社も出てきました。"},
+      {"s": "M", "jp": "しかし、働いている時間を管理することにこだわっていては、在宅勤務の利点は生かせません。"},
+      {"s": "M", "jp": "通勤時間がなくなり、自分に合った時間帯に集中できるのが在宅勤務の強みだからです。"},
+      {"s": "M", "jp": "これからの企業に求められるのは、何時間働いたかではなく、どのような成果を上げたかで社員を評価する仕組みづくりだと言えるでしょう。"}
+    ],
+    "options": ["在宅勤務では社員の操作記録を確認すべきだ", "在宅勤務によって通勤時間がなくなった", "経営者は社員を信頼していない", "社員を労働時間ではなく成果で評価すべきだ"],
+    "answer": 3,
+    "explain": "Kết luận: doanh nghiệp cần đánh giá nhân viên bằng kết quả chứ không bằng số giờ làm. Bẫy: kiểm tra nhật ký thao tác là cách làm bị phê phán; bỏ được thời gian đi lại là chi tiết đúng nhưng chỉ là luận cứ; nỗi lo của giới quản lý chỉ là bối cảnh mở đầu.",
+    "translation": "Nam: Từ khi làm việc tại nhà lan rộng, tôi thường nghe các nhà quản lý lo lắng không biết nhân viên có làm việc nghiêm túc không.\nNam: Vì thế, đã xuất hiện cả những công ty kiểm tra chi tiết nhật ký thao tác máy tính.\nNam: Tuy nhiên, nếu cứ khư khư quản lý thời gian làm việc thì không thể phát huy ưu điểm của làm việc tại nhà.\nNam: Bởi thế mạnh của nó là không mất thời gian đi lại và có thể tập trung vào khung giờ phù hợp với bản thân.\nNam: Có thể nói điều doanh nghiệp cần từ nay là xây dựng cơ chế đánh giá nhân viên không phải bằng làm bao nhiêu giờ mà bằng đạt được thành quả gì."
+  },
+  {
+    "id": "l-n2-08",
+    "level": 2,
+    "type": "gist",
+    "title_vi": "Cách đọc biểu đồ",
+    "situation": "大学の授業で先生が話しています。",
+    "q": "先生が最も伝えたいことは何ですか。",
+    "lines": [
+      {"s": "F", "jp": "今日はグラフの読み方についてお話しします。"},
+      {"s": "F", "jp": "こちらの二つのグラフを見てください。左は売り上げが急激に伸びているように見え、右はほとんど変化がないように見えますね。"},
+      {"s": "F", "jp": "ところが、実はどちらもまったく同じ数字をもとに作られています。"},
+      {"s": "F", "jp": "違うのは縦軸の目盛りの取り方だけなんです。"},
+      {"s": "F", "jp": "新聞や広告でグラフを見るときは、受ける印象に流されず、目盛りや数字そのものを確かめる習慣をつけてください。"}
+    ],
+    "options": ["売り上げは急激に伸びている", "グラフは印象だけで判断せず、目盛りや数字を確かめるべきだ", "新聞のグラフには間違いが多い", "縦軸より横軸のほうが重要だ"],
+    "answer": 1,
+    "explain": "Thông điệp ở câu cuối: đừng để ấn tượng dẫn dắt mà phải kiểm tra vạch chia và con số. Bẫy: \"doanh thu tăng vọt\" chỉ là ấn tượng sai từ một biểu đồ; báo chí chỉ được nêu làm ví dụ, không nói là hay sai; trục ngang không được bàn.",
+    "translation": "Nữ: Hôm nay tôi sẽ nói về cách đọc biểu đồ.\nNữ: Các em hãy nhìn hai biểu đồ này. Bên trái trông như doanh thu tăng vọt, bên phải trông như hầu như không thay đổi, đúng không?\nNữ: Thế nhưng thật ra cả hai đều được vẽ từ cùng một bộ số liệu.\nNữ: Khác nhau chỉ ở cách chia vạch trên trục tung.\nNữ: Khi xem biểu đồ trên báo hay quảng cáo, đừng để ấn tượng cuốn đi, hãy tập thói quen kiểm tra chính vạch chia và con số."
+  },
+  {
+    "id": "l-n2-09",
+    "level": 2,
+    "type": "gist",
+    "title_vi": "Chế độ chỗ ngồi tự do",
+    "situation": "会社で男の人と女の人が話しています。",
+    "q": "女の人は新しい制度についてどう考えていますか。",
+    "lines": [
+      {"s": "M", "jp": "来月から、席を自由に選べるようになるらしいね。"},
+      {"s": "F", "jp": "ええ。部署を越えて交流が生まれるのはいいことだと思います。ただ、毎朝席を探すのは手間ですし、書類を置いておく場所もなくなるんですよね。"},
+      {"s": "M", "jp": "たしかに、慣れるまでは大変そうだね。"},
+      {"s": "F", "jp": "それに、急ぎの用があるときに、相手がどこにいるかわからないと困ります。せめて部署ごとに使う場所の範囲を決めるなど、工夫が必要だと思います。"},
+      {"s": "M", "jp": "なるほど。"},
+      {"s": "F", "jp": "制度そのものに反対というわけではないんです。このまま始めるのは早すぎると言いたいんです。"}
+    ],
+    "options": ["制度には賛成だが、今のままでは問題があるので工夫が必要だ", "部署を越えた交流が増えるので、すぐに始めるべきだ", "書類を置く場所がなくなるので、制度に反対だ", "席を探すのは手間なので、自分の席がほしい"],
+    "answer": 0,
+    "explain": "Cô ấy không phản đối chế độ nhưng cho rằng cần cải tiến (ví dụ phân khu theo phòng ban) trước khi áp dụng. Bẫy: giao lưu là điểm cô khen nhưng cô không muốn bắt đầu ngay; chỗ để tài liệu và việc tìm chỗ là những bất tiện cô nêu, nhưng cô nói rõ \"không phản đối\".",
+    "translation": "Nam: Nghe nói từ tháng sau sẽ được tự do chọn chỗ ngồi nhỉ.\nNữ: Vâng. Tôi nghĩ việc nảy sinh giao lưu giữa các phòng ban là điều tốt. Có điều sáng nào cũng phải tìm chỗ thì mất công, lại không còn chỗ để tài liệu nữa.\nNam: Đúng là trước khi quen thì sẽ vất vả nhỉ.\nNữ: Hơn nữa, khi có việc gấp mà không biết người kia ngồi đâu thì rắc rối. Tôi nghĩ ít nhất cần cải tiến, như quy định phạm vi chỗ ngồi cho từng phòng ban.\nNam: Ra vậy.\nNữ: Tôi không phải phản đối bản thân chế độ. Tôi muốn nói là bắt đầu như hiện nay thì quá sớm."
+  },
+  {
+    "id": "l-n2-10",
+    "level": 2,
+    "type": "utter",
+    "title_vi": "Báo tên ở quầy lễ tân",
+    "situation": "取引先の会社を訪問しました。受付で、自分が来たことを伝えます。何と言いますか。",
+    "q": "",
+    "lines": [],
+    "options": ["山田部長をお呼びになってもよろしいですか。", "山田部長がお待ちしておりますか。", "三時にお約束をいただいております、さくら商事の林と申します。"],
+    "answer": 2,
+    "explain": "Ở quầy lễ tân, cách tự nhiên là báo có hẹn và xưng tên công ty, tên mình bằng khiêm nhường ngữ. Câu đầu dùng tôn kính ngữ cho hành động của chính mình; câu thứ hai dùng khiêm nhường ngữ cho hành động của trưởng phòng bên đối tác, sai kính ngữ.",
+    "translation": "Bạn đến thăm công ty đối tác. Ở quầy lễ tân, bạn báo mình đã đến. Bạn nói gì?\n(1) Tôi gọi trưởng phòng Yamada có được không ạ? (dùng sai tôn kính ngữ)\n(2) Trưởng phòng Yamada đang chờ phải không ạ? (dùng sai khiêm nhường ngữ)\n(3) Tôi là Hayashi của công ty Sakura, đã có hẹn lúc ba giờ ạ."
+  },
+  {
+    "id": "l-n2-11",
+    "level": 2,
+    "type": "utter",
+    "title_vi": "Nhờ sếp xem tài liệu",
+    "situation": "忙しそうな上司に、書類を確認してほしいです。何と言いますか。",
+    "q": "",
+    "lines": [],
+    "options": ["お忙しいところすみません、こちらの書類にお目通しいただけないでしょうか。", "お忙しいところすみません、こちらの書類を拝見していただけますか。", "お忙しいところすみません、こちらの書類をご覧になってさしあげます。"],
+    "answer": 0,
+    "explain": "「お目通しいただけないでしょうか」 là cách nhờ cấp trên xem qua một cách lịch sự. 「拝見」 là khiêm nhường ngữ, không dùng cho hành động của sếp; 「さしあげます」 là mình làm cho người khác, sai vai.",
+    "translation": "Bạn muốn nhờ cấp trên đang bận kiểm tra tài liệu. Bạn nói gì?\n(1) Xin lỗi đã làm phiền lúc anh bận, anh có thể xem qua giúp em tài liệu này được không ạ?\n(2) Xin lỗi lúc anh bận, anh 「拝見」 tài liệu này giúp em được không? (sai kính ngữ)\n(3) Xin lỗi lúc anh bận, em sẽ cho anh xem tài liệu này. (sai vai)"
+  }
+]

@@ -1,0 +1,1546 @@
+[
+ {
+  "id": "r-n5-1",
+  "level": 5,
+  "title": "としょかんのおしらせ",
+  "title_vi": "Thông báo của thư viện",
+  "text": "みなさんへ\n来週の月曜日から水曜日まで、としょかんは休みです。木曜日の朝九時から、またあきます。本をかえしたい人は、入り口の前のはこに入れてください。木曜日から、新しい本が二百さつ来ます。ぜひ来てください。\nさくら町としょかん",
+  "translation": "Gửi mọi người,\nTừ thứ Hai đến thứ Tư tuần sau, thư viện nghỉ. Từ 9 giờ sáng thứ Năm, thư viện sẽ mở cửa lại. Ai muốn trả sách thì hãy bỏ vào thùng ở trước lối vào. Từ thứ Năm sẽ có 200 cuốn sách mới. Mọi người nhất định hãy đến nhé.\nThư viện phố Sakura",
+  "questions": [
+   {
+    "q": "としょかんは、いつからまたあきますか。",
+    "options": [
+     "月曜日の朝",
+     "水曜日の朝",
+     "木曜日の朝",
+     "金曜日の朝"
+    ],
+    "answer": 2,
+    "explain": "Thông báo ghi 「木曜日の朝九時から、またあきます」 – mở lại từ 9 giờ sáng thứ Năm."
+   },
+   {
+    "q": "本をかえしたい人は、どうしますか。",
+    "options": [
+     "木曜日まで待ちます",
+     "入り口の前のはこに入れます",
+     "としょかんに電話します",
+     "先生にわたします"
+    ],
+    "answer": 1,
+    "explain": "「入り口の前のはこに入れてください」 – hãy bỏ sách vào thùng trước lối vào."
+   }
+  ]
+ },
+ {
+  "id": "r-n5-2",
+  "level": 5,
+  "title": "日曜日のやくそく",
+  "title_vi": "Hẹn ngày Chủ nhật",
+  "text": "マリアさん\nこんにちは。日曜日にいっしょにえいがを見ませんか。えいがは午後二時からです。一時半に駅の東口で会いましょう。えいがのあとで、駅の近くのきっさてんでコーヒーを飲みたいです。へんじをください。\n田中",
+  "translation": "Chị Maria,\nXin chào. Chủ nhật này chúng ta cùng đi xem phim nhé? Phim bắt đầu từ 2 giờ chiều. Hãy gặp nhau lúc 1 giờ rưỡi ở cửa Đông của nhà ga. Sau khi xem phim, tôi muốn uống cà phê ở quán gần ga. Chị trả lời cho tôi nhé.\nTanaka",
+  "questions": [
+   {
+    "q": "二人は何時に会いますか。",
+    "options": [
+     "一時",
+     "一時半",
+     "二時",
+     "二時半"
+    ],
+    "answer": 1,
+    "explain": "「一時半に駅の東口で会いましょう」 – gặp lúc 1 giờ rưỡi. 2 giờ là giờ phim bắt đầu."
+   },
+   {
+    "q": "えいがのあとで、何をしますか。",
+    "options": [
+     "ごはんを食べます",
+     "買い物をします",
+     "コーヒーを飲みます",
+     "うちに帰ります"
+    ],
+    "answer": 2,
+    "explain": "「えいがのあとで…コーヒーを飲みたいです」 – sau phim muốn uống cà phê."
+   }
+  ]
+ },
+ {
+  "id": "r-n5-3",
+  "level": 5,
+  "title": "わたしの日曜日",
+  "title_vi": "Ngày Chủ nhật của tôi",
+  "text": "きのうは日曜日でした。朝七時に起きて、こうえんをさんぽしました。天気がよくて、とても気持ちがよかったです。昼ごはんは、友だちとレストランでカレーを食べました。午後はうちで本を読みました。夜は少しさむかったです。",
+  "translation": "Hôm qua là Chủ nhật. Tôi dậy lúc 7 giờ sáng và đi dạo trong công viên. Trời đẹp nên rất dễ chịu. Bữa trưa, tôi ăn cà ri ở nhà hàng với bạn. Buổi chiều tôi đọc sách ở nhà. Buổi tối trời hơi lạnh.",
+  "questions": [
+   {
+    "q": "きのうの朝、何をしましたか。",
+    "options": [
+     "本を読みました",
+     "こうえんをさんぽしました",
+     "カレーを食べました",
+     "友だちに会いました"
+    ],
+    "answer": 1,
+    "explain": "「朝七時に起きて、こうえんをさんぽしました」 – buổi sáng đi dạo công viên. Đọc sách là buổi chiều."
+   },
+   {
+    "q": "昼ごはんはどこで食べましたか。",
+    "options": [
+     "うち",
+     "こうえん",
+     "友だちのうち",
+     "レストラン"
+    ],
+    "answer": 3,
+    "explain": "「昼ごはんは、友だちとレストランでカレーを食べました」 – ăn ở nhà hàng."
+   }
+  ]
+ },
+ {
+  "id": "r-n5-4",
+  "level": 5,
+  "title": "パンやのおしらせ",
+  "title_vi": "Quảng cáo tiệm bánh mì",
+  "text": "「やまのパン」は、駅から歩いて五分です。朝七時から夜八時まであいています。火曜日は休みです。いちばん人気のパンは、チョコレートのパンです。一つ百五十円です。土曜日と日曜日は、パンを三つ買うと、ジュースを一本あげます。",
+  "translation": "Tiệm \"Yama no Pan\" cách ga 5 phút đi bộ. Tiệm mở cửa từ 7 giờ sáng đến 8 giờ tối. Thứ Ba nghỉ. Loại bánh được ưa chuộng nhất là bánh sô-cô-la, 150 yên một cái. Thứ Bảy và Chủ nhật, nếu mua 3 cái bánh sẽ được tặng một chai nước ép.",
+  "questions": [
+   {
+    "q": "店が休みの日はいつですか。",
+    "options": [
+     "月曜日",
+     "火曜日",
+     "土曜日",
+     "日曜日"
+    ],
+    "answer": 1,
+    "explain": "「火曜日は休みです」 – nghỉ thứ Ba."
+   },
+   {
+    "q": "土曜日にパンを三つ買うと、どうなりますか。",
+    "options": [
+     "パンが安くなります",
+     "パンをもう一つもらいます",
+     "ジュースをもらいます",
+     "コーヒーをもらいます"
+    ],
+    "answer": 2,
+    "explain": "「パンを三つ買うと、ジュースを一本あげます」 – được tặng một chai nước ép."
+   }
+  ]
+ },
+ {
+  "id": "r-n5-5",
+  "level": 5,
+  "title": "じこしょうかい",
+  "title_vi": "Giới thiệu bản thân",
+  "text": "はじめまして。グエンです。ベトナムのハノイから来ました。今、東京の日本語学校でべんきょうしています。かぞくは四人です。父と母と弟がいます。わたしはりょうりがすきです。休みの日は、よくベトナムりょうりを作ります。どうぞよろしくおねがいします。",
+  "translation": "Rất vui được gặp mọi người. Tôi là Nguyễn. Tôi đến từ Hà Nội, Việt Nam. Hiện tôi đang học ở một trường tiếng Nhật tại Tokyo. Gia đình tôi có 4 người: bố, mẹ, em trai và tôi. Tôi thích nấu ăn. Ngày nghỉ tôi hay nấu món Việt Nam. Rất mong được mọi người giúp đỡ.",
+  "questions": [
+   {
+    "q": "グエンさんのかぞくは何人ですか。",
+    "options": [
+     "二人",
+     "三人",
+     "四人",
+     "五人"
+    ],
+    "answer": 2,
+    "explain": "「かぞくは四人です」 – gia đình 4 người (bố, mẹ, em trai và Nguyễn)."
+   },
+   {
+    "q": "グエンさんは休みの日によく何をしますか。",
+    "options": [
+     "日本語をべんきょうします",
+     "弟とあそびます",
+     "ハノイに帰ります",
+     "りょうりを作ります"
+    ],
+    "answer": 3,
+    "explain": "「休みの日は、よくベトナムりょうりを作ります」 – hay nấu món Việt."
+   }
+  ]
+ },
+ {
+  "id": "r-n5-6",
+  "level": 5,
+  "title": "テストのおしらせ",
+  "title_vi": "Thông báo bài kiểm tra",
+  "text": "一年生のみなさんへ\n来週の金曜日に、かんじのテストがあります。テストは十時から十一時までです。教室は三かいの三〇五です。えんぴつとけしゴムを持ってきてください。じしょは使わないでください。テストの前の日は、早くねてください。",
+  "translation": "Gửi các bạn năm nhất,\nThứ Sáu tuần sau có bài kiểm tra chữ Hán. Bài kiểm tra từ 10 giờ đến 11 giờ. Phòng học là phòng 305 ở tầng 3. Hãy mang bút chì và tẩy. Không được dùng từ điển. Ngày trước hôm kiểm tra, hãy đi ngủ sớm.",
+  "questions": [
+   {
+    "q": "テストのとき、何を使ってはいけませんか。",
+    "options": [
+     "えんぴつ",
+     "けしゴム",
+     "時計",
+     "じしょ"
+    ],
+    "answer": 3,
+    "explain": "「じしょは使わないでください」 – không được dùng từ điển."
+   },
+   {
+    "q": "テストは何時間ですか。",
+    "options": [
+     "三十分",
+     "一時間",
+     "二時間",
+     "三時間"
+    ],
+    "answer": 1,
+    "explain": "Từ 10 giờ đến 11 giờ nên dài 1 tiếng."
+   }
+  ]
+ },
+ {
+  "id": "r-n5-7",
+  "level": 5,
+  "title": "母のメモ",
+  "title_vi": "Lời nhắn của mẹ",
+  "text": "ケンへ\nお母さんは、今日おそくなります。夜九時ごろ帰ります。れいぞうこに、たまごと肉とやさいがあります。ばんごはんは自分で作って食べてね。それから、六時までに犬にごはんをあげてください。おふろも先に入っていいですよ。\n母より",
+  "translation": "Gửi Ken,\nHôm nay mẹ về muộn, khoảng 9 giờ tối mẹ mới về. Trong tủ lạnh có trứng, thịt và rau. Con tự nấu bữa tối mà ăn nhé. Còn nữa, trước 6 giờ con cho chó ăn nhé. Con cứ tắm trước cũng được.\nMẹ",
+  "questions": [
+   {
+    "q": "お母さんは何時ごろ帰りますか。",
+    "options": [
+     "六時",
+     "七時",
+     "八時",
+     "九時"
+    ],
+    "answer": 3,
+    "explain": "「夜九時ごろ帰ります」 – khoảng 9 giờ tối. 6 giờ là hạn cho chó ăn."
+   },
+   {
+    "q": "ケンさんは六時までに何をしますか。",
+    "options": [
+     "おふろに入ります",
+     "買い物に行きます",
+     "犬にごはんをあげます",
+     "ばんごはんを作ります"
+    ],
+    "answer": 2,
+    "explain": "「六時までに犬にごはんをあげてください」 – cho chó ăn trước 6 giờ."
+   }
+  ]
+ },
+ {
+  "id": "r-n5-8",
+  "level": 5,
+  "title": "わたしのへや",
+  "title_vi": "Phòng của tôi",
+  "text": "わたしのへやは、アパートの二かいにあります。あまり広くありませんが、明るくてきれいです。まどのそばに、つくえといすがあります。つくえの上に、パソコンと花があります。ベッドの下には、古い本がたくさんあります。わたしはこのへやがとてもすきです。",
+  "translation": "Phòng của tôi ở tầng 2 của một căn hộ. Phòng không rộng lắm nhưng sáng sủa và sạch đẹp. Cạnh cửa sổ có bàn và ghế. Trên bàn có máy tính và hoa. Dưới gầm giường có rất nhiều sách cũ. Tôi rất thích căn phòng này.",
+  "questions": [
+   {
+    "q": "へやはどうですか。",
+    "options": [
+     "広くて明るいです",
+     "広くないですが、明るいです",
+     "くらくてせまいです",
+     "新しくて広いです"
+    ],
+    "answer": 1,
+    "explain": "「あまり広くありませんが、明るくてきれいです」 – không rộng lắm nhưng sáng sủa."
+   },
+   {
+    "q": "ベッドの下に何がありますか。",
+    "options": [
+     "古い本",
+     "パソコン",
+     "花",
+     "いす"
+    ],
+    "answer": 0,
+    "explain": "「ベッドの下には、古い本がたくさんあります」. Máy tính và hoa ở trên bàn."
+   }
+  ]
+ },
+ {
+  "id": "r-n4-1",
+  "level": 4,
+  "title": "引っ越しのお礼",
+  "title_vi": "Lời cảm ơn sau khi chuyển nhà",
+  "text": "山田さん\n先週の土曜日は、引っ越しを手伝ってくださって、本当にありがとうございました。山田さんが車を貸してくださったので、荷物を一回で運ぶことができました。\n新しい部屋は駅から少し遠いですが、静かで、窓から川が見えます。まだ箱が残っているので、かたづけが終わったら、ぜひ遊びに来てください。その時は、私がベトナム料理を作ります。\nリン",
+  "translation": "Anh Yamada,\nCảm ơn anh rất nhiều vì đã giúp tôi chuyển nhà vào thứ Bảy tuần trước. Nhờ anh cho mượn xe mà tôi đã chở hết đồ đạc chỉ trong một chuyến.\nPhòng mới hơi xa ga một chút nhưng yên tĩnh, từ cửa sổ có thể nhìn thấy sông. Vẫn còn mấy thùng đồ chưa dọn, khi nào dọn xong anh nhất định đến chơi nhé. Lúc đó tôi sẽ nấu món Việt Nam.\nLinh",
+  "questions": [
+   {
+    "q": "山田さんは何をしましたか。",
+    "options": [
+     "新しい部屋を探した",
+     "車を貸した",
+     "料理を作った",
+     "箱をかたづけた"
+    ],
+    "answer": 1,
+    "explain": "「山田さんが車を貸してくださったので」 – anh Yamada cho mượn xe. Nấu ăn là việc Linh sẽ làm."
+   },
+   {
+    "q": "新しい部屋について、正しいものはどれですか。",
+    "options": [
+     "駅から近い",
+     "にぎやかだ",
+     "窓から川が見える",
+     "かたづけがもう終わった"
+    ],
+    "answer": 2,
+    "explain": "「静かで、窓から川が見えます」. Phòng xa ga, yên tĩnh, và vẫn chưa dọn xong."
+   }
+  ]
+ },
+ {
+  "id": "r-n4-2",
+  "level": 4,
+  "title": "ゴミの出し方が変わります",
+  "title_vi": "Thay đổi cách đổ rác",
+  "text": "マンションにお住まいの皆様へ\n来月から、ゴミを出す日が変わります。もえるゴミは月曜日と木曜日、プラスチックは水曜日です。びんとかんは、第二と第四金曜日に出してください。\nゴミは当日の朝八時までに、一階の駐車場の横にあるゴミ置き場に出してください。前の日の夜に出すと、カラスがふくろを破ってしまうので、やめてください。\n管理人",
+  "translation": "Kính gửi các cư dân trong chung cư,\nTừ tháng sau, ngày đổ rác sẽ thay đổi. Rác cháy được đổ vào thứ Hai và thứ Năm, rác nhựa vào thứ Tư. Chai lọ và lon hãy đổ vào thứ Sáu tuần thứ hai và tuần thứ tư.\nHãy mang rác ra điểm tập kết bên cạnh bãi đỗ xe ở tầng 1 trước 8 giờ sáng của ngày đổ rác. Nếu đổ vào tối hôm trước, quạ sẽ xé rách túi, nên xin đừng làm vậy.\nBan quản lý",
+  "questions": [
+   {
+    "q": "プラスチックはいつ出しますか。",
+    "options": [
+     "月曜日",
+     "木曜日",
+     "金曜日",
+     "水曜日"
+    ],
+    "answer": 3,
+    "explain": "「プラスチックは水曜日です」."
+   },
+   {
+    "q": "前の日の夜にゴミを出してはいけないのは、なぜですか。",
+    "options": [
+     "管理人が困るから",
+     "駐車場が使えなくなるから",
+     "カラスがふくろを破るから",
+     "朝早く集めに来るから"
+    ],
+    "answer": 2,
+    "explain": "「前の日の夜に出すと、カラスがふくろを破ってしまうので」 – quạ sẽ xé túi rác."
+   }
+  ]
+ },
+ {
+  "id": "r-n4-3",
+  "level": 4,
+  "title": "初めての雪",
+  "title_vi": "Tuyết đầu tiên",
+  "text": "一月十五日 晴れのち雪\n今日、生まれて初めて雪を見た。朝は晴れていたが、午後三時ごろから急に空が暗くなって、白いものが降ってきた。最初は何かわからなかったが、ルームメイトが「雪だよ」と教えてくれた。\nすぐに外に出て、手で雪をさわってみた。思ったより冷たくなくて、やわらかかった。夜には庭が真っ白になった。明日は雪だるまを作ろうと思う。",
+  "translation": "Ngày 15 tháng 1, nắng sau có tuyết\nHôm nay, lần đầu tiên trong đời tôi nhìn thấy tuyết. Buổi sáng trời nắng, nhưng khoảng 3 giờ chiều trời bỗng tối sầm lại và có thứ gì trắng trắng rơi xuống. Lúc đầu tôi không biết đó là gì, bạn cùng phòng bảo tôi: \"Tuyết đấy\".\nTôi lập tức chạy ra ngoài, thử chạm tay vào tuyết. Nó không lạnh như tôi nghĩ, lại còn mềm. Đến tối, khu vườn đã trắng xóa. Ngày mai tôi định làm người tuyết.",
+  "questions": [
+   {
+    "q": "雪が降り始めたのはいつですか。",
+    "options": [
+     "夜",
+     "朝",
+     "昼ごろ",
+     "午後三時ごろ"
+    ],
+    "answer": 3,
+    "explain": "「午後三時ごろから急に空が暗くなって、白いものが降ってきた」. Buổi sáng trời nắng."
+   },
+   {
+    "q": "雪をさわって、どう思いましたか。",
+    "options": [
+     "とても冷たかった",
+     "思ったより冷たくなかった",
+     "かたかった",
+     "重かった"
+    ],
+    "answer": 1,
+    "explain": "「思ったより冷たくなくて、やわらかかった」 – không lạnh như nghĩ, lại mềm."
+   }
+  ]
+ },
+ {
+  "id": "r-n4-4",
+  "level": 4,
+  "title": "週末の料理教室",
+  "title_vi": "Lớp học nấu ăn cuối tuần",
+  "text": "★週末の料理教室 生徒を探しています★\n日本の家庭料理を作ってみませんか。毎週土曜日の午前十時から十二時まで、駅前の「ひまわりセンター」で料理教室を開いています。先生がやさしく教えるので、料理が苦手な人でも大丈夫です。作った料理は、みんなでいっしょに食べます。\n一回千五百円で、材料のお金も入っています。エプロンは自分で持ってきてください。申し込みは電話でどうぞ。",
+  "translation": "★ Lớp nấu ăn cuối tuần – đang tìm học viên ★\nBạn có muốn thử nấu các món ăn gia đình Nhật Bản không? Lớp học nấu ăn được tổ chức mỗi thứ Bảy từ 10 giờ đến 12 giờ trưa tại \"Trung tâm Himawari\" trước nhà ga. Giáo viên hướng dẫn tận tình nên người nấu ăn kém cũng không sao. Món nấu xong mọi người sẽ cùng nhau ăn.\nMỗi buổi 1.500 yên, đã bao gồm tiền nguyên liệu. Hãy tự mang tạp dề. Đăng ký qua điện thoại.",
+  "questions": [
+   {
+    "q": "料理教室について、正しいものはどれですか。",
+    "options": [
+     "日曜日にある",
+     "材料のお金は別に払う",
+     "料理が苦手な人も参加できる",
+     "エプロンを貸してくれる"
+    ],
+    "answer": 2,
+    "explain": "「料理が苦手な人でも大丈夫です」. Lớp vào thứ Bảy, tiền nguyên liệu đã bao gồm, tạp dề phải tự mang."
+   },
+   {
+    "q": "申し込みはどうしますか。",
+    "options": [
+     "センターに行く",
+     "電話をかける",
+     "メールを送る",
+     "先生に会う"
+    ],
+    "answer": 1,
+    "explain": "「申し込みは電話でどうぞ」 – đăng ký qua điện thoại."
+   }
+  ]
+ },
+ {
+  "id": "r-n4-5",
+  "level": 4,
+  "title": "近所の小さな本屋",
+  "title_vi": "Hiệu sách nhỏ gần nhà",
+  "text": "私の家の近くに、小さな古い本屋があります。おじいさんが一人でやっている店です。大きい本屋のように本はたくさんありませんが、おじいさんはいつも、私が好きそうな本を選んでくれます。先月は、昔の日本の旅行についての本をすすめてくれました。読んでみたら、とてもおもしろかったです。\n最近はインターネットで本を買う人が多いそうですが、私はこれからもこの店で本を買いたいと思っています。",
+  "translation": "Gần nhà tôi có một hiệu sách nhỏ và cũ. Đó là cửa hàng do một ông cụ tự mình trông coi. Ở đó không có nhiều sách như các hiệu sách lớn, nhưng ông cụ lúc nào cũng chọn cho tôi những cuốn mà có vẻ tôi sẽ thích. Tháng trước, ông giới thiệu cho tôi một cuốn sách về du lịch ở Nhật Bản ngày xưa. Đọc thử thì thấy rất hay.\nNghe nói dạo này nhiều người mua sách trên mạng, nhưng tôi vẫn muốn tiếp tục mua sách ở cửa hàng này.",
+  "questions": [
+   {
+    "q": "この本屋はどんな店ですか。",
+    "options": [
+     "新しくできた店",
+     "大きくて本が多い店",
+     "インターネットで本を売っている店",
+     "おじいさんが一人でやっている店"
+    ],
+    "answer": 3,
+    "explain": "「おじいさんが一人でやっている店です」. Hiệu sách nhỏ, cũ, không nhiều sách."
+   },
+   {
+    "q": "筆者はこれからどうしたいと思っていますか。",
+    "options": [
+     "この店で本を買い続けたい",
+     "インターネットで本を買いたい",
+     "日本を旅行したい",
+     "本屋で働きたい"
+    ],
+    "answer": 0,
+    "explain": "「これからもこの店で本を買いたい」 – muốn tiếp tục mua sách ở đây."
+   }
+  ]
+ },
+ {
+  "id": "r-n4-6",
+  "level": 4,
+  "title": "休講のお知らせ",
+  "title_vi": "Thông báo nghỉ học",
+  "text": "【休講のお知らせ】\n経済学の授業(火曜日三時間目)は、先生が病気のため、十月八日は休みになります。休んだ授業は、十月二十二日の五時間目に行います。教室はいつもと同じ二〇三教室です。\nまた、十月八日までに出す予定だったレポートは、十五日までに出してください。わからないことがあれば、学生課に聞いてください。",
+  "translation": "[Thông báo nghỉ học]\nMôn Kinh tế học (tiết 3 thứ Ba) sẽ nghỉ vào ngày 8 tháng 10 do giảng viên bị ốm. Buổi học bị nghỉ sẽ được học bù vào tiết 5 ngày 22 tháng 10. Phòng học vẫn là phòng 203 như mọi khi.\nNgoài ra, bài báo cáo dự kiến nộp trước ngày 8 tháng 10 thì hãy nộp trước ngày 15. Nếu có gì chưa rõ, hãy hỏi phòng Công tác sinh viên.",
+  "questions": [
+   {
+    "q": "休んだ授業はいつ行いますか。",
+    "options": [
+     "十月八日の三時間目",
+     "十月十五日の三時間目",
+     "十月二十二日の五時間目",
+     "十月二十二日の三時間目"
+    ],
+    "answer": 2,
+    "explain": "「休んだ授業は、十月二十二日の五時間目に行います」."
+   },
+   {
+    "q": "レポートはいつまでに出しますか。",
+    "options": [
+     "十月二十二日",
+     "十月八日",
+     "十月二十九日",
+     "十月十五日"
+    ],
+    "answer": 3,
+    "explain": "Hạn nộp được dời: 「十五日までに出してください」."
+   }
+  ]
+ },
+ {
+  "id": "r-n4-7",
+  "level": 4,
+  "title": "欠席の連絡",
+  "title_vi": "Báo nghỉ học",
+  "text": "佐藤先生\nおはようございます。クラスBのチャンです。昨日の夜から熱があって、のども痛いので、今日の授業を休ませていただきたいです。さっき病院に行ったら、かぜだと言われました。今日は家でゆっくり休むようにとのことです。明日は学校に行けると思います。\n今日の宿題は、友だちのキムさんに聞いておきます。ごめいわくをおかけして、すみません。\nチャン",
+  "translation": "Thưa cô Sato,\nEm chào cô. Em là Trần, lớp B. Từ tối qua em bị sốt và đau họng nên em xin phép được nghỉ học hôm nay. Vừa nãy em đi bệnh viện thì được bảo là bị cảm, và bác sĩ dặn hôm nay nên nghỉ ngơi ở nhà. Em nghĩ ngày mai em có thể đi học được.\nBài tập hôm nay em sẽ hỏi bạn Kim. Em xin lỗi vì đã làm phiền cô.\nTrần",
+  "questions": [
+   {
+    "q": "チャンさんはどうして学校を休みますか。",
+    "options": [
+     "かぜをひいたから",
+     "病院で働くから",
+     "宿題が終わらないから",
+     "友だちが病気だから"
+    ],
+    "answer": 0,
+    "explain": "Bị sốt, đau họng và bác sĩ nói 「かぜだ」 – bị cảm."
+   },
+   {
+    "q": "チャンさんは今日の宿題をどうしますか。",
+    "options": [
+     "先生にメールで聞く",
+     "明日先生に聞く",
+     "キムさんに聞く",
+     "やらない"
+    ],
+    "answer": 2,
+    "explain": "「今日の宿題は、友だちのキムさんに聞いておきます」."
+   }
+  ]
+ },
+ {
+  "id": "r-n4-8",
+  "level": 4,
+  "title": "朝ごはんの大切さ",
+  "title_vi": "Tầm quan trọng của bữa sáng",
+  "text": "みなさんは毎朝、朝ごはんを食べていますか。私は高校生のころ、朝ごはんを食べないで学校へ行っていました。少しでも長く寝たかったからです。でも、午前中はいつも頭がぼんやりして、授業に集中できませんでした。\n大学に入ってから、毎朝十分早く起きて、パンと牛乳だけでも食べるようにしました。すると、午前中も元気に勉強できるようになりました。忙しい人ほど、朝ごはんを大切にしたほうがいいと思います。",
+  "translation": "Các bạn có ăn sáng mỗi ngày không? Hồi học cấp ba, tôi thường đến trường mà không ăn sáng, vì muốn ngủ thêm dù chỉ một chút. Nhưng buổi sáng đầu óc tôi lúc nào cũng lơ mơ, không thể tập trung vào giờ học.\nTừ khi vào đại học, tôi cố gắng dậy sớm hơn 10 phút mỗi sáng để ăn, dù chỉ là bánh mì và sữa. Thế là buổi sáng tôi cũng có thể học hành khỏe khoắn. Tôi nghĩ người càng bận rộn thì càng nên coi trọng bữa sáng.",
+  "questions": [
+   {
+    "q": "高校生のころ、筆者はなぜ朝ごはんを食べませんでしたか。",
+    "options": [
+     "パンが好きではなかったから",
+     "おなかがすいていなかったから",
+     "学校が遠かったから",
+     "少しでも長く寝たかったから"
+    ],
+    "answer": 3,
+    "explain": "「少しでも長く寝たかったからです」 – muốn ngủ thêm."
+   },
+   {
+    "q": "筆者の意見に合うものはどれですか。",
+    "options": [
+     "朝ごはんは食べなくてもいい",
+     "忙しい人こそ朝ごはんを大切にしたほうがいい",
+     "朝はパンより米のほうがいい",
+     "夜は早く寝たほうがいい"
+    ],
+    "answer": 1,
+    "explain": "Câu cuối: 「忙しい人ほど、朝ごはんを大切にしたほうがいい」."
+   }
+  ]
+ },
+ {
+  "id": "r-n3-1",
+  "level": 3,
+  "title": "防災訓練のお知らせ",
+  "title_vi": "Thông báo diễn tập phòng chống thiên tai",
+  "text": "みどり町自治会より\n地震や火事などの災害に備えて、今年も防災訓練を行います。\n日時:十一月十日(日)午前九時~十一時(雨の場合は十七日に延期)\n場所:みどり小学校 校庭\n当日は、消防署の方に消火器の使い方を教えていただくほか、非常食の試食も予定しています。参加される方は、動きやすい服装でお越しください。\nまた、今年は初めて、外国人住民の方のために英語とベトナム語の通訳を用意しました。日本語に不安がある方も、安心してご参加ください。\nなお、参加者には記念品として懐中電灯を差し上げます。準備の都合上、十一月三日までに自治会の事務所へお申し込みください。",
+  "translation": "Từ Hội tự quản khu phố Midori\nĐể chuẩn bị cho các thảm họa như động đất hay hỏa hoạn, năm nay chúng tôi lại tổ chức diễn tập phòng chống thiên tai.\nThời gian: Chủ nhật ngày 10 tháng 11, 9 giờ đến 11 giờ sáng (nếu mưa sẽ hoãn sang ngày 17)\nĐịa điểm: Sân trường Tiểu học Midori\nHôm đó, ngoài việc được cán bộ sở cứu hỏa hướng dẫn cách dùng bình chữa cháy, còn dự kiến có phần ăn thử thực phẩm khẩn cấp. Người tham gia xin vui lòng mặc trang phục dễ vận động.\nNgoài ra, năm nay lần đầu tiên chúng tôi chuẩn bị phiên dịch tiếng Anh và tiếng Việt cho cư dân người nước ngoài. Những ai chưa tự tin về tiếng Nhật cũng có thể yên tâm tham gia.\nNgười tham gia sẽ được tặng một chiếc đèn pin làm quà lưu niệm. Để tiện chuẩn bị, xin vui lòng đăng ký tại văn phòng Hội tự quản trước ngày 3 tháng 11.",
+  "questions": [
+   {
+    "q": "雨が降った場合、訓練はどうなりますか。",
+    "options": [
+     "中止になる",
+     "体育館で行う",
+     "十七日に行う",
+     "三日に行う"
+    ],
+    "answer": 2,
+    "explain": "「雨の場合は十七日に延期」 – nếu mưa sẽ hoãn sang ngày 17."
+   },
+   {
+    "q": "今年の訓練で、初めて行うことは何ですか。",
+    "options": [
+     "消火器の使い方を習うこと",
+     "非常食を食べてみること",
+     "記念品を配ること",
+     "外国語の通訳を用意すること"
+    ],
+    "answer": 3,
+    "explain": "「今年は初めて…英語とベトナム語の通訳を用意しました」. Các hoạt động khác không được nói là lần đầu."
+   },
+   {
+    "q": "参加したい人は、何をしなければなりませんか。",
+    "options": [
+     "十一月三日までに申し込む",
+     "懐中電灯を持ってくる",
+     "当日、消防署へ行く",
+     "通訳を頼む"
+    ],
+    "answer": 0,
+    "explain": "「十一月三日までに自治会の事務所へお申し込みください」. Đèn pin là quà được tặng, không phải tự mang."
+   }
+  ]
+ },
+ {
+  "id": "r-n3-2",
+  "level": 3,
+  "title": "打ち合わせ日程変更のお願い",
+  "title_vi": "Đề nghị đổi lịch họp",
+  "text": "株式会社サクラ商事\n営業部 木村様\n\nいつもお世話になっております。ABCデザインの高橋です。\n来週水曜日の午後二時からお願いしておりました打ち合わせの件ですが、弊社の部長が急に出張することになり、出席できなくなってしまいました。大変申し訳ございませんが、日程を変更していただけないでしょうか。\nこちらの希望としましては、来週木曜日の午前中か、金曜日の午後三時以降でしたら、いつでも伺うことができます。場所は前回と同じく、御社の会議室でお願いできればと存じます。\nご都合のよい日時をお知らせいただけますと幸いです。ご迷惑をおかけしますが、どうぞよろしくお願いいたします。\n\nABCデザイン 高橋",
+  "translation": "Gửi ông Kimura, Phòng Kinh doanh, Công ty TNHH Thương mại Sakura\n\nCảm ơn ông vì đã luôn giúp đỡ chúng tôi. Tôi là Takahashi của ABC Design.\nVề buổi họp đã hẹn vào 2 giờ chiều thứ Tư tuần sau, do trưởng phòng bên tôi đột ngột phải đi công tác nên không thể tham dự được. Thành thật xin lỗi, nhưng liệu ông có thể đổi lịch giúp chúng tôi được không?\nVề phía chúng tôi, nếu là buổi sáng thứ Năm tuần sau hoặc từ 3 giờ chiều thứ Sáu trở đi thì lúc nào chúng tôi cũng có thể đến được. Về địa điểm, chúng tôi mong được họp tại phòng họp của quý công ty như lần trước.\nRất mong ông cho biết ngày giờ thuận tiện. Xin lỗi vì đã gây phiền hà, rất mong ông giúp đỡ.\n\nTakahashi, ABC Design",
+  "questions": [
+   {
+    "q": "高橋さんがこのメールを書いた一番の目的は何ですか。",
+    "options": [
+     "部長の出張を知らせること",
+     "打ち合わせの日を変えてもらうこと",
+     "会議室を予約すること",
+     "打ち合わせを中止すること"
+    ],
+    "answer": 1,
+    "explain": "「日程を変更していただけないでしょうか」 – mục đích chính là xin đổi lịch họp."
+   },
+   {
+    "q": "高橋さんが打ち合わせに行けるのはいつですか。",
+    "options": [
+     "来週水曜日の午後二時",
+     "来週木曜日の午後",
+     "来週金曜日の午後四時",
+     "来週金曜日の午前"
+    ],
+    "answer": 2,
+    "explain": "Có thể đến 「木曜日の午前中か、金曜日の午後三時以降」. Chỉ 4 giờ chiều thứ Sáu thỏa điều kiện."
+   },
+   {
+    "q": "打ち合わせの場所について、正しいものはどれですか。",
+    "options": [
+     "ABCデザインの会議室",
+     "まだ決まっていない",
+     "部長の出張先",
+     "サクラ商事の会議室"
+    ],
+    "answer": 3,
+    "explain": "「場所は前回と同じく、御社の会議室で」 – phòng họp của công ty người nhận (Sakura)."
+   }
+  ]
+ },
+ {
+  "id": "r-n3-3",
+  "level": 3,
+  "title": "初めての一人旅",
+  "title_vi": "Chuyến du lịch một mình đầu tiên",
+  "text": "去年の夏、私は初めて一人で旅行をした。行き先は、北海道の小さな港町だった。それまではいつも家族や友人と一緒だったので、出発の前はとても不安だった。\nしかし、実際に行ってみると、一人旅には一人旅のよさがあった。行きたい所に行き、食べたい物を食べ、疲れたら好きなだけ休む。誰にも気を使わなくていいのは、思っていた以上に楽だった。\n一番心に残っているのは、食堂で隣に座ったおばあさんとの会話だ。私が一人で来たと言うと、おばあさんは地元の人しか知らない景色のいい丘を教えてくれた。友人と一緒だったら、きっと話しかけられることもなかっただろう。\n一人でいると、周りの人や景色に自然と目が向くのだと気づいた。今年も、また一人でどこかへ出かけてみたい。",
+  "translation": "Mùa hè năm ngoái, lần đầu tiên tôi đi du lịch một mình. Điểm đến là một thị trấn cảng nhỏ ở Hokkaido. Trước đó tôi luôn đi cùng gia đình hoặc bạn bè, nên trước khi khởi hành tôi rất lo lắng.\nNhưng khi thực sự đi rồi, tôi thấy du lịch một mình có cái hay riêng. Muốn đi đâu thì đi, muốn ăn gì thì ăn, mệt thì nghỉ bao lâu tùy thích. Không phải để ý đến ai hóa ra thoải mái hơn tôi tưởng.\nĐiều đọng lại trong lòng tôi nhất là cuộc trò chuyện với một bà cụ ngồi cạnh trong quán ăn. Khi tôi nói mình đi một mình, bà đã chỉ cho tôi một ngọn đồi có cảnh đẹp mà chỉ người địa phương mới biết. Nếu đi cùng bạn bè, chắc hẳn đã không có ai bắt chuyện với tôi.\nTôi nhận ra rằng khi ở một mình, ta tự nhiên chú ý hơn đến con người và cảnh vật xung quanh. Năm nay, tôi lại muốn thử đi đâu đó một mình.",
+  "questions": [
+   {
+    "q": "出発の前、筆者はどんな気持ちでしたか。",
+    "options": [
+     "楽しみだった",
+     "不安だった",
+     "さびしかった",
+     "何も感じなかった"
+    ],
+    "answer": 1,
+    "explain": "「出発の前はとても不安だった」 – rất lo lắng."
+   },
+   {
+    "q": "おばあさんが筆者に丘を教えてくれたのは、なぜだと考えられますか。",
+    "options": [
+     "筆者が道に迷っていたから",
+     "筆者が丘について質問したから",
+     "筆者が一人で来ていたから",
+     "おばあさんが案内の仕事をしていたから"
+    ],
+    "answer": 2,
+    "explain": "Khi tác giả nói mình đi một mình thì bà mới chỉ đường; tác giả cũng nghĩ nếu đi cùng bạn thì đã không được bắt chuyện."
+   },
+   {
+    "q": "筆者が一人旅で気づいたことは何ですか。",
+    "options": [
+     "一人だと周りの人や景色に目が向くこと",
+     "一人旅は危ないこと",
+     "友人との旅行のほうが楽しいこと",
+     "北海道の食べ物がおいしいこと"
+    ],
+    "answer": 0,
+    "explain": "「一人でいると、周りの人や景色に自然と目が向くのだと気づいた」."
+   }
+  ]
+ },
+ {
+  "id": "r-n3-4",
+  "level": 3,
+  "title": "スポーツジム オープン",
+  "title_vi": "Khai trương phòng tập thể thao",
+  "text": "★フィットネスクラブ「ゲンキ」駅前店 四月一日オープン!★\n駅の北口から歩いて一分。仕事帰りや学校帰りに気軽に寄れるジムです。\n・営業時間:平日 朝七時~夜十一時/土日・祝日 朝九時~夜九時\n・月会費:一般 七千円/学生 五千円\n・最新のトレーニングマシン五十台、ヨガ教室(毎日開催)、シャワー室完備\n【オープン記念キャンペーン】\n三月中にお申し込みの方は、入会金(通常三千円)が無料になります。さらに、最初の一か月は月会費が半額です。\n初めての方には、専門のトレーナーが一人一人に合ったトレーニング方法をご案内します。まずは無料の見学にお越しください。見学のご予約はホームページから受け付けています。",
+  "translation": "★ Câu lạc bộ thể hình \"Genki\" chi nhánh trước ga – khai trương ngày 1 tháng 4! ★\nCách cửa Bắc nhà ga 1 phút đi bộ. Phòng tập mà bạn có thể ghé vào dễ dàng sau giờ làm hoặc tan học.\n• Giờ mở cửa: Ngày thường 7 giờ sáng – 11 giờ đêm / Thứ Bảy, Chủ nhật, ngày lễ 9 giờ sáng – 9 giờ tối\n• Phí hội viên hàng tháng: Thường 7.000 yên / Sinh viên 5.000 yên\n• 50 máy tập đời mới nhất, lớp yoga (mỗi ngày), có đầy đủ phòng tắm\n[Chương trình khuyến mãi mừng khai trương]\nAi đăng ký trong tháng 3 sẽ được miễn phí nhập hội (bình thường 3.000 yên). Hơn nữa, tháng đầu tiên chỉ phải trả một nửa phí hội viên.\nVới người mới, huấn luyện viên chuyên nghiệp sẽ hướng dẫn phương pháp tập phù hợp với từng người. Trước tiên, hãy đến tham quan miễn phí. Đặt lịch tham quan qua trang web.",
+  "questions": [
+   {
+    "q": "日曜日の夜十時にジムを使うことができますか。",
+    "options": [
+     "できる",
+     "予約すればできる",
+     "学生だけできる",
+     "できない"
+    ],
+    "answer": 3,
+    "explain": "Thứ Bảy, Chủ nhật chỉ mở đến 9 giờ tối (夜九時), nên 10 giờ tối không dùng được."
+   },
+   {
+    "q": "学生が三月に申し込んだ場合、最初の月に払うお金はいくらですか。",
+    "options": [
+     "二千五百円",
+     "五千円",
+     "五千五百円",
+     "八千円"
+    ],
+    "answer": 0,
+    "explain": "Phí nhập hội miễn phí; tháng đầu phí hội viên giảm một nửa: 5.000 ÷ 2 = 2.500 yên."
+   },
+   {
+    "q": "見学したい人はどうすればいいですか。",
+    "options": [
+     "ジムに電話する",
+     "ホームページで予約する",
+     "直接ジムに行く",
+     "トレーナーにメールする"
+    ],
+    "answer": 1,
+    "explain": "「見学のご予約はホームページから受け付けています」."
+   }
+  ]
+ },
+ {
+  "id": "r-n3-5",
+  "level": 3,
+  "title": "ベランダの小さな畑",
+  "title_vi": "Vườn rau nhỏ ngoài ban công",
+  "text": "今年の春から、マンションのベランダで野菜を育て始めた。きっかけは、スーパーで買ったミニトマトの値段が急に上がったことだ。自分で作れば安くなるだろうと、軽い気持ちで始めた。\nところが、やってみると思ったより大変だった。毎朝の水やりはもちろん、虫がつかないように葉を一枚ずつ確認しなければならない。夏の暑い日には、一日に二回水をやることもあった。結局、土や肥料にかかったお金を考えると、スーパーで買ったほうが安かったかもしれない。\nそれでも、初めて赤くなったトマトを食べたときのうれしさは忘れられない。味は店のものと大きく変わらないはずなのに、なぜかずっと甘く感じた。来年はきゅうりにも挑戦するつもりだ。",
+  "translation": "Từ mùa xuân năm nay, tôi bắt đầu trồng rau ở ban công căn hộ. Lý do là giá cà chua bi mua ở siêu thị bỗng tăng vọt. Tôi bắt đầu với suy nghĩ đơn giản rằng nếu tự trồng thì sẽ rẻ hơn.\nThế nhưng, làm rồi mới thấy vất vả hơn tưởng tượng. Tưới nước mỗi sáng là đương nhiên, lại còn phải kiểm tra từng chiếc lá để sâu bọ không bám vào. Những ngày hè nóng nực, có khi phải tưới hai lần một ngày. Rốt cuộc, nếu tính cả tiền đất và phân bón thì có lẽ mua ở siêu thị còn rẻ hơn.\nDù vậy, tôi không thể quên niềm vui khi lần đầu ăn quả cà chua chín đỏ. Lẽ ra vị cũng không khác mấy so với cà chua ngoài tiệm, vậy mà không hiểu sao tôi thấy ngọt hơn hẳn. Năm sau tôi định thử trồng cả dưa chuột.",
+  "questions": [
+   {
+    "q": "筆者が野菜を育て始めた理由は何ですか。",
+    "options": [
+     "トマトの値段が上がったから",
+     "野菜を育てるのが趣味だったから",
+     "ベランダが広かったから",
+     "友達にすすめられたから"
+    ],
+    "answer": 0,
+    "explain": "「きっかけは、…ミニトマトの値段が急に上がったことだ」."
+   },
+   {
+    "q": "「スーパーで買ったほうが安かったかもしれない」とあるが、それはなぜですか。",
+    "options": [
+     "トマトがあまりできなかったから",
+     "トマトの値段が下がったから",
+     "土や肥料にお金がかかったから",
+     "水道代が高かったから"
+    ],
+    "answer": 2,
+    "explain": "「土や肥料にかかったお金を考えると」 – vì tốn tiền đất và phân bón."
+   },
+   {
+    "q": "自分で育てたトマトについて、筆者はどう感じましたか。",
+    "options": [
+     "店のものより大きかった",
+     "店のものより甘く感じた",
+     "店のものと同じだと思った",
+     "あまりおいしくなかった"
+    ],
+    "answer": 1,
+    "explain": "「なぜかずっと甘く感じた」 – thấy ngọt hơn hẳn."
+   }
+  ]
+ },
+ {
+  "id": "r-n3-6",
+  "level": 3,
+  "title": "制服は必要か",
+  "title_vi": "Đồng phục có cần thiết không?",
+  "text": "最近、制服をやめて私服での通学を認める中学校や高校が少しずつ増えている。制服には賛成の意見も反対の意見もある。\n賛成する人は、毎朝着る服を考えなくていいこと、家庭による経済的な差が見えにくいことなどを理由に挙げる。一方、反対する人は、制服は値段が高いうえに、季節や体の変化に合わせて選べないと言う。また、自分らしさを表現する機会を奪っているという意見もある。\n私は、どちらか一つに決める必要はないと考える。制服を着たい生徒は制服を、私服がいい生徒は私服を選べるようにすればいいのではないだろうか。大切なのは、生徒自身が考えて選ぶことだと思う。",
+  "translation": "Gần đây, số trường trung học cơ sở và trung học phổ thông bỏ đồng phục, cho phép học sinh mặc thường phục đến trường đang dần tăng lên. Về đồng phục, có cả ý kiến tán thành lẫn phản đối.\nNgười tán thành đưa ra lý do như không phải nghĩ mỗi sáng mặc gì, khó nhận thấy sự chênh lệch kinh tế giữa các gia đình. Mặt khác, người phản đối nói rằng đồng phục vừa đắt, lại không thể chọn cho phù hợp với mùa hay sự thay đổi của cơ thể. Cũng có ý kiến cho rằng đồng phục tước đi cơ hội thể hiện cá tính.\nTôi cho rằng không cần phải chọn một trong hai. Chẳng phải chỉ cần để học sinh muốn mặc đồng phục thì mặc đồng phục, học sinh thích thường phục thì được chọn thường phục hay sao? Tôi nghĩ điều quan trọng là bản thân học sinh tự suy nghĩ và lựa chọn.",
+  "questions": [
+   {
+    "q": "制服に賛成する人の意見はどれですか。",
+    "options": [
+     "自分らしさを表現できる",
+     "家庭の経済的な差が見えにくい",
+     "値段が安い",
+     "季節に合わせて選べる"
+    ],
+    "answer": 1,
+    "explain": "Người tán thành nêu 「家庭による経済的な差が見えにくいこと」."
+   },
+   {
+    "q": "制服に反対する人の意見として、本文に書かれていないものはどれですか。",
+    "options": [
+     "値段が高い",
+     "季節に合わせて選べない",
+     "自分らしさを表現できない",
+     "勉強に集中できない"
+    ],
+    "answer": 3,
+    "explain": "Bài không nhắc đến việc 'không tập trung học được'. Ba ý còn lại đều là ý kiến phản đối."
+   },
+   {
+    "q": "筆者の考えに最も近いものはどれですか。",
+    "options": [
+     "すべての学校が制服をやめるべきだ",
+     "すべての学校が制服を続けるべきだ",
+     "生徒が制服か私服かを選べるようにするべきだ",
+     "親が決めるべきだ"
+    ],
+    "answer": 2,
+    "explain": "「どちらか一つに決める必要はない…選べるようにすればいい」."
+   }
+  ]
+ },
+ {
+  "id": "r-n3-7",
+  "level": 3,
+  "title": "電子書籍サービス開始のお知らせ",
+  "title_vi": "Thông báo bắt đầu dịch vụ sách điện tử",
+  "text": "ひかり市立図書館からのお知らせ\n十二月一日より、電子書籍の貸し出しサービスを開始します。パソコンやスマートフォンから、二十四時間いつでも本を借りて読むことができます。\n【利用方法】\n図書館の利用カードをお持ちの方は、ホームページでカード番号とパスワードを入力するだけでご利用いただけます。パスワードをお持ちでない方は、図書館のカウンターで登録してください。\n【貸し出しのきまり】\n・一度に借りられるのは三冊まで、期間は二週間です。\n・期間が過ぎると自動的に読めなくなるため、返却の手続きは必要ありません。\n・現在は小説や旅行ガイドなど約二千冊ですが、今後増やしていく予定です。\nなお、紙の本の貸し出し冊数(十冊まで)とは別に数えます。",
+  "translation": "Thông báo từ Thư viện thành phố Hikari\nTừ ngày 1 tháng 12, chúng tôi bắt đầu dịch vụ cho mượn sách điện tử. Bạn có thể mượn và đọc sách 24 giờ bất cứ lúc nào từ máy tính hoặc điện thoại thông minh.\n[Cách sử dụng]\nNgười có thẻ thư viện chỉ cần nhập số thẻ và mật khẩu trên trang web là có thể sử dụng. Người chưa có mật khẩu xin vui lòng đăng ký tại quầy thư viện.\n[Quy định cho mượn]\n• Mỗi lần được mượn tối đa 3 cuốn, thời hạn 2 tuần.\n• Khi quá hạn, sách sẽ tự động không đọc được nữa nên không cần làm thủ tục trả.\n• Hiện có khoảng 2.000 cuốn như tiểu thuyết, sách hướng dẫn du lịch, và dự kiến sẽ tăng thêm.\nNgoài ra, số sách điện tử được tính riêng với số sách giấy được mượn (tối đa 10 cuốn).",
+  "questions": [
+   {
+    "q": "パスワードを持っていない人は、どうすればいいですか。",
+    "options": [
+     "ホームページで登録する",
+     "図書館のカウンターで登録する",
+     "電話で申し込む",
+     "新しいカードを作る"
+    ],
+    "answer": 1,
+    "explain": "「パスワードをお持ちでない方は、図書館のカウンターで登録してください」."
+   },
+   {
+    "q": "電子書籍を借りた後、二週間たったらどうなりますか。",
+    "options": [
+     "図書館に返しに行く",
+     "延長の手続きをする",
+     "自動的に読めなくなる",
+     "お金を払う"
+    ],
+    "answer": 2,
+    "explain": "「期間が過ぎると自動的に読めなくなるため、返却の手続きは必要ありません」."
+   },
+   {
+    "q": "紙の本を十冊借りている人は、電子書籍を何冊まで借りられますか。",
+    "options": [
+     "三冊",
+     "〇冊",
+     "七冊",
+     "十冊"
+    ],
+    "answer": 0,
+    "explain": "Sách điện tử tính riêng với sách giấy, nên vẫn mượn được tối đa 3 cuốn."
+   }
+  ]
+ },
+ {
+  "id": "r-n3-8",
+  "level": 3,
+  "title": "敬語のむずかしさ",
+  "title_vi": "Cái khó của kính ngữ",
+  "text": "日本に来て三年になるが、今でも一番むずかしいと感じるのは敬語だ。教科書で「いらっしゃる」や「申し上げる」などの言葉は勉強したが、実際の会話ではなかなか使えない。\nアルバイトを始めたばかりのころ、店長に「明日は何時にいらっしゃいますか」と聞かれて、「九時にいらっしゃいます」と答えたら、先輩に笑われた。後で、自分のことには「参ります」や「伺います」を使うと教えてもらった。\nしかし、最近は少し考え方が変わった。日本人の友人も、実は敬語に自信がないと言っていたからだ。完璧に話すことより、相手を大切に思う気持ちを伝えることのほうが大事なのではないか。そう思うと、間違えることがあまり怖くなくなった。",
+  "translation": "Tôi đến Nhật đã được ba năm, nhưng đến giờ điều tôi thấy khó nhất vẫn là kính ngữ. Tôi đã học những từ như \"irassharu\" hay \"mōshiageru\" trong sách giáo khoa, nhưng trong hội thoại thực tế thì mãi vẫn không dùng được.\nHồi mới bắt đầu làm thêm, khi cửa hàng trưởng hỏi \"Ngày mai mấy giờ cậu đến?\" bằng kính ngữ \"irassharu\", tôi trả lời \"Tôi sẽ irassharu lúc 9 giờ\" và bị đàn anh cười. Sau đó tôi được chỉ rằng khi nói về bản thân thì dùng \"mairimasu\" hay \"ukagaimasu\".\nThế nhưng gần đây suy nghĩ của tôi đã thay đổi một chút, vì một người bạn Nhật cũng nói rằng thật ra họ không tự tin về kính ngữ. Chẳng phải truyền đạt được tấm lòng trân trọng đối phương quan trọng hơn việc nói hoàn hảo sao? Nghĩ như vậy, tôi không còn sợ mắc lỗi lắm nữa.",
+  "questions": [
+   {
+    "q": "筆者が先輩に笑われたのはなぜですか。",
+    "options": [
+     "約束の時間に遅れたから",
+     "自分のことに尊敬の言い方を使ったから",
+     "店長の質問がわからなかったから",
+     "教科書の言葉を使わなかったから"
+    ],
+    "answer": 1,
+    "explain": "Tác giả dùng 「いらっしゃいます」 (tôn kính ngữ) để nói về chính mình; lẽ ra phải dùng khiêm nhường ngữ 「参ります」「伺います」."
+   },
+   {
+    "q": "筆者の考え方が変わったきっかけは何ですか。",
+    "options": [
+     "敬語のテストに合格したこと",
+     "店長にほめられたこと",
+     "日本人の友人も敬語に自信がないと聞いたこと",
+     "アルバイトをやめたこと"
+    ],
+    "answer": 2,
+    "explain": "「日本人の友人も、実は敬語に自信がないと言っていたからだ」."
+   },
+   {
+    "q": "筆者が今、大事だと思っていることは何ですか。",
+    "options": [
+     "敬語を完璧に話すこと",
+     "教科書でもっと勉強すること",
+     "相手を大切に思う気持ちを伝えること",
+     "間違えないように話さないこと"
+    ],
+    "answer": 2,
+    "explain": "「相手を大切に思う気持ちを伝えることのほうが大事なのではないか」."
+   }
+  ]
+ },
+ {
+  "id": "r-n2-1",
+  "level": 2,
+  "title": "在宅勤務がもたらしたもの",
+  "title_vi": "Những gì làm việc tại nhà mang lại",
+  "text": "感染症の流行をきっかけに、在宅勤務は一気に広まった。通勤時間がなくなり、家族と過ごす時間が増えたと喜ぶ声は多い。実際、私の職場でも、週の半分は自宅で働くという人が珍しくなくなった。\nしかし、在宅勤務が定着するにつれて、新たな問題も見えてきた。その一つが、職場での何気ない会話が失われたことである。以前は、コピー機の前やエレベーターの中で交わす短い雑談から、仕事のヒントを得ることが少なくなかった。オンライン会議では、どうしても決められた議題についてしか話さなくなる。特に、入社したばかりの若手社員にとっては、先輩に気軽に質問できる機会が減ったことは大きな痛手だろう。\nもちろん、だからといって全員が毎日出社すべきだというわけではない。重要なのは、在宅か出社かという二者択一ではなく、それぞれの長所を生かした働き方を探ることだ。たとえば、集中して作業する日は自宅で、チームで話し合う日は会社で、というように目的に応じて使い分けるのも一つの方法だろう。働く場所の自由が増えた今こそ、私たちは「何のために集まるのか」を改めて考える必要がある。",
+  "translation": "Nhân dịp dịch bệnh lây lan, làm việc tại nhà đã phổ biến nhanh chóng. Nhiều người vui mừng vì không còn thời gian đi lại, có thêm thời gian bên gia đình. Thực tế, ngay ở chỗ tôi làm, người làm việc ở nhà nửa tuần cũng không còn hiếm.\nTuy nhiên, khi làm việc tại nhà dần trở nên ổn định, những vấn đề mới cũng lộ ra. Một trong số đó là việc mất đi những cuộc trò chuyện tình cờ ở nơi làm việc. Trước đây, không ít lần ta có được gợi ý cho công việc từ những câu chuyện phiếm ngắn trước máy photocopy hay trong thang máy. Trong họp trực tuyến, người ta chỉ nói về chủ đề đã định sẵn. Đặc biệt với nhân viên trẻ mới vào công ty, việc ít có cơ hội thoải mái hỏi đàn anh đàn chị hẳn là một thiệt thòi lớn.\nTất nhiên, không phải vì vậy mà tất cả mọi người nên đến công ty mỗi ngày. Điều quan trọng không phải là chọn một trong hai — ở nhà hay đến công ty — mà là tìm ra cách làm việc phát huy ưu điểm của mỗi bên. Chẳng hạn, ngày cần tập trung làm việc thì ở nhà, ngày cần thảo luận nhóm thì đến công ty — sử dụng linh hoạt theo mục đích cũng là một cách. Chính lúc tự do về nơi làm việc đã tăng lên, chúng ta cần suy nghĩ lại \"tụ họp lại để làm gì\".",
+  "questions": [
+   {
+    "q": "筆者が在宅勤務の問題点として挙げているのはどれですか。",
+    "options": [
+     "通勤時間が長くなったこと",
+     "職場での何気ない会話が減ったこと",
+     "家族との時間が減ったこと",
+     "オンライン会議が長くなったこと"
+    ],
+    "answer": 1,
+    "explain": "「職場での何気ない会話が失われたことである」."
+   },
+   {
+    "q": "「大きな痛手」とあるが、何が痛手なのですか。",
+    "options": [
+     "若手社員が先輩に気軽に質問しにくくなったこと",
+     "若手社員の給料が下がったこと",
+     "先輩が若手を指導しなくなったこと",
+     "若手社員が会社をやめること"
+    ],
+    "answer": 0,
+    "explain": "Câu trước: 「先輩に気軽に質問できる機会が減ったこと」 là thiệt thòi lớn với nhân viên trẻ."
+   },
+   {
+    "q": "筆者の考えに合うものはどれですか。",
+    "options": [
+     "全員が毎日出社するべきだ",
+     "在宅勤務を完全にやめるべきだ",
+     "目的に合わせて働く場所を選ぶのがよい",
+     "オンライン会議を増やすべきだ"
+    ],
+    "answer": 2,
+    "explain": "「目的に応じて使い分けるのも一つの方法」, không phải chọn một trong hai."
+   }
+  ]
+ },
+ {
+  "id": "r-n2-2",
+  "level": 2,
+  "title": "「待つ」時間",
+  "title_vi": "Thời gian \"chờ đợi\"",
+  "text": "現代の生活から、「待つ」時間がどんどん消えつつある。注文した商品は翌日に届き、見たい映画はボタン一つで再生できる。知りたいことがあれば、その場で検索すれば答えが出てくる。便利になったのは確かだが、私はときどき、何か大切なものを失ったような気がしてならない。\n子どものころ、遠くに住む祖母に手紙を出すと、返事が来るまでに二週間ほどかかった。その間、毎日のようにポストをのぞいては、がっかりしたものだ。しかし、だからこそ返事が届いたときの喜びは大きかった。待っている間に、祖母はどんなことを書いてくれるだろうかと想像する時間も、今思えば楽しみの一部だったのである。\nすぐに手に入るものは、すぐに忘れてしまう。一方、待つことで、私たちは期待をふくらませ、ものごとの価値を深く味わうことができる。もちろん、急いでいるときに待たされるのはつらい。それでも、すべてを速くすることが本当に豊かさにつながるのか、一度立ち止まって考えてみてもいいのではないだろうか。",
+  "translation": "Thời gian \"chờ đợi\" đang dần biến mất khỏi cuộc sống hiện đại. Hàng đặt mua thì hôm sau đã đến, bộ phim muốn xem chỉ cần một nút bấm là phát. Muốn biết điều gì thì tra cứu ngay tại chỗ là có câu trả lời. Đúng là đã tiện lợi hơn, nhưng đôi khi tôi không khỏi cảm thấy như mình đã đánh mất điều gì đó quan trọng.\nHồi nhỏ, khi gửi thư cho bà sống ở xa, phải mất khoảng hai tuần mới có thư hồi âm. Trong thời gian đó, gần như ngày nào tôi cũng ngó vào hộp thư rồi lại thất vọng. Nhưng chính vì thế mà niềm vui khi thư đến thật lớn. Giờ nghĩ lại, khoảng thời gian vừa chờ vừa tưởng tượng bà sẽ viết gì cho mình cũng là một phần của niềm vui.\nThứ có được ngay thì cũng quên ngay. Ngược lại, nhờ chờ đợi mà ta nuôi lớn sự mong mỏi và có thể cảm nhận sâu sắc giá trị của sự vật. Tất nhiên, bị bắt chờ lúc đang vội thì thật khổ sở. Dù vậy, có lẽ chúng ta cũng nên dừng lại một lần để suy nghĩ xem việc làm mọi thứ nhanh hơn có thật sự dẫn đến sự đủ đầy hay không.",
+  "questions": [
+   {
+    "q": "筆者は子どものころ、手紙の返事を待つ間、どうしていましたか。",
+    "options": [
+     "祖母に電話をかけていた",
+     "毎日のようにポストを見ていた",
+     "別の人に手紙を書いていた",
+     "返事のことを忘れていた"
+    ],
+    "answer": 1,
+    "explain": "「毎日のようにポストをのぞいては、がっかりしたものだ」."
+   },
+   {
+    "q": "筆者によると、「待つ」ことにはどんなよさがありますか。",
+    "options": [
+     "時間を有効に使えること",
+     "忍耐力が身につくこと",
+     "期待がふくらみ、価値を深く味わえること",
+     "ものを大切にするようになること"
+    ],
+    "answer": 2,
+    "explain": "「待つことで、私たちは期待をふくらませ、ものごとの価値を深く味わうことができる」."
+   },
+   {
+    "q": "筆者が最も言いたいことは何ですか。",
+    "options": [
+     "手紙をもっと書くべきだ",
+     "速さだけが豊かさにつながるのか考え直してもいい",
+     "インターネットは使わないほうがいい",
+     "急いでいるときは待たないほうがいい"
+    ],
+    "answer": 1,
+    "explain": "Câu kết: 「すべてを速くすることが本当に豊かさにつながるのか…考えてみてもいい」."
+   }
+  ]
+ },
+ {
+  "id": "r-n2-3",
+  "level": 2,
+  "title": "商品発送遅延のお詫び",
+  "title_vi": "Thư xin lỗi về việc giao hàng chậm",
+  "text": "お客様各位\n\n平素より「北の森オンラインショップ」をご利用いただき、誠にありがとうございます。\nこのたび、十一月二十日から二十五日までにご注文いただいた商品につきまして、発送が大幅に遅れております。原因は、物流センターのシステム障害により、出荷作業が一時停止したためでございます。お客様には多大なるご迷惑をおかけしておりますことを、心よりお詫び申し上げます。\n現在、システムは復旧しており、ご注文の順に発送を再開しております。遅くとも十二月三日までには、すべての商品を発送できる見込みです。発送が完了しましたら、改めてメールにてお知らせいたします。\nなお、お届けが間に合わないなどの理由でキャンセルをご希望の場合は、十一月三十日までにマイページよりお手続きください。期間内であれば、送料も含めて全額を返金いたします。\nまた、お詫びのしるしとして、対象のお客様には次回のお買い物で使える五百円分のクーポンをお送りいたします。\n今後このようなことがないよう、管理体制の見直しを進めてまいります。何卒ご理解を賜りますよう、お願い申し上げます。\n\n北の森オンラインショップ カスタマーセンター",
+  "translation": "Kính gửi quý khách hàng,\n\nXin chân thành cảm ơn quý khách đã luôn sử dụng \"Cửa hàng trực tuyến Kita no Mori\".\nLần này, việc gửi các sản phẩm được đặt hàng từ ngày 20 đến ngày 25 tháng 11 đang bị chậm trễ nghiêm trọng. Nguyên nhân là do sự cố hệ thống tại trung tâm logistics khiến công việc xuất hàng tạm thời bị đình chỉ. Chúng tôi thành thật xin lỗi vì đã gây phiền hà lớn cho quý khách.\nHiện hệ thống đã được khôi phục và việc gửi hàng đã được tiếp tục theo thứ tự đặt hàng. Dự kiến chậm nhất đến ngày 3 tháng 12 sẽ gửi được toàn bộ sản phẩm. Khi gửi xong, chúng tôi sẽ thông báo lại qua email.\nNgoài ra, nếu quý khách muốn hủy đơn vì lý do không kịp nhận hàng, xin vui lòng làm thủ tục từ Trang cá nhân trước ngày 30 tháng 11. Nếu trong thời hạn, chúng tôi sẽ hoàn lại toàn bộ số tiền, bao gồm cả phí vận chuyển.\nThêm vào đó, để bày tỏ lời xin lỗi, chúng tôi sẽ gửi tới các khách hàng thuộc diện này phiếu giảm giá trị giá 500 yên dùng cho lần mua tiếp theo.\nChúng tôi sẽ tiến hành rà soát lại hệ thống quản lý để việc này không tái diễn. Kính mong quý khách thông cảm.\n\nTrung tâm chăm sóc khách hàng, Cửa hàng trực tuyến Kita no Mori",
+  "questions": [
+   {
+    "q": "発送が遅れた原因は何ですか。",
+    "options": [
+     "注文が予想以上に多かったこと",
+     "天候が悪かったこと",
+     "物流センターのシステムに問題が起きたこと",
+     "商品が不足したこと"
+    ],
+    "answer": 2,
+    "explain": "「物流センターのシステム障害により、出荷作業が一時停止したため」."
+   },
+   {
+    "q": "キャンセルについて、正しいものはどれですか。",
+    "options": [
+     "十二月三日までに手続きすればよい",
+     "送料は返金されない",
+     "電話で申し込む必要がある",
+     "十一月三十日までに手続きすれば、全額返金される"
+    ],
+    "answer": 3,
+    "explain": "「十一月三十日までにマイページより…送料も含めて全額を返金」."
+   },
+   {
+    "q": "この店が対象の客にすることとして、本文に書かれていないものはどれですか。",
+    "options": [
+     "発送完了をメールで知らせる",
+     "クーポンを送る",
+     "送料を無料にする",
+     "注文の順に商品を発送する"
+    ],
+    "answer": 2,
+    "explain": "Bài không nói sẽ miễn phí vận chuyển cho đơn hiện tại; phí ship chỉ được hoàn khi hủy đơn."
+   }
+  ]
+ },
+ {
+  "id": "r-n2-4",
+  "level": 2,
+  "title": "市民大学 受講生募集",
+  "title_vi": "Tuyển học viên Đại học thị dân",
+  "text": "あおば市民大学 後期講座 受講生募集\nあおば市では、市民の皆様に学びの場を提供するため、市内の大学と協力して「市民大学」を開講しています。後期は以下の三つの講座を予定しております。\n① 地域の歴史を歩く(全六回・土曜日午前)\n大学の先生と一緒に市内の史跡を訪ね、まちの成り立ちを学びます。毎回二時間ほど歩きますので、体力に自信のある方におすすめです。\n② はじめての経済学(全八回・水曜日夜)\nニュースでよく耳にする「物価」や「金利」の仕組みを、専門知識のない方にもわかりやすく解説します。\n③ 外国人住民と話そう(全五回・日曜日午後)\n市内に住む外国人の方を招き、それぞれの国の文化や生活について語り合います。\n【対象】市内在住・在勤・在学の十八歳以上の方\n【受講料】各講座三千円(②のみ教材費として別途千円)\n【申込方法】往復はがき、または市のホームページから。一人二講座まで申し込めます。\n【締切】九月十五日(必着)\n※定員を超えた場合は抽選となります。結果は九月末までにお知らせします。",
+  "translation": "Đại học thị dân Aoba – Tuyển học viên các khóa học kỳ sau\nThành phố Aoba hợp tác với các trường đại học trong thành phố để mở \"Đại học thị dân\" nhằm tạo nơi học tập cho người dân. Kỳ sau dự kiến có ba khóa học dưới đây.\n① Đi bộ tìm hiểu lịch sử địa phương (6 buổi, sáng thứ Bảy)\nCùng giảng viên đại học đi thăm các di tích trong thành phố, tìm hiểu quá trình hình thành của thành phố. Mỗi buổi đi bộ khoảng 2 tiếng, nên khuyến khích người tự tin về thể lực.\n② Kinh tế học nhập môn (8 buổi, tối thứ Tư)\nGiải thích dễ hiểu cơ chế của \"giá cả\" và \"lãi suất\" thường nghe trên thời sự, kể cả cho người không có kiến thức chuyên môn.\n③ Hãy trò chuyện với cư dân nước ngoài (5 buổi, chiều Chủ nhật)\nMời người nước ngoài sống trong thành phố đến trò chuyện về văn hóa và cuộc sống ở đất nước của họ.\n[Đối tượng] Người từ 18 tuổi trở lên sống, làm việc hoặc học tập trong thành phố\n[Học phí] Mỗi khóa 3.000 yên (riêng khóa ② thu thêm 1.000 yên tiền tài liệu)\n[Cách đăng ký] Bằng bưu thiếp khứ hồi hoặc qua trang web của thành phố. Mỗi người được đăng ký tối đa 2 khóa.\n[Hạn chót] 15 tháng 9 (phải đến nơi trước hạn)\n※ Nếu vượt số lượng sẽ bốc thăm. Kết quả sẽ được thông báo trước cuối tháng 9.",
+  "questions": [
+   {
+    "q": "この市民大学に申し込めないのは、どの人ですか。",
+    "options": [
+     "市内の会社に勤める四十歳の人",
+     "市内に住む十七歳の高校生",
+     "市内の大学に通う二十歳の学生",
+     "市外の会社に勤める市内在住の人"
+    ],
+    "answer": 1,
+    "explain": "Đối tượng phải từ 18 tuổi trở lên, nên học sinh 17 tuổi không đăng ký được."
+   },
+   {
+    "q": "①と②の講座を受講する場合、払う金額は全部でいくらですか。",
+    "options": [
+     "六千円",
+     "四千円",
+     "七千円",
+     "八千円"
+    ],
+    "answer": 2,
+    "explain": "3.000 + 3.000 + 1.000 (tài liệu của khóa ②) = 7.000 yên."
+   },
+   {
+    "q": "申し込みについて、正しいものはどれですか。",
+    "options": [
+     "三つの講座すべてに申し込める",
+     "九月十五日に出せば間に合う",
+     "先着順で受講者が決まる",
+     "九月十五日までに届かなければならない"
+    ],
+    "answer": 3,
+    "explain": "「九月十五日(必着)」 nghĩa là phải đến nơi trước hạn; tối đa 2 khóa; quá số lượng thì bốc thăm."
+   }
+  ]
+ },
+ {
+  "id": "r-n2-5",
+  "level": 2,
+  "title": "方言の魅力",
+  "title_vi": "Sức hấp dẫn của phương ngữ",
+  "text": "大学進学のために地方から東京に出てきたとき、私は自分の方言を恥ずかしく思っていた。話すたびに「どこの出身?」と聞かれるのが嫌で、テレビのアナウンサーのような標準語を必死にまねしたものだ。\nところが、ある日、ゼミの友人に「たまに出る方言、あったかくていいね」と言われた。驚いて理由を聞くと、標準語では表しきれない微妙な気持ちが、方言だと自然に伝わるのだという。確かに、私の地元の言葉には、「ありがとう」と「申し訳ない」の両方の気持ちを含んだような、標準語に訳しにくい表現がいくつもある。\n近年、テレビやインターネットの影響で、若い世代を中心に方言を話す人は減っていると言われる。言葉が通じやすくなるのはよいことだが、方言とともに、その土地の人々が長い時間をかけて育ててきた感覚や考え方まで失われてしまうとしたら、寂しいことだ。\n今では、私は地元の友人と話すときはもちろん、東京でも気にせず方言を使うようになった。言葉は、自分がどこから来たのかを教えてくれる大切な財産だと思うからである。",
+  "translation": "Khi rời quê lên Tokyo học đại học, tôi từng thấy xấu hổ về phương ngữ của mình. Tôi ghét mỗi lần nói chuyện lại bị hỏi \"Bạn quê ở đâu?\", nên đã cố hết sức bắt chước tiếng chuẩn như phát thanh viên truyền hình.\nThế nhưng một ngày nọ, một người bạn trong nhóm seminar nói với tôi: \"Phương ngữ thỉnh thoảng bật ra của cậu nghe ấm áp, hay lắm\". Ngạc nhiên hỏi lý do, bạn ấy nói những cảm xúc tinh tế mà tiếng chuẩn không diễn tả hết được thì bằng phương ngữ lại truyền đạt một cách tự nhiên. Quả thực, tiếng quê tôi có nhiều cách nói khó dịch sang tiếng chuẩn, như những từ chứa cả cảm giác \"cảm ơn\" lẫn \"áy náy\".\nNhững năm gần đây, người ta nói rằng do ảnh hưởng của truyền hình và internet, số người nói phương ngữ đang giảm, chủ yếu ở thế hệ trẻ. Việc ngôn ngữ dễ hiểu với nhau hơn là điều tốt, nhưng nếu cùng với phương ngữ mà cả những cảm nhận, lối suy nghĩ mà người dân vùng đó đã vun đắp qua thời gian dài cũng mất đi, thì thật đáng buồn.\nGiờ đây, không chỉ khi nói với bạn bè cùng quê, mà ngay cả ở Tokyo tôi cũng dùng phương ngữ mà không bận tâm. Bởi tôi nghĩ ngôn ngữ là tài sản quý giá cho ta biết mình đến từ đâu.",
+  "questions": [
+   {
+    "q": "東京に出てきたころ、筆者が標準語をまねしたのはなぜですか。",
+    "options": [
+     "アナウンサーになりたかったから",
+     "方言を話すと出身を聞かれるのが嫌だったから",
+     "友人に方言を笑われたから",
+     "方言が通じなかったから"
+    ],
+    "answer": 1,
+    "explain": "「『どこの出身?』と聞かれるのが嫌で」 – ghét bị hỏi quê quán."
+   },
+   {
+    "q": "友人によると、方言のよさは何ですか。",
+    "options": [
+     "誰にでも通じること",
+     "覚えやすいこと",
+     "標準語では表しにくい微妙な気持ちが伝わること",
+     "話すと友達が増えること"
+    ],
+    "answer": 2,
+    "explain": "「標準語では表しきれない微妙な気持ちが、方言だと自然に伝わる」."
+   },
+   {
+    "q": "筆者が「寂しい」と感じるのはどんなことですか。",
+    "options": [
+     "方言とともに土地の人々の感覚や考え方が失われること",
+     "若い人がテレビを見なくなること",
+     "東京で方言が通じないこと",
+     "地元の友人と会えなくなること"
+    ],
+    "answer": 0,
+    "explain": "「方言とともに…感覚や考え方まで失われてしまうとしたら、寂しいことだ」."
+   }
+  ]
+ },
+ {
+  "id": "r-n2-6",
+  "level": 2,
+  "title": "子どもの習い事",
+  "title_vi": "Các lớp năng khiếu của trẻ em",
+  "text": "先日、近所の公園で、小学生の母親たちが子どもの習い事について話しているのを耳にした。ピアノ、水泳、英会話、プログラミング。一週間のうち、何もない日は一日もないという子も珍しくないらしい。\n親が子どもに多くの経験をさせたいと願う気持ちはよくわかる。早いうちに始めれば、それだけ上達も早いだろう。また、得意なことが見つかれば、子どもの自信にもつながる。\nしかし、予定がぎっしり詰まった毎日は、子どもから「何もしない時間」を奪ってしまうのではないだろうか。大人から見れば無駄に思える時間、たとえば空を眺めたり、友達と意味もなく走り回ったりする時間こそ、子どもが自分で考え、自分で遊びを生み出す力を育てる。私自身、子どものころに退屈しのぎで始めた工作が、今の仕事のきっかけになった。\n習い事そのものが悪いと言いたいのではない。ただ、子どもにとって本当に必要なのは何か、その習い事は誰のためなのかを、親は時々振り返ってみる必要があるだろう。",
+  "translation": "Hôm trước, ở công viên gần nhà, tôi tình cờ nghe các bà mẹ có con học tiểu học nói chuyện về các lớp năng khiếu của con. Piano, bơi lội, hội thoại tiếng Anh, lập trình. Nghe nói không hiếm đứa trẻ trong một tuần không có ngày nào rảnh.\nTôi rất hiểu mong muốn của cha mẹ là cho con trải nghiệm nhiều. Bắt đầu càng sớm thì có lẽ tiến bộ càng nhanh. Hơn nữa, nếu tìm ra được điều mình giỏi, trẻ cũng sẽ tự tin hơn.\nTuy nhiên, chẳng phải những ngày kín lịch sẽ tước đi của trẻ \"thời gian không làm gì cả\" hay sao? Chính những khoảng thời gian mà người lớn thấy là lãng phí, như ngắm bầu trời hay chạy nhảy vô cớ với bạn bè, mới nuôi dưỡng năng lực tự suy nghĩ, tự nghĩ ra trò chơi ở trẻ. Bản thân tôi, việc làm đồ thủ công bắt đầu hồi nhỏ chỉ để giết thời gian buồn chán đã trở thành cơ duyên dẫn tôi đến công việc hiện tại.\nTôi không có ý nói bản thân các lớp năng khiếu là xấu. Chỉ là, thỉnh thoảng cha mẹ cần nhìn lại xem điều gì thật sự cần thiết cho con, và lớp học ấy là vì ai.",
+  "questions": [
+   {
+    "q": "筆者は、習い事のよい点としてどんなことを挙げていますか。",
+    "options": [
+     "友達がたくさんできること",
+     "親が安心できること",
+     "得意なことが見つかれば子どもの自信になること",
+     "勉強の成績が上がること"
+    ],
+    "answer": 2,
+    "explain": "「得意なことが見つかれば、子どもの自信にもつながる」."
+   },
+   {
+    "q": "筆者が自分の工作の話をしたのは、何を示すためですか。",
+    "options": [
+     "何もしない時間が将来につながることがあること",
+     "工作の習い事が役に立つこと",
+     "子どものころから働くべきであること",
+     "退屈は悪いことであること"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ minh họa rằng thời gian rảnh rỗi (退屈しのぎ) cũng có thể dẫn tới công việc sau này."
+   },
+   {
+    "q": "筆者の主張に最も近いものはどれですか。",
+    "options": [
+     "習い事はすべてやめるべきだ",
+     "習い事はできるだけ早く始めるべきだ",
+     "子どもに習い事を選ばせるべきだ",
+     "親は習い事が本当に子どものためになっているか考えるべきだ"
+    ],
+    "answer": 3,
+    "explain": "「その習い事は誰のためなのかを、親は時々振り返ってみる必要がある」."
+   }
+  ]
+ },
+ {
+  "id": "r-n2-7",
+  "level": 2,
+  "title": "地方で暮らすという選択",
+  "title_vi": "Lựa chọn sống ở vùng quê",
+  "text": "三年前、私は東京の会社を辞め、人口五千人ほどの山あいの町に移り住んだ。友人たちからは「仕事はどうするのか」「不便ではないか」と心配されたが、今のところ後悔はしていない。\n移住してまず感じたのは、時間の流れ方の違いである。東京では、満員電車に揺られ、常に何かに追われているような気がしていた。ここでは、朝は鳥の声で目が覚め、夕方には畑仕事を終えた近所の人たちが軒先で話し込んでいる。\nもちろん、良いことばかりではない。最寄りのスーパーまでは車で三十分かかり、冬は雪かきが欠かせない。また、地域の行事や共同作業への参加を求められることも多く、最初はその人間関係の濃さに戸惑った。都会の気楽さに慣れた人には、窮屈に感じられるかもしれない。\nそれでも、私がこの町に住み続けているのは、自分の暮らしを自分の手で作っているという実感があるからだ。野菜を育て、壊れたものは直し、困ったときは近所同士で助け合う。地方への移住は、単に住む場所を変えることではなく、生き方そのものを問い直すことなのだと、今は思っている。",
+  "translation": "Ba năm trước, tôi nghỉ việc ở công ty tại Tokyo và chuyển đến sống ở một thị trấn miền núi khoảng 5.000 dân. Bạn bè lo lắng hỏi \"Thế công việc thì sao?\", \"Có bất tiện không?\", nhưng đến giờ tôi không hối hận.\nĐiều đầu tiên tôi cảm nhận khi chuyển đến là sự khác biệt về nhịp thời gian. Ở Tokyo, tôi chen chúc trên những chuyến tàu chật cứng và luôn có cảm giác bị cái gì đó đuổi theo. Ở đây, buổi sáng tôi thức dậy bởi tiếng chim, chiều tối những người hàng xóm làm xong việc đồng áng ngồi trò chuyện say sưa trước hiên nhà.\nTất nhiên, không phải chỉ toàn điều tốt. Đến siêu thị gần nhất phải mất 30 phút lái xe, mùa đông không thể thiếu việc xúc tuyết. Ngoài ra, cũng thường được yêu cầu tham gia các sự kiện và công việc chung của địa phương, lúc đầu tôi khá bối rối trước sự gắn bó dày đặc trong quan hệ con người. Với những người đã quen sự thoải mái của thành phố, có lẽ sẽ cảm thấy gò bó.\nDù vậy, lý do tôi tiếp tục sống ở thị trấn này là vì tôi có cảm giác chân thực rằng mình đang tự tay tạo dựng cuộc sống của mình. Trồng rau, sửa đồ hỏng, khi khó khăn thì hàng xóm giúp đỡ nhau. Giờ đây tôi nghĩ rằng chuyển về vùng quê không đơn thuần là thay đổi nơi ở, mà là đặt lại câu hỏi về chính cách sống.",
+  "questions": [
+   {
+    "q": "筆者が移住してまず感じたことは何ですか。",
+    "options": [
+     "仕事が見つからないこと",
+     "時間の流れ方が東京と違うこと",
+     "近所の人が冷たいこと",
+     "物価が安いこと"
+    ],
+    "answer": 1,
+    "explain": "「移住してまず感じたのは、時間の流れ方の違いである」."
+   },
+   {
+    "q": "筆者が最初に戸惑ったことは何ですか。",
+    "options": [
+     "地域の人間関係が濃いこと",
+     "雪が多いこと",
+     "スーパーが遠いこと",
+     "畑仕事が大変なこと"
+    ],
+    "answer": 0,
+    "explain": "「最初はその人間関係の濃さに戸惑った」. Các điều khác là bất tiện nhưng không được nói là 'bối rối lúc đầu'."
+   },
+   {
+    "q": "筆者が今の町に住み続けている理由は何ですか。",
+    "options": [
+     "東京に戻る仕事がないから",
+     "家賃が安いから",
+     "自分で暮らしを作っている実感があるから",
+     "友人に心配をかけたくないから"
+    ],
+    "answer": 2,
+    "explain": "「自分の暮らしを自分の手で作っているという実感があるからだ」."
+   }
+  ]
+ },
+ {
+  "id": "r-n2-8",
+  "level": 2,
+  "title": "食品ロスを減らすには",
+  "title_vi": "Làm sao giảm lãng phí thực phẩm",
+  "text": "まだ食べられるのに捨てられてしまう食品、いわゆる「食品ロス」が社会問題となっている。日本では、その量は年間数百万トンにのぼり、およそ半分は家庭から出ていると言われる。つまり、食品ロスは企業だけの問題ではなく、私たち一人一人の問題でもあるのだ。\n家庭で食品ロスが生まれる原因として、買いすぎや作りすぎのほかに、「賞味期限」に対する誤解が挙げられる。賞味期限とは「おいしく食べられる期限」のことであり、それを過ぎたからといって、すぐに食べられなくなるわけではない。一方、「消費期限」は「安全に食べられる期限」を示しており、こちらは守る必要がある。この二つの違いを知らないまま、期限が一日過ぎただけの食品を捨ててしまう人は少なくない。\n最近では、賞味期限が近い商品を値引きして販売したり、余った食品を必要とする施設に寄付したりする取り組みも広がっている。しかし、最も効果があるのは、やはり家庭での小さな工夫だろう。買い物の前に冷蔵庫の中を確認する、食べきれる量だけを作る。こうした習慣の積み重ねが、大きな変化につながるはずだ。",
+  "translation": "Thực phẩm vẫn còn ăn được nhưng lại bị vứt bỏ, tức là \"lãng phí thực phẩm\", đang trở thành vấn đề xã hội. Ở Nhật, lượng này lên tới vài triệu tấn mỗi năm, và người ta nói khoảng một nửa là từ các hộ gia đình. Nghĩa là, lãng phí thực phẩm không chỉ là vấn đề của doanh nghiệp mà còn là vấn đề của mỗi chúng ta.\nNguyên nhân phát sinh lãng phí thực phẩm ở gia đình, ngoài việc mua quá nhiều hay nấu quá nhiều, còn có sự hiểu nhầm về \"hạn dùng ngon nhất\" (shōmi kigen). Shōmi kigen là \"thời hạn ăn ngon\", không phải cứ quá hạn là lập tức không ăn được nữa. Trong khi đó, \"hạn sử dụng\" (shōhi kigen) chỉ \"thời hạn ăn an toàn\", và cái này thì cần tuân thủ. Không ít người không biết sự khác nhau giữa hai loại này mà vứt bỏ thực phẩm chỉ vừa quá hạn một ngày.\nGần đây, các hoạt động như giảm giá sản phẩm sắp hết hạn dùng ngon nhất, hay quyên góp thực phẩm thừa cho các cơ sở cần đến cũng đang lan rộng. Tuy nhiên, hiệu quả nhất có lẽ vẫn là những cách làm nhỏ trong gia đình. Kiểm tra tủ lạnh trước khi đi chợ, chỉ nấu lượng vừa ăn hết. Sự tích lũy những thói quen như vậy chắc chắn sẽ dẫn đến thay đổi lớn.",
+  "questions": [
+   {
+    "q": "筆者が「私たち一人一人の問題でもある」と言うのはなぜですか。",
+    "options": [
+     "企業が食品ロスを減らさないから",
+     "食品ロスのおよそ半分が家庭から出ているから",
+     "食品の値段が上がっているから",
+     "法律で決められているから"
+    ],
+    "answer": 1,
+    "explain": "Câu trước: 「およそ半分は家庭から出ている」."
+   },
+   {
+    "q": "「賞味期限」について、本文の内容と合うものはどれですか。",
+    "options": [
+     "過ぎたらすぐに捨てなければならない",
+     "安全に食べられる期限である",
+     "おいしく食べられる期限で、過ぎてもすぐ食べられなくなるわけではない",
+     "消費期限と同じ意味である"
+    ],
+    "answer": 2,
+    "explain": "「賞味期限とは『おいしく食べられる期限』…すぐに食べられなくなるわけではない」."
+   },
+   {
+    "q": "筆者が最も効果があると考えているのは何ですか。",
+    "options": [
+     "商品を値引きして売ること",
+     "余った食品を寄付すること",
+     "企業に規則を作らせること",
+     "家庭で小さな工夫を続けること"
+    ],
+    "answer": 3,
+    "explain": "「最も効果があるのは、やはり家庭での小さな工夫だろう」."
+   }
+  ]
+ },
+ {
+  "id": "r-n1-1",
+  "level": 1,
+  "title": "便利さの代償",
+  "title_vi": "Cái giá của sự tiện lợi",
+  "text": "地図アプリが普及して以来、私は道に迷うことがほとんどなくなった。目的地を入力すれば、最短の経路が示され、曲がるべき角まで音声で教えてくれる。ところが先日、スマートフォンの電池が切れた途端、何度も通ったはずの駅から自宅までの道筋が、まるで思い出せないことに気づき、愕然とした。\n考えてみれば、私は道を「歩いて」いたのではなく、画面上の矢印に「従って」いただけなのだ。かつて紙の地図を頼りにしていた頃は、目印となる建物を覚え、方角を確かめ、ときには遠回りをしながら、自分の頭の中に少しずつ町の姿を描いていった。迷うという経験そのものが、その土地を身体で理解する過程だったのである。\n便利な道具は、私たちから手間を取り除いてくれる。だが、手間とは往々にして、何かを身につけるための時間でもある。計算機があれば暗算の力は衰え、変換機能に頼れば漢字は書けなくなる。もちろん、だからといって道具を手放すべきだと主張するつもりは毛頭ない。問題は、何を道具に委ね、何を自分の手元に残しておくのかを、私たちがほとんど意識せずに決めてしまっている点にある。\n便利さとは、無自覚のうちに何かと引き換えに手に入れているものなのかもしれない。その代償に目を向けたうえで道具を選び取ることこそ、技術とともに生きる時代に求められる態度ではないだろうか。",
+  "translation": "Kể từ khi ứng dụng bản đồ phổ biến, tôi gần như không còn bị lạc đường. Chỉ cần nhập điểm đến là lộ trình ngắn nhất hiện ra, ngay cả góc nào cần rẽ cũng được thông báo bằng giọng nói. Thế nhưng hôm trước, ngay khi điện thoại hết pin, tôi bàng hoàng nhận ra mình hoàn toàn không nhớ nổi con đường từ nhà ga về nhà, dù lẽ ra đã đi qua không biết bao nhiêu lần.\nNghĩ lại thì, tôi không hề \"đi\" trên con đường, mà chỉ \"làm theo\" mũi tên trên màn hình. Hồi còn dựa vào bản đồ giấy, tôi ghi nhớ những tòa nhà làm mốc, xác định phương hướng, đôi khi đi đường vòng, và dần dần vẽ nên hình dáng thành phố trong đầu mình. Chính trải nghiệm lạc đường là quá trình hiểu vùng đất ấy bằng cơ thể.\nCông cụ tiện lợi loại bỏ những công sức phiền toái khỏi chúng ta. Nhưng công sức ấy thường cũng là thời gian để ta học được một điều gì đó. Có máy tính thì khả năng tính nhẩm suy giảm, dựa vào chức năng chuyển đổi thì không viết được chữ Hán. Tất nhiên, tôi hoàn toàn không có ý chủ trương rằng vì thế nên từ bỏ công cụ. Vấn đề nằm ở chỗ chúng ta quyết định giao cái gì cho công cụ và giữ lại cái gì cho mình mà gần như không hề ý thức.\nSự tiện lợi có lẽ là thứ chúng ta có được bằng cách đánh đổi một điều gì đó mà không tự biết. Chẳng phải việc chọn lựa công cụ sau khi đã nhìn thẳng vào cái giá phải trả ấy mới chính là thái độ cần có trong thời đại sống cùng công nghệ hay sao?",
+  "questions": [
+   {
+    "q": "筆者が「愕然とした」のはなぜですか。",
+    "options": [
+     "スマートフォンの電池がすぐに切れたから",
+     "よく知っているはずの道を思い出せなかったから",
+     "地図アプリが間違った道を示したから",
+     "駅が新しくなっていたから"
+    ],
+    "answer": 1,
+    "explain": "Tác giả bàng hoàng vì 「何度も通ったはずの…道筋が、まるで思い出せない」."
+   },
+   {
+    "q": "筆者によると、紙の地図を使っていた頃の「迷う」経験とはどのようなものでしたか。",
+    "options": [
+     "時間の無駄でしかなかったもの",
+     "土地を身体で理解する過程",
+     "地図の読み方を学ぶ訓練",
+     "他人に道を尋ねるきっかけ"
+    ],
+    "answer": 1,
+    "explain": "「迷うという経験そのものが、その土地を身体で理解する過程だった」."
+   },
+   {
+    "q": "筆者が問題だと考えているのはどのようなことですか。",
+    "options": [
+     "便利な道具を使いすぎること",
+     "道具を手放す人が増えていること",
+     "何を道具に任せるかを無意識に決めてしまっていること",
+     "技術の進歩が速すぎること"
+    ],
+    "answer": 2,
+    "explain": "「何を道具に委ね、何を自分の手元に残しておくのかを、…ほとんど意識せずに決めてしまっている点」. Tác giả nói rõ không chủ trương bỏ công cụ."
+   }
+  ]
+ },
+ {
+  "id": "r-n1-2",
+  "level": 1,
+  "title": "機械翻訳時代の語学学習",
+  "title_vi": "Học ngoại ngữ trong thời đại dịch máy",
+  "text": "機械翻訳の精度が飛躍的に向上した今、「もう外国語を学ぶ必要はない」という声を耳にすることが増えた。確かに、旅先で道を尋ねたり、外国語の資料の大意をつかんだりする程度であれば、翻訳アプリで十分事足りる。実用という観点だけに立てば、膨大な時間を費やして語学を習得することは、もはや割に合わないとさえ言えるかもしれない。\nしかし、言葉を学ぶことの意義は、果たして情報の伝達に尽きるのだろうか。ある言語を学ぶということは、その言語を話す人々が世界をどのように切り分け、何を大切にしてきたのかに触れることでもある。たとえば、ある言語には雨を表す語彙が驚くほど豊富にあり、別の言語では親族の呼び方が細かく区別される。そうした違いに気づくたびに、私たちは自分の母語が当たり前だと思っていた見方が、数ある可能性の一つにすぎないことを思い知らされる。\n翻訳機は、意味を置き換えることはできても、この「気づき」までは与えてくれない。むしろ、なめらかな訳文は、言語間の溝をあたかも存在しないかのように覆い隠してしまう。\nとなれば、これからの語学学習に求められるのは、流暢さを競うことではなく、異なる言葉の背後にある思考の型に、自ら分け入っていく姿勢なのではないか。機械が「通じる」ことを担ってくれる時代だからこそ、人間は「わかる」ことに力を注ぐべきなのである。",
+  "translation": "Ngày nay khi độ chính xác của dịch máy đã tiến bộ vượt bậc, ngày càng hay nghe thấy ý kiến \"không cần học ngoại ngữ nữa\". Quả thực, nếu chỉ ở mức hỏi đường khi đi du lịch hay nắm ý chính của tài liệu tiếng nước ngoài, thì ứng dụng dịch là đủ. Nếu chỉ đứng trên quan điểm thực dụng, thậm chí có thể nói việc bỏ ra lượng thời gian khổng lồ để thành thạo ngoại ngữ đã không còn đáng nữa.\nNhưng liệu ý nghĩa của việc học ngôn ngữ chỉ gói gọn trong truyền đạt thông tin? Học một ngôn ngữ cũng là chạm đến cách những người nói ngôn ngữ ấy phân chia thế giới và những gì họ đã trân trọng. Chẳng hạn, có ngôn ngữ có vốn từ chỉ mưa phong phú đến kinh ngạc, có ngôn ngữ lại phân biệt rất chi tiết cách gọi họ hàng. Mỗi lần nhận ra những khác biệt như vậy, ta lại thấm thía rằng cách nhìn mà mình vẫn cho là đương nhiên theo tiếng mẹ đẻ chỉ là một trong vô số khả năng.\nMáy dịch có thể thay thế nghĩa, nhưng không đem lại cho ta \"sự nhận ra\" này. Ngược lại, những bản dịch trơn tru che lấp khoảng cách giữa các ngôn ngữ như thể nó không hề tồn tại.\nNếu vậy, điều cần có ở việc học ngoại ngữ từ nay về sau không phải là thi đua sự lưu loát, mà là thái độ tự mình đi sâu vào khuôn mẫu tư duy ẩn sau những ngôn từ khác biệt. Chính vì là thời đại máy móc đảm nhận việc \"thông hiểu nhau về nghĩa\", con người càng nên dồn sức vào việc \"thấu hiểu\".",
+  "questions": [
+   {
+    "q": "「割に合わない」とあるが、どのような意味ですか。",
+    "options": [
+     "かけた時間に見合うだけの利益がない",
+     "語学の授業料が高すぎる",
+     "翻訳アプリの値段が高い",
+     "外国語は難しすぎて習得できない"
+    ],
+    "answer": 0,
+    "explain": "Ý là bỏ ra thời gian khổng lồ nhưng xét về thực dụng thì lợi ích không tương xứng."
+   },
+   {
+    "q": "筆者によると、なめらかな訳文にはどのような問題がありますか。",
+    "options": [
+     "意味が正確に伝わらない",
+     "言語間の違いを見えなくしてしまう",
+     "読むのに時間がかかる",
+     "母語の能力を低下させる"
+    ],
+    "answer": 1,
+    "explain": "「なめらかな訳文は、言語間の溝をあたかも存在しないかのように覆い隠してしまう」."
+   },
+   {
+    "q": "筆者の主張に最も近いものはどれですか。",
+    "options": [
+     "機械翻訳を使わずに外国語を学ぶべきだ",
+     "流暢に話せるようになることが最も重要だ",
+     "実用のためだけに外国語を学ぶべきだ",
+     "言葉の背後にある考え方を理解しようとすることが大切だ"
+    ],
+    "answer": 3,
+    "explain": "「異なる言葉の背後にある思考の型に、自ら分け入っていく姿勢」; 人間は「わかる」ことに力を注ぐべき."
+   }
+  ]
+ },
+ {
+  "id": "r-n1-3",
+  "level": 1,
+  "title": "沈黙の意味",
+  "title_vi": "Ý nghĩa của sự im lặng",
+  "text": "会議の場で発言しない人は、意見を持っていないとみなされがちである。とりわけ、議論を通じて合意を形成することを重んじる組織においては、沈黙はしばしば消極性や無関心の表れと受け取られる。だが、沈黙とは本当に「何もしていない」状態なのだろうか。\n私の知る限り、優れた聞き手ほど口数が少ない。彼らは相手の言葉を最後まで遮らずに受け止め、その背後にある迷いや本音にまで耳を澄ませている。そして、ここぞという場面で発せられる短い一言が、議論の流れを一変させることもある。彼らにとって沈黙は、思考を深めるための積極的な時間にほかならない。\nまた、日本語の会話には、言葉にしないことで相手への配慮を示すという側面がある。すべてを言い尽くさず、相手に察する余地を残すこと。それは曖昧さとして批判されることもあるが、相手の解釈を信頼する一種の敬意とも言える。\nもっとも、沈黙が常に美徳であるわけではない。言うべきことを言わずに済ませる沈黙は、問題を先送りし、時に誰かを傷つける。肝心なのは、沈黙そのものの善し悪しを問うことではなく、その沈黙が何を生み出しているのかを見極めることだろう。\n発言の多さで貢献度を測りがちな今日だからこそ、言葉と言葉のあいだにある時間の豊かさを、改めて見直してみる価値があるのではないか。",
+  "translation": "Trong cuộc họp, người không phát biểu thường bị coi là không có ý kiến. Đặc biệt trong những tổ chức coi trọng việc hình thành đồng thuận qua thảo luận, sự im lặng thường bị xem là biểu hiện của sự thụ động hay thờ ơ. Nhưng liệu im lặng có thật sự là trạng thái \"không làm gì cả\"?\nTheo những gì tôi biết, người lắng nghe càng giỏi thì càng ít lời. Họ đón nhận lời đối phương đến cùng mà không ngắt lời, lắng tai nghe cả những do dự và suy nghĩ thật ẩn đằng sau. Và một câu ngắn gọn thốt ra đúng lúc có thể làm thay đổi hẳn dòng chảy cuộc thảo luận. Với họ, im lặng chính là khoảng thời gian tích cực để đào sâu suy nghĩ.\nNgoài ra, hội thoại tiếng Nhật có khía cạnh thể hiện sự quan tâm đến đối phương bằng cách không nói thành lời. Không nói hết mọi điều, để lại khoảng trống cho đối phương tự cảm nhận. Điều đó đôi khi bị chỉ trích là mơ hồ, nhưng cũng có thể nói đó là một kiểu tôn trọng, tin tưởng vào cách hiểu của đối phương.\nDù vậy, im lặng không phải lúc nào cũng là đức tính tốt. Sự im lặng cho qua những điều cần nói sẽ trì hoãn vấn đề, có khi còn làm tổn thương ai đó. Điều cốt yếu không phải là hỏi im lặng tự thân tốt hay xấu, mà là nhận định xem sự im lặng ấy đang tạo ra điều gì.\nChính trong thời nay khi người ta hay đo mức đóng góp bằng số lần phát biểu, có lẽ đáng để nhìn nhận lại sự phong phú của khoảng thời gian nằm giữa lời nói và lời nói.",
+  "questions": [
+   {
+    "q": "筆者は、優れた聞き手にとって沈黙とはどのようなものだと述べていますか。",
+    "options": [
+     "相手に反対していることを示す手段",
+     "議論に参加したくないという意思表示",
+     "思考を深めるための積極的な時間",
+     "話す内容を忘れてしまった状態"
+    ],
+    "answer": 2,
+    "explain": "「彼らにとって沈黙は、思考を深めるための積極的な時間にほかならない」."
+   },
+   {
+    "q": "筆者は、言葉にしないことをどのように評価していますか。",
+    "options": [
+     "相手の解釈を信頼する敬意の表れとも言える",
+     "曖昧なので避けるべきだ",
+     "日本人以外には理解できない",
+     "会議では必ず必要だ"
+    ],
+    "answer": 0,
+    "explain": "「相手の解釈を信頼する一種の敬意とも言える」, dù cũng có thể bị chỉ trích là mơ hồ."
+   },
+   {
+    "q": "筆者が最も言いたいことは何ですか。",
+    "options": [
+     "沈黙は常に美徳である",
+     "会議ではできるだけ多く発言すべきだ",
+     "沈黙は問題を先送りするので避けるべきだ",
+     "沈黙が何を生み出しているかを見極め、その価値を見直すべきだ"
+    ],
+    "answer": 3,
+    "explain": "Đoạn cuối: 「その沈黙が何を生み出しているのかを見極める」 và 「改めて見直してみる価値がある」."
+   }
+  ]
+ },
+ {
+  "id": "r-n1-4",
+  "level": 1,
+  "title": "老舗が守るもの",
+  "title_vi": "Điều mà các cửa hàng lâu đời gìn giữ",
+  "text": "創業から二百年を超える和菓子店の主人に話を聞く機会があった。店の看板商品である羊羹は、江戸時代からほとんど製法を変えていないという。ところが、話を聞き進めるうちに、意外な事実が明らかになった。実は、砂糖の量や小豆の煮方は、時代ごとに少しずつ調整されてきたというのである。\n「昔の人と今の人とでは、甘さの感じ方が違いますから」と主人は笑った。「同じ味を守るために、作り方を変え続けているんです」。\nこの言葉は、伝統というものの本質を鋭く突いているように思われる。私たちはともすると、伝統を「変えてはならないもの」と考えがちだ。しかし、時代も人も絶えず移り変わる以上、形だけを固守していては、かえってその中身が失われてしまう。客が「昔と変わらない味だ」と感じ続けられるのは、裏で絶え間ない工夫が重ねられているからこそなのだ。\n一方で、主人は流行に安易に乗ることには慎重だった。新商品の開発を勧められることも多いが、店の根幹にかかわる部分には決して手を加えないという。何を変え、何を変えないのか。その判断の軸がぶれないことこそが、老舗を老舗たらしめているのだろう。\n変化の激しい現代において、多くの企業が「革新」を掲げる。だが、革新とは過去を否定することではなく、守るべきものを見定めたうえでの、静かな挑戦の積み重ねなのかもしれない。",
+  "translation": "Tôi đã có dịp nghe chủ một tiệm bánh kẹo Nhật hơn 200 năm tuổi kể chuyện. Nghe nói món yōkan – sản phẩm chủ lực của tiệm – gần như không thay đổi cách làm từ thời Edo. Thế nhưng, càng nghe, một sự thật bất ngờ càng lộ ra: thực ra lượng đường và cách nấu đậu đỏ đã được điều chỉnh dần qua từng thời đại.\n\"Người xưa và người nay cảm nhận độ ngọt khác nhau mà,\" ông chủ cười. \"Để giữ được cùng một hương vị, chúng tôi phải liên tục thay đổi cách làm.\"\nCâu nói này dường như chạm đúng vào bản chất của cái gọi là truyền thống. Chúng ta thường có xu hướng nghĩ truyền thống là \"thứ không được thay đổi\". Nhưng chừng nào thời đại và con người còn không ngừng biến chuyển, nếu chỉ khư khư giữ lấy hình thức thì ngược lại nội dung sẽ mất đi. Khách hàng sở dĩ vẫn cảm thấy \"hương vị không khác ngày xưa\" chính là nhờ những nỗ lực cải tiến không ngừng ở phía sau.\nMặt khác, ông chủ lại thận trọng với việc dễ dãi chạy theo trào lưu. Dù thường được khuyên phát triển sản phẩm mới, ông nói tuyệt đối không động đến những phần liên quan đến gốc rễ của tiệm. Thay đổi cái gì, không thay đổi cái gì. Chính việc trục phán đoán ấy không lung lay mới làm nên một cửa hàng lâu đời đúng nghĩa.\nTrong thời hiện đại biến động dữ dội, nhiều doanh nghiệp giương cao khẩu hiệu \"đổi mới\". Nhưng có lẽ đổi mới không phải là phủ nhận quá khứ, mà là sự tích lũy những thử thách lặng lẽ sau khi đã xác định rõ điều cần gìn giữ.",
+  "questions": [
+   {
+    "q": "「意外な事実」とは何ですか。",
+    "options": [
+     "羊羹の製法が江戸時代から全く変わっていないこと",
+     "店が新商品を次々に開発していること",
+     "砂糖の量や小豆の煮方が時代ごとに調整されてきたこと",
+     "客の好みが昔から変わらないこと"
+    ],
+    "answer": 2,
+    "explain": "「砂糖の量や小豆の煮方は、時代ごとに少しずつ調整されてきた」."
+   },
+   {
+    "q": "主人の「同じ味を守るために、作り方を変え続けている」という言葉の意味として、最も適当なものはどれですか。",
+    "options": [
+     "人々の味覚が変わるので、同じ味だと感じてもらうには調整が必要だ",
+     "材料が手に入りにくくなったので、作り方を変えざるを得ない",
+     "新しい客を増やすために、味を変えている",
+     "職人が代わるたびに、作り方が変わってしまう"
+    ],
+    "answer": 0,
+    "explain": "Vì 「甘さの感じ方が違います」 nên phải điều chỉnh để khách vẫn thấy cùng một hương vị."
+   },
+   {
+    "q": "筆者は、老舗を老舗たらしめているものは何だと考えていますか。",
+    "options": [
+     "流行を積極的に取り入れること",
+     "何を変え何を変えないかという判断の軸がぶれないこと",
+     "昔の製法を一切変えないこと",
+     "長い歴史を宣伝すること"
+    ],
+    "answer": 1,
+    "explain": "「その判断の軸がぶれないことこそが、老舗を老舗たらしめているのだろう」."
+   }
+  ]
+ },
+ {
+  "id": "r-n1-5",
+  "level": 1,
+  "title": "写真と記憶",
+  "title_vi": "Ảnh chụp và ký ức",
+  "text": "旅先で美しい景色に出会うと、私たちはほとんど反射的にスマートフォンを取り出す。撮影した写真は瞬時に保存され、いつでも見返すことができる。記録という点では、これほど確かな方法はないだろう。\nところが、ある心理学の実験によれば、展示物を写真に撮った人は、ただ眺めただけの人に比べて、その細部をよく覚えていなかったという。カメラに記録を任せた安心感から、脳が自ら記憶しようとする働きを緩めてしまうのではないか、というのが研究者の見立てである。\nこの結果に、私は思い当たる節がある。数年前に訪れた海辺の町の写真は何百枚と残っているのに、そこで何を感じたのかは驚くほど曖昧なのだ。それに対して、カメラを持たずに歩いた子どもの頃の夏祭りは、夜店の灯りや焦げた醤油の匂いまで、今でもありありと思い出すことができる。\nもちろん、写真の価値を否定するつもりはない。色褪せていく記憶を補い、時を経て誰かと思い出を分かち合うことを可能にしてくれるのは、やはり写真である。ただ、レンズ越しに世界を切り取ることに夢中になるあまり、目の前の瞬間を全身で味わうことがおろそかになっているとしたら、それは本末転倒と言わざるを得ない。\n時には、カメラをかばんにしまったまま歩いてみるのも悪くない。記録には残らなくとも、記憶には深く刻まれる風景があるはずだ。",
+  "translation": "Khi gặp cảnh đẹp nơi đất khách, chúng ta gần như phản xạ rút ngay điện thoại ra. Ảnh chụp được lưu lại tức thì và có thể xem lại bất cứ lúc nào. Xét về mặt ghi chép, có lẽ không có cách nào chắc chắn hơn thế.\nThế nhưng, theo một thí nghiệm tâm lý học, những người chụp ảnh hiện vật trưng bày lại nhớ chi tiết kém hơn so với những người chỉ ngắm nhìn. Các nhà nghiên cứu nhận định rằng phải chăng vì yên tâm đã giao việc ghi lại cho máy ảnh, não bộ đã nới lỏng hoạt động tự ghi nhớ.\nVới kết quả này, tôi thấy có điều đúng với mình. Ảnh về thị trấn ven biển tôi đến thăm vài năm trước còn lại hàng trăm tấm, vậy mà mình đã cảm thấy gì ở đó thì mơ hồ đến kinh ngạc. Ngược lại, lễ hội mùa hè thời thơ ấu mà tôi đi dạo không mang máy ảnh, đến giờ tôi vẫn nhớ rõ mồn một, từ ánh đèn các quầy hàng đêm đến mùi nước tương cháy xém.\nTất nhiên, tôi không có ý phủ nhận giá trị của ảnh. Thứ bù đắp cho ký ức đang phai nhạt, và giúp ta chia sẻ kỷ niệm với ai đó sau nhiều năm, vẫn là ảnh chụp. Chỉ là, nếu vì mải mê cắt lấy thế giới qua ống kính mà ta lơ là việc cảm nhận khoảnh khắc trước mắt bằng toàn bộ cơ thể, thì phải nói đó là đặt ngược gốc ngọn.\nThỉnh thoảng, thử để máy ảnh trong túi mà dạo bước cũng không tệ. Hẳn sẽ có những phong cảnh dù không được ghi lại nhưng lại khắc sâu trong ký ức.",
+  "questions": [
+   {
+    "q": "実験の結果について、研究者はどのように考えていますか。",
+    "options": [
+     "写真を撮ると、脳が自分で覚えようとしなくなる",
+     "写真を撮る人はもともと記憶力が弱い",
+     "写真を見返せば記憶はよみがえる",
+     "展示物が複雑すぎて覚えられなかった"
+    ],
+    "answer": 0,
+    "explain": "「カメラに記録を任せた安心感から、脳が自ら記憶しようとする働きを緩めてしまう」."
+   },
+   {
+    "q": "筆者が子どもの頃の夏祭りの例を挙げたのは、何を示すためですか。",
+    "options": [
+     "子どもの頃のほうが記憶力が優れていたこと",
+     "夏祭りは写真に撮るべきではないこと",
+     "カメラを持たずに体験したことは鮮明に記憶に残ること",
+     "昔は写真を撮る習慣がなかったこと"
+    ],
+    "answer": 2,
+    "explain": "Đối lập với ảnh bờ biển: không mang máy ảnh nhưng vẫn nhớ rõ mồn một."
+   },
+   {
+    "q": "筆者の考えに合うものはどれですか。",
+    "options": [
+     "旅行では写真を撮るべきではない",
+     "写真は記憶を補うので、できるだけ多く撮るべきだ",
+     "写真には価値がない",
+     "写真の価値は認めつつも、目の前の瞬間を味わうことを大切にすべきだ"
+    ],
+    "answer": 3,
+    "explain": "Tác giả 「写真の価値を否定するつもりはない」 nhưng cảnh báo việc lơ là cảm nhận khoảnh khắc (本末転倒)."
+   }
+  ]
+ },
+ {
+  "id": "r-n1-6",
+  "level": 1,
+  "title": "「間」の美学",
+  "title_vi": "Mỹ học của \"ma\" (khoảng trống)",
+  "text": "日本の伝統的な芸術には、「間」と呼ばれる独特の感覚がある。水墨画の広い余白、能の舞台における静止、あるいは落語家が話の途中にふと置く沈黙。いずれも、何もない部分が、むしろ作品全体に緊張感と奥行きを与えている。\n西洋の古典絵画が画面の隅々まで描き込むことで世界を表現しようとしたのに対し、水墨画は描かないことで、見る者の想像力に働きかける。霧に包まれた山の姿は、輪郭がはっきりしないからこそ、かえって無限の広がりを感じさせるのである。ここでの余白は、単なる空白ではなく、鑑賞者が自らの経験や感情を投影する場として機能している。\n興味深いのは、この感覚が芸術にとどまらず、日常生活の中にも息づいている点だ。たとえば、茶室の簡素なしつらえや、家具の少ない和室の空間は、物を置かないことによって、そこにいる人の心にゆとりを生み出す。\n翻って現代社会を見れば、私たちは情報や予定で隙間なく埋め尽くされた日々を送っている。スマートフォンの画面には絶え間なく通知が届き、少しでも空いた時間があれば、何かで埋めずにはいられない。しかし、余白を恐れて詰め込むほど、一つ一つの物事を深く味わう余裕は失われていく。\n「間」の美学が私たちに教えてくれるのは、満たすことだけが豊かさではないということだ。あえて空けておくことの意味を、今一度問い直してみたい。",
+  "translation": "Trong nghệ thuật truyền thống Nhật Bản có một cảm thức đặc biệt gọi là \"ma\" (khoảng trống/quãng lặng). Khoảng trống rộng trong tranh thủy mặc, những khoảnh khắc tĩnh lặng trên sân khấu kịch Nō, hay quãng im lặng mà nghệ nhân rakugo bất chợt đặt vào giữa câu chuyện. Ở tất cả, chính phần trống không lại đem đến sự căng thẳng và chiều sâu cho toàn bộ tác phẩm.\nTrong khi hội họa cổ điển phương Tây tìm cách thể hiện thế giới bằng việc vẽ kín đến từng góc khung tranh, thì tranh thủy mặc tác động đến trí tưởng tượng của người xem bằng việc không vẽ. Hình dáng ngọn núi chìm trong sương, chính vì đường nét không rõ ràng mà lại gợi cảm giác bao la vô tận. Khoảng trống ở đây không đơn thuần là chỗ bỏ không, mà đóng vai trò là nơi người thưởng thức phóng chiếu trải nghiệm và cảm xúc của chính mình.\nĐiều thú vị là cảm thức này không dừng ở nghệ thuật mà còn sống động trong đời thường. Chẳng hạn, cách bài trí giản dị của phòng trà hay không gian phòng kiểu Nhật ít đồ đạc, bằng việc không bày đồ vật, đã tạo ra sự thư thái trong lòng người ở đó.\nNhìn lại xã hội hiện đại, chúng ta đang sống những ngày bị lấp kín bởi thông tin và lịch trình. Màn hình điện thoại liên tục nhận thông báo, hễ có chút thời gian trống là không thể không lấp đầy bằng thứ gì đó. Thế nhưng, càng sợ khoảng trống mà nhồi nhét, ta càng mất đi sự thong thả để cảm nhận sâu sắc từng sự việc.\nĐiều mà mỹ học \"ma\" dạy chúng ta là: lấp đầy không phải là sự phong phú duy nhất. Tôi muốn một lần nữa đặt lại câu hỏi về ý nghĩa của việc cố ý để trống.",
+  "questions": [
+   {
+    "q": "水墨画の余白について、筆者はどのように説明していますか。",
+    "options": [
+     "描く時間がなかったために残された部分",
+     "鑑賞者が自分の経験や感情を投影する場",
+     "西洋絵画をまねたもの",
+     "作品の価値を下げるもの"
+    ],
+    "answer": 1,
+    "explain": "「鑑賞者が自らの経験や感情を投影する場として機能している」."
+   },
+   {
+    "q": "茶室や和室の例は、何を示すために挙げられていますか。",
+    "options": [
+     "日本の住宅が狭いこと",
+     "「間」の感覚が日常生活にも見られること",
+     "和室は掃除がしやすいこと",
+     "茶道が芸術の一つであること"
+    ],
+    "answer": 1,
+    "explain": "「この感覚が芸術にとどまらず、日常生活の中にも息づいている」 – ví dụ minh họa cho ý này."
+   },
+   {
+    "q": "筆者が現代社会について問題だと考えていることは何ですか。",
+    "options": [
+     "伝統芸術を学ぶ人が減っていること",
+     "スマートフォンの性能が低いこと",
+     "余白を恐れて詰め込み、物事を深く味わう余裕を失っていること",
+     "予定を立てない人が増えていること"
+    ],
+    "answer": 2,
+    "explain": "「余白を恐れて詰め込むほど、一つ一つの物事を深く味わう余裕は失われていく」."
+   }
+  ]
+ },
+ {
+  "id": "r-n1-7",
+  "level": 1,
+  "title": "美術館休館と今後の運営について",
+  "title_vi": "Về việc bảo tàng tạm đóng cửa và hoạt động sắp tới",
+  "text": "市立美術館 休館および今後の運営方針に関するお知らせ\n\n平素より当館の活動にご理解とご支援を賜り、厚く御礼申し上げます。\n当館は、開館以来四十年余りにわたり、地域の芸術文化の拠点として多くの皆様にご利用いただいてまいりました。しかしながら、建物の老朽化が進み、空調設備や耐震性能に関して早急な対応が必要と判断されたため、来年四月一日より約二年間、全館を休館し、大規模な改修工事を実施することといたしました。\n休館期間中も、美術に触れる機会を途絶えさせることのないよう、以下の取り組みを予定しております。第一に、所蔵作品の一部を市内の図書館や公民館に巡回させる「まちかど展示」を定期的に開催いたします。第二に、所蔵品約三千点の高精細画像をインターネット上で順次公開いたします。第三に、学芸員が市内の小中学校を訪問し、作品解説を行う出張授業を拡充いたします。\nなお、改修後は、従来の展示室に加え、市民の皆様が創作活動に利用できる工房や、乳幼児連れの方も気兼ねなく過ごせる休憩スペースを新設する予定です。「鑑賞する場」から「参加し、交流する場」へと美術館の役割を広げていくことが、今回の改修の大きな目的の一つでございます。\n皆様には長期間にわたりご不便をおかけいたしますが、何卒ご理解賜りますようお願い申し上げます。",
+  "translation": "Thông báo về việc tạm đóng cửa và phương châm hoạt động sắp tới của Bảo tàng Mỹ thuật Thành phố\n\nXin chân thành cảm ơn quý vị đã luôn thấu hiểu và ủng hộ hoạt động của bảo tàng.\nTừ khi mở cửa đến nay, trong hơn 40 năm, bảo tàng đã được đông đảo quý vị sử dụng như một trung tâm văn hóa nghệ thuật của địa phương. Tuy nhiên, do tòa nhà ngày càng xuống cấp, và đã xác định cần xử lý khẩn cấp về hệ thống điều hòa và khả năng chống động đất, từ ngày 1 tháng 4 năm sau, bảo tàng sẽ đóng cửa toàn bộ trong khoảng 2 năm để tiến hành cải tạo quy mô lớn.\nTrong thời gian đóng cửa, để không làm gián đoạn cơ hội tiếp xúc với mỹ thuật, chúng tôi dự kiến thực hiện các hoạt động sau. Thứ nhất, định kỳ tổ chức \"Triển lãm góc phố\", luân chuyển một phần tác phẩm sưu tập đến các thư viện và nhà văn hóa trong thành phố. Thứ hai, lần lượt công bố trên internet hình ảnh độ phân giải cao của khoảng 3.000 hiện vật sưu tập. Thứ ba, mở rộng các buổi dạy ngoại khóa, trong đó các chuyên viên bảo tàng đến thăm các trường tiểu học và trung học cơ sở trong thành phố để giới thiệu tác phẩm.\nNgoài ra, sau khi cải tạo, ngoài các phòng trưng bày hiện có, dự kiến sẽ xây mới xưởng sáng tác mà người dân có thể sử dụng cho hoạt động sáng tạo, và không gian nghỉ ngơi nơi người đi cùng trẻ nhỏ cũng có thể thoải mái lưu lại. Mở rộng vai trò của bảo tàng từ \"nơi thưởng lãm\" sang \"nơi tham gia và giao lưu\" là một trong những mục đích lớn của đợt cải tạo lần này.\nChúng tôi rất xin lỗi vì sẽ gây bất tiện cho quý vị trong thời gian dài, kính mong quý vị thông cảm.",
+  "questions": [
+   {
+    "q": "美術館が休館する主な理由は何ですか。",
+    "options": [
+     "来館者が減ったため",
+     "建物が古くなり、設備や耐震性の対応が必要になったため",
+     "所蔵作品を整理するため",
+     "運営費が不足したため"
+    ],
+    "answer": 1,
+    "explain": "「建物の老朽化が進み、空調設備や耐震性能に関して早急な対応が必要」."
+   },
+   {
+    "q": "休館中の取り組みとして、本文に書かれていないものはどれですか。",
+    "options": [
+     "図書館や公民館での作品展示",
+     "所蔵品の画像をインターネットで公開すること",
+     "学芸員による学校での授業",
+     "他の美術館での特別展の開催"
+    ],
+    "answer": 3,
+    "explain": "Bài chỉ nêu ba hoạt động; không nhắc đến triển lãm đặc biệt ở bảo tàng khác."
+   },
+   {
+    "q": "今回の改修の目的として、筆者が挙げているものはどれですか。",
+    "options": [
+     "美術館を鑑賞だけでなく参加・交流の場にすること",
+     "展示室を減らして事務所を広げること",
+     "入館料を値上げすること",
+     "海外の作品を多く集めること"
+    ],
+    "answer": 0,
+    "explain": "「『鑑賞する場』から『参加し、交流する場』へと美術館の役割を広げていくこと」."
+   }
+  ]
+ },
+ {
+  "id": "r-n1-8",
+  "level": 1,
+  "title": "ゆっくり読むということ",
+  "title_vi": "Về việc đọc chậm",
+  "text": "速読術の本が書店の棚に並ぶようになって久しい。限られた時間の中で、いかに多くの情報を効率よく取り込むか。そうした要請に応えるべく、私たちは文章を「読む」というより、むしろ「処理する」ようになりつつある。\nもちろん、資料に目を通して要点をつかむといった場面では、速く読む技術は大いに役に立つ。しかし、すべての読書が同じ速度でなされるべきだとは思わない。とりわけ文学作品において、ゆっくり読むことでしか得られないものが確かに存在する。\nある小説を学生時代に読んだときには、筋を追うことに精一杯で、何も心に残らなかった。ところが、十数年を経て、一文一文を声に出すようにして読み返したとき、以前は見過ごしていた何気ない描写に、登場人物の深い孤独が込められていることに気づき、思わず本を閉じて考え込んでしまった。言葉の選び方、文のリズム、行間に漂う沈黙。そうしたものは、急いで読む者の前には決して姿を現さない。\nゆっくり読むとは、言い換えれば、書き手が費やした時間に、読み手もまた自分の時間を差し出すことなのだろう。そこには、効率という尺度では測りきれない、他者との静かな対話がある。\n情報があふれ、誰もが時間に追われる時代にあって、一冊の本と向き合い、立ち止まりながら読み進めることは、一種の贅沢であると同時に、ささやかな抵抗でもあるのかもしれない。",
+  "translation": "Đã lâu rồi những cuốn sách về kỹ thuật đọc nhanh được bày trên kệ các hiệu sách. Làm sao để tiếp nhận hiệu quả nhiều thông tin nhất trong thời gian có hạn. Để đáp ứng đòi hỏi đó, chúng ta đang dần chuyển sang \"xử lý\" văn bản hơn là \"đọc\".\nTất nhiên, trong những tình huống như lướt tài liệu để nắm ý chính, kỹ thuật đọc nhanh rất hữu ích. Nhưng tôi không cho rằng mọi việc đọc đều nên diễn ra với cùng một tốc độ. Đặc biệt với tác phẩm văn học, chắc chắn có những điều chỉ có được nhờ đọc chậm.\nKhi đọc một cuốn tiểu thuyết hồi còn là sinh viên, tôi chỉ dốc sức theo dõi cốt truyện và không đọng lại gì trong lòng. Thế nhưng, hơn mười năm sau, khi đọc lại từng câu như thể đọc thành tiếng, tôi nhận ra trong những đoạn miêu tả tưởng như vô tình mà trước kia mình bỏ qua lại chứa đựng nỗi cô đơn sâu thẳm của nhân vật, và bất giác gấp sách lại ngồi suy nghĩ. Cách chọn từ, nhịp điệu câu văn, sự im lặng lơ lửng giữa các dòng chữ. Những điều đó không bao giờ hiện ra trước người đọc vội vàng.\nĐọc chậm, nói cách khác, có lẽ là việc người đọc cũng dâng tặng thời gian của mình đáp lại thời gian mà người viết đã bỏ ra. Ở đó có một cuộc đối thoại lặng lẽ với người khác mà thước đo hiệu quả không thể đo hết.\nTrong thời đại thông tin tràn ngập và ai cũng bị thời gian đuổi theo, việc đối diện với một cuốn sách, vừa đọc vừa dừng lại, có lẽ vừa là một sự xa xỉ, đồng thời cũng là một sự kháng cự nhỏ bé.",
+  "questions": [
+   {
+    "q": "筆者は速く読む技術についてどのように考えていますか。",
+    "options": [
+     "まったく役に立たない",
+     "場面によっては役に立つが、すべての読書に向いているわけではない",
+     "文学作品を読むときに最も役に立つ",
+     "すべての人が身につけるべきだ"
+    ],
+    "answer": 1,
+    "explain": "「資料に目を通して要点をつかむ…場面では…大いに役に立つ。しかし、すべての読書が同じ速度でなされるべきだとは思わない」."
+   },
+   {
+    "q": "小説を読み返したとき、筆者は何に気づきましたか。",
+    "options": [
+     "筋が思っていたより複雑だったこと",
+     "学生時代の読み方が正しかったこと",
+     "何気ない描写に登場人物の深い孤独が込められていたこと",
+     "声に出して読むと速く読めること"
+    ],
+    "answer": 2,
+    "explain": "「何気ない描写に、登場人物の深い孤独が込められていることに気づき」."
+   },
+   {
+    "q": "筆者によると、ゆっくり読むとはどういうことですか。",
+    "options": [
+     "書き手が費やした時間に、読み手も自分の時間を差し出すこと",
+     "時間を無駄にすること",
+     "情報を効率よく処理すること",
+     "同じ本を何度も読むこと"
+    ],
+    "answer": 0,
+    "explain": "「書き手が費やした時間に、読み手もまた自分の時間を差し出すこと」."
+   }
+  ]
+ }
+]

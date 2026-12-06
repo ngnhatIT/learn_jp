@@ -1,0 +1,3602 @@
+{
+ "v1-0": {
+  "w": "現像",
+  "vi": "rửa phim, tráng phim (hiện tượng)"
+ },
+ "v1-1": {
+  "w": "原則",
+  "vi": "nguyên tắc, quy tắc chung"
+ },
+ "v1-2": {
+  "w": "見地",
+  "vi": "quan điểm, lập trường, góc nhìn (kiến địa)"
+ },
+ "v1-3": {
+  "w": "現地",
+  "vi": "tại chỗ, hiện trường; địa phương (hiện địa)"
+ },
+ "v1-4": {
+  "w": "限定",
+  "vi": "giới hạn, hạn định (hạn định)"
+ },
+ "v1-5": {
+  "w": "原点",
+  "vi": "điểm xuất phát, khởi điểm; gốc tọa độ (nguyên điểm)"
+ },
+ "v1-6": {
+  "w": "原典",
+  "vi": "nguyên bản, nguyên tác, văn bản gốc (nguyên điển)"
+ },
+ "v1-7": {
+  "w": "原爆",
+  "vi": "bom nguyên tử"
+ },
+ "v1-8": {
+  "w": "原文",
+  "vi": "nguyên văn, bản gốc"
+ },
+ "v1-9": {
+  "w": "厳密",
+  "vi": "nghiêm ngặt, chặt chẽ, chính xác (nghiêm mật)"
+ },
+ "v1-10": {
+  "w": "賢明",
+  "vi": "sáng suốt, khôn ngoan (hiền minh)"
+ },
+ "v1-11": {
+  "w": "倹約",
+  "vi": "tiết kiệm, cần kiệm (kiệm ước)"
+ },
+ "v1-12": {
+  "w": "原油",
+  "vi": "dầu thô"
+ },
+ "v1-13": {
+  "w": "兼用",
+  "vi": "dùng chung, kiêm dụng, dùng cho nhiều mục đích"
+ },
+ "v1-14": {
+  "w": "権力",
+  "vi": "quyền lực"
+ },
+ "v1-15": {
+  "w": "言論",
+  "vi": "ngôn luận"
+ },
+ "v1-16": {
+  "w": "故～",
+  "vi": "cố, đã mất (cố ~)"
+ },
+ "v1-17": {
+  "w": "語彙",
+  "vi": "từ vựng"
+ },
+ "v1-18": {
+  "w": "恋する",
+  "vi": "yêu, phải lòng"
+ },
+ "v1-19": {
+  "w": "甲",
+  "vi": "giáp (bậc nhất); mai, vỏ cứng"
+ },
+ "v1-20": {
+  "w": "～光",
+  "vi": "ánh sáng (quang)"
+ },
+ "v1-21": {
+  "w": "好意",
+  "vi": "thiện ý, thiện cảm, lòng tốt (hảo ý)"
+ },
+ "v1-22": {
+  "w": "行為",
+  "vi": "hành vi, việc làm"
+ },
+ "v1-23": {
+  "w": "合意",
+  "vi": "thỏa thuận, nhất trí, đồng ý (hợp ý)"
+ },
+ "v1-24": {
+  "w": "工学",
+  "vi": "ngành kỹ thuật, kỹ thuật học (công học)"
+ },
+ "v1-25": {
+  "w": "抗議",
+  "vi": "phản đối, kháng nghị"
+ },
+ "v1-26": {
+  "w": "合議",
+  "vi": "hội ý, bàn bạc, hợp nghị"
+ },
+ "v1-27": {
+  "w": "皇居",
+  "vi": "Hoàng cung (Hoàng cư)"
+ },
+ "v1-28": {
+  "w": "好況",
+  "vi": "kinh tế phồn thịnh, thời kỳ thịnh vượng (hảo huống)"
+ },
+ "v1-29": {
+  "w": "鉱業",
+  "vi": "ngành khai khoáng (khoáng nghiệp)"
+ },
+ "v1-30": {
+  "w": "興業",
+  "vi": "khởi nghiệp, chấn hưng công nghiệp (hưng nghiệp)"
+ },
+ "v1-31": {
+  "w": "高原",
+  "vi": "cao nguyên"
+ },
+ "v1-32": {
+  "w": "交互",
+  "vi": "luân phiên, xen kẽ, qua lại (giao hỗ)"
+ },
+ "v1-33": {
+  "w": "煌々と",
+  "vi": "sáng rực, sáng chói"
+ },
+ "v1-34": {
+  "w": "考古学",
+  "vi": "khảo cổ học"
+ },
+ "v1-35": {
+  "w": "工作",
+  "vi": "làm thủ công; vận động ngầm, hoạt động bí mật (công tác)"
+ },
+ "v1-36": {
+  "w": "耕作",
+  "vi": "cày cấy, canh tác"
+ },
+ "v1-37": {
+  "w": "鉱山",
+  "vi": "mỏ khoáng sản (khoáng sơn)"
+ },
+ "v1-38": {
+  "w": "講習",
+  "vi": "khóa học ngắn hạn, lớp tập huấn (giảng tập)"
+ },
+ "v1-39": {
+  "w": "口述",
+  "vi": "trình bày bằng miệng, khẩu thuật"
+ },
+ "v1-40": {
+  "w": "控除",
+  "vi": "khấu trừ (khống trừ)"
+ },
+ "v1-41": {
+  "w": "交渉",
+  "vi": "đàm phán, thương lượng (giao thiệp)"
+ },
+ "v1-42": {
+  "w": "高尚",
+  "vi": "cao thượng, thanh cao, tao nhã"
+ },
+ "v1-43": {
+  "w": "向上",
+  "vi": "nâng cao, tiến bộ, cải thiện (hướng thượng)"
+ },
+ "v1-44": {
+  "w": "行進",
+  "vi": "diễu hành, hành tiến"
+ },
+ "v1-45": {
+  "w": "香辛料",
+  "vi": "gia vị cay, hương liệu (hương tân liệu)"
+ },
+ "v1-46": {
+  "w": "降水",
+  "vi": "lượng mưa, giáng thủy"
+ },
+ "v1-47": {
+  "w": "洪水",
+  "vi": "lũ lụt, hồng thủy"
+ },
+ "v1-48": {
+  "w": "合成",
+  "vi": "tổng hợp, hợp thành"
+ },
+ "v1-49": {
+  "w": "公然",
+  "vi": "công khai, công nhiên"
+ },
+ "v1-50": {
+  "w": "抗争",
+  "vi": "đấu tranh, xung đột, kháng tranh"
+ },
+ "v1-51": {
+  "w": "構想",
+  "vi": "ý tưởng, kế hoạch, cấu tứ (cấu tưởng)"
+ },
+ "v1-52": {
+  "w": "後退",
+  "vi": "lùi lại, thoái lui, suy thoái (hậu thoái)"
+ },
+ "v1-53": {
+  "w": "光沢",
+  "vi": "độ bóng, nước bóng (quang trạch)"
+ },
+ "v1-54": {
+  "w": "公団",
+  "vi": "tổng công ty nhà nước, doanh nghiệp công"
+ },
+ "v1-55": {
+  "w": "好調",
+  "vi": "thuận lợi, tình trạng tốt, suôn sẻ (hảo điệu)"
+ },
+ "v1-56": {
+  "w": "口頭",
+  "vi": "bằng miệng, vấn đáp (khẩu đầu)"
+ },
+ "v1-57": {
+  "w": "講読",
+  "vi": "đọc hiểu, đọc và giảng giải (giảng độc)"
+ },
+ "v1-58": {
+  "w": "購読",
+  "vi": "đặt mua dài hạn (báo, tạp chí) (cấu độc)"
+ },
+ "v1-59": {
+  "w": "購入",
+  "vi": "mua, mua sắm (cấu nhập)"
+ },
+ "v1-60": {
+  "w": "公認",
+  "vi": "công nhận chính thức (công nhận)"
+ },
+ "v1-61": {
+  "w": "光熱費",
+  "vi": "chi phí điện, ga, nhiên liệu (quang nhiệt phí)"
+ },
+ "v1-62": {
+  "w": "購買",
+  "vi": "mua, mua sắm (cấu mãi)"
+ },
+ "v1-63": {
+  "w": "好評",
+  "vi": "được đánh giá cao, được hoan nghênh (hảo bình)"
+ },
+ "v1-64": {
+  "w": "交付",
+  "vi": "cấp, cấp phát (giấy tờ) (giao phó)"
+ },
+ "v1-65": {
+  "w": "公募",
+  "vi": "tuyển công khai, kêu gọi công chúng (công mộ)"
+ },
+ "v1-66": {
+  "w": "巧妙",
+  "vi": "khéo léo, tinh xảo, xảo diệu"
+ },
+ "v1-67": {
+  "w": "公用",
+  "vi": "việc công; công dụng; chi phí công (công dụng)"
+ },
+ "v1-68": {
+  "w": "小売",
+  "vi": "bán lẻ"
+ },
+ "v1-69": {
+  "w": "効率",
+  "vi": "hiệu suất, hiệu quả"
+ },
+ "v1-70": {
+  "w": "公立",
+  "vi": "công lập"
+ },
+ "v1-71": {
+  "w": "護衛",
+  "vi": "hộ vệ, bảo vệ, hộ tống"
+ },
+ "v1-72": {
+  "w": "コーナー",
+  "vi": "góc; gian hàng, chuyên mục"
+ },
+ "v1-73": {
+  "w": "小柄",
+  "vi": "nhỏ người, vóc nhỏ; hoa văn nhỏ"
+ },
+ "v1-74": {
+  "w": "小切手",
+  "vi": "séc, ngân phiếu"
+ },
+ "v1-75": {
+  "w": "国産",
+  "vi": "sản xuất trong nước, hàng nội (quốc sản)"
+ },
+ "v1-76": {
+  "w": "国定",
+  "vi": "do nhà nước quy định, quốc định"
+ },
+ "v1-77": {
+  "w": "告白",
+  "vi": "thú nhận, thổ lộ; tỏ tình (cáo bạch)"
+ },
+ "v1-78": {
+  "w": "国防",
+  "vi": "quốc phòng"
+ },
+ "v1-79": {
+  "w": "国有",
+  "vi": "quốc hữu, thuộc sở hữu nhà nước"
+ },
+ "v1-80": {
+  "w": "極楽",
+  "vi": "cực lạc, thiên đường"
+ },
+ "v1-81": {
+  "w": "国連",
+  "vi": "Liên Hợp Quốc"
+ },
+ "v1-82": {
+  "w": "焦げ茶",
+  "vi": "màu nâu sẫm"
+ },
+ "v1-83": {
+  "w": "語源",
+  "vi": "nguồn gốc từ, từ nguyên (ngữ nguyên)"
+ },
+ "v1-84": {
+  "w": "心地",
+  "vi": "cảm giác, tâm trạng"
+ },
+ "v1-85": {
+  "w": "心得",
+  "vi": "hiểu biết, kiến thức; điều cần lưu ý, quy tắc"
+ },
+ "v1-86": {
+  "w": "心掛け",
+  "vi": "tinh thần, thái độ, sự chú tâm"
+ },
+ "v1-87": {
+  "w": "心掛ける",
+  "vi": "ghi nhớ, lưu tâm, cố gắng"
+ },
+ "v1-88": {
+  "w": "志",
+  "vi": "chí hướng, ý chí; tấm lòng"
+ },
+ "v1-89": {
+  "w": "志す",
+  "vi": "lập chí, quyết tâm theo đuổi"
+ },
+ "v1-90": {
+  "w": "心強い",
+  "vi": "vững dạ, yên tâm, được khích lệ"
+ },
+ "v1-91": {
+  "w": "心細い",
+  "vi": "lo lắng, bất an, trơ trọi"
+ },
+ "v1-92": {
+  "w": "試み",
+  "vi": "sự thử, thử nghiệm"
+ },
+ "v1-93": {
+  "w": "試みる",
+  "vi": "thử, thử làm"
+ },
+ "v1-94": {
+  "w": "快い",
+  "vi": "dễ chịu, thoải mái, sảng khoái"
+ },
+ "v1-95": {
+  "w": "誤差",
+  "vi": "sai số (ngộ sai)"
+ },
+ "v1-96": {
+  "w": "ございます (かん)",
+  "vi": "có, là (kính ngữ)"
+ },
+ "v1-97": {
+  "w": "孤児",
+  "vi": "trẻ mồ côi (cô nhi)"
+ },
+ "v1-98": {
+  "w": "こじれる",
+  "vi": "trở nên phức tạp, rắc rối; xấu đi"
+ },
+ "v1-99": {
+  "w": "こす (みずを～)",
+  "vi": "lọc"
+ },
+ "v1-100": {
+  "w": "梢",
+  "vi": "ngọn cây"
+ },
+ "v1-101": {
+  "w": "個性",
+  "vi": "cá tính, cá tính riêng"
+ },
+ "v1-102": {
+  "w": "戸籍",
+  "vi": "hộ tịch"
+ },
+ "v1-103": {
+  "w": "古代",
+  "vi": "cổ đại"
+ },
+ "v1-104": {
+  "w": "こたつ",
+  "vi": "bàn sưởi kotatsu"
+ },
+ "v1-105": {
+  "w": "こだわる",
+  "vi": "câu nệ, kén chọn, chú trọng chi tiết"
+ },
+ "v1-106": {
+  "w": "誇張",
+  "vi": "phóng đại, cường điệu (khoa trương)"
+ },
+ "v1-107": {
+  "w": "こつ (をつかむ)",
+  "vi": "bí quyết, mẹo"
+ },
+ "v1-108": {
+  "w": "滑稽",
+  "vi": "buồn cười, hài hước, khôi hài (hoạt kê)"
+ },
+ "v1-109": {
+  "w": "国交",
+  "vi": "quan hệ ngoại giao (quốc giao)"
+ },
+ "v1-110": {
+  "w": "骨董品",
+  "vi": "đồ cổ (cốt đổng phẩm)"
+ },
+ "v1-111": {
+  "w": "固定",
+  "vi": "cố định"
+ },
+ "v1-112": {
+  "w": "事柄",
+  "vi": "sự việc, sự tình, vấn đề"
+ },
+ "v1-113": {
+  "w": "孤独",
+  "vi": "cô độc, cô đơn"
+ },
+ "v1-114": {
+  "w": "ことごとく",
+  "vi": "tất cả, toàn bộ, hết thảy"
+ },
+ "v1-115": {
+  "w": "言付け",
+  "vi": "lời nhắn"
+ },
+ "v1-116": {
+  "w": "殊に",
+  "vi": "đặc biệt là, nhất là"
+ },
+ "v1-117": {
+  "w": "粉々",
+  "vi": "vỡ vụn, tan tành"
+ },
+ "v1-118": {
+  "w": "好ましい",
+  "vi": "đáng mong muốn, dễ mến, ưa thích"
+ },
+ "v1-119": {
+  "w": "碁盤",
+  "vi": "bàn cờ vây"
+ },
+ "v1-120": {
+  "w": "個別",
+  "vi": "riêng lẻ, từng cái một (cá biệt)"
+ },
+ "v1-121": {
+  "w": "ごまかす",
+  "vi": "lừa dối, che giấu, ăn gian"
+ },
+ "v1-122": {
+  "w": "細やか",
+  "vi": "tỉ mỉ, chu đáo; nồng hậu, ấm áp"
+ },
+ "v1-123": {
+  "w": "コマーシャル",
+  "vi": "quảng cáo (trên TV, radio)"
+ },
+ "v1-124": {
+  "w": "込める",
+  "vi": "dồn vào, gửi gắm (tình cảm); bao gồm"
+ },
+ "v1-125": {
+  "w": "コメント",
+  "vi": "bình luận, nhận xét"
+ },
+ "v1-126": {
+  "w": "籠もる",
+  "vi": "ru rú, giam mình; ngột ngạt, đầy (khói, hơi)"
+ },
+ "v1-127": {
+  "w": "固有",
+  "vi": "vốn có, đặc hữu, riêng (cố hữu)"
+ },
+ "v1-128": {
+  "w": "暦",
+  "vi": "lịch"
+ },
+ "v1-129": {
+  "w": "凝らす",
+  "vi": "tập trung, dồn (tâm sức); chăm chú (nhìn)"
+ },
+ "v1-130": {
+  "w": "ごらんなさい (かん)",
+  "vi": "hãy nhìn xem; hãy thử ~ xem"
+ },
+ "v1-131": {
+  "w": "孤立",
+  "vi": "cô lập"
+ },
+ "v1-132": {
+  "w": "懲りる",
+  "vi": "rút kinh nghiệm, sợ không dám làm lại"
+ },
+ "v1-133": {
+  "w": "凝る",
+  "vi": "say mê, đam mê; cầu kỳ; mỏi, cứng (vai)"
+ },
+ "v1-134": {
+  "w": "根気",
+  "vi": "sự kiên nhẫn, bền bỉ (căn khí)"
+ },
+ "v1-135": {
+  "w": "根拠",
+  "vi": "căn cứ, cơ sở"
+ },
+ "v1-136": {
+  "w": "混血",
+  "vi": "lai, con lai (hỗn huyết)"
+ },
+ "v1-137": {
+  "w": "コンタクト (レンズ)",
+  "vi": "liên lạc, tiếp xúc; kính áp tròng"
+ },
+ "v1-138": {
+  "w": "昆虫",
+  "vi": "côn trùng"
+ },
+ "v1-139": {
+  "w": "根底",
+  "vi": "nền tảng, gốc rễ (căn để)"
+ },
+ "v1-140": {
+  "w": "混同",
+  "vi": "nhầm lẫn, lẫn lộn (hỗn đồng)"
+ },
+ "v1-141": {
+  "w": "コントラスト",
+  "vi": "tương phản, độ tương phản"
+ },
+ "v1-142": {
+  "w": "コントロール",
+  "vi": "kiểm soát, điều khiển"
+ },
+ "v1-143": {
+  "w": "コンパス",
+  "vi": "com-pa; la bàn"
+ },
+ "v1-144": {
+  "w": "根本",
+  "vi": "căn bản, gốc rễ"
+ },
+ "v1-145": {
+  "w": "財",
+  "vi": "tài sản, của cải"
+ },
+ "v1-146": {
+  "w": "再会",
+  "vi": "gặp lại, tái ngộ (tái hội)"
+ },
+ "v1-147": {
+  "w": "災害",
+  "vi": "thiên tai, thảm họa (tai hại)"
+ },
+ "v1-148": {
+  "w": "細菌",
+  "vi": "vi khuẩn (tế khuẩn)"
+ },
+ "v1-149": {
+  "w": "細工",
+  "vi": "đồ thủ công, tác phẩm tinh xảo; mánh khóe"
+ },
+ "v1-150": {
+  "w": "採掘",
+  "vi": "khai thác (mỏ) (thái quật)"
+ },
+ "v1-151": {
+  "w": "サイクル",
+  "vi": "chu kỳ, vòng tuần hoàn"
+ },
+ "v1-152": {
+  "w": "採決",
+  "vi": "biểu quyết"
+ },
+ "v1-153": {
+  "w": "再建",
+  "vi": "xây dựng lại, tái thiết"
+ },
+ "v1-154": {
+  "w": "再現",
+  "vi": "tái hiện, tái hiện lại"
+ },
+ "v1-155": {
+  "w": "財源",
+  "vi": "nguồn tài chính, nguồn thu"
+ },
+ "v1-156": {
+  "w": "在庫",
+  "vi": "hàng tồn kho (tại khố)"
+ },
+ "v1-157": {
+  "w": "採算",
+  "vi": "lỗ lãi, tính toán lợi nhuận (thái toán)"
+ },
+ "v1-158": {
+  "w": "サイズ",
+  "vi": "kích cỡ"
+ },
+ "v1-159": {
+  "w": "再生",
+  "vi": "phát lại; tái sinh, hồi sinh; tái chế"
+ },
+ "v1-160": {
+  "w": "財政",
+  "vi": "tài chính (nhà nước, tổ chức)"
+ },
+ "v1-161": {
+  "w": "最善",
+  "vi": "tốt nhất, hết sức mình (tối thiện)"
+ },
+ "v1-162": {
+  "w": "採択",
+  "vi": "chọn, thông qua (nghị quyết), áp dụng (thái trạch)"
+ },
+ "v1-163": {
+  "w": "栽培",
+  "vi": "trồng trọt, canh tác (tài bồi)"
+ },
+ "v1-164": {
+  "w": "再発",
+  "vi": "tái phát"
+ },
+ "v1-165": {
+  "w": "細胞",
+  "vi": "tế bào"
+ },
+ "v1-166": {
+  "w": "採用",
+  "vi": "tuyển dụng; áp dụng, sử dụng (thái dụng)"
+ },
+ "v1-167": {
+  "w": "遮る",
+  "vi": "ngắt lời, cản trở, che khuất"
+ },
+ "v1-168": {
+  "w": "さえずる",
+  "vi": "hót líu lo; nói líu lo"
+ },
+ "v1-169": {
+  "w": "冴える",
+  "vi": "trong trẻo, sáng rõ; minh mẫn; khéo léo, xuất sắc"
+ },
+ "v1-170": {
+  "w": "竿",
+  "vi": "sào, cần (câu)"
+ },
+ "v1-171": {
+  "w": "栄える",
+  "vi": "phồn vinh, thịnh vượng"
+ },
+ "v1-172": {
+  "w": "差額",
+  "vi": "khoản chênh lệch (sai ngạch)"
+ },
+ "v1-173": {
+  "w": "杯",
+  "vi": "chén rượu (sake)"
+ },
+ "v1-174": {
+  "w": "逆立ち",
+  "vi": "trồng cây chuối"
+ },
+ "v1-175": {
+  "w": "さきに (いぜん)",
+  "vi": "trước đây, trước đó"
+ },
+ "v1-176": {
+  "w": "詐欺",
+  "vi": "lừa đảo, gian lận (trá khi)"
+ },
+ "v1-177": {
+  "w": "削減",
+  "vi": "cắt giảm (tước giảm)"
+ },
+ "v1-178": {
+  "w": "錯誤",
+  "vi": "sai lầm, nhầm lẫn (thác ngộ)"
+ },
+ "v1-179": {
+  "w": "作戦",
+  "vi": "tác chiến, chiến thuật, chiến lược"
+ },
+ "v1-180": {
+  "w": "叫び",
+  "vi": "tiếng kêu, tiếng thét"
+ },
+ "v1-181": {
+  "w": "捧げる",
+  "vi": "dâng, hiến dâng, cống hiến"
+ },
+ "v1-182": {
+  "w": "差し掛かる",
+  "vi": "tiến gần tới, đến gần"
+ },
+ "v1-183": {
+  "w": "指図",
+  "vi": "chỉ thị, chỉ đạo, sai bảo"
+ },
+ "v1-184": {
+  "w": "差し出す",
+  "vi": "đưa ra, nộp, chìa ra"
+ },
+ "v1-185": {
+  "w": "差し支える",
+  "vi": "trở ngại, gây cản trở"
+ },
+ "v1-186": {
+  "w": "授ける",
+  "vi": "ban cho, trao tặng; truyền dạy"
+ },
+ "v1-187": {
+  "w": "摩する",
+  "vi": "xoa, vuốt"
+ },
+ "v1-188": {
+  "w": "さぞ (さぞや。さぞかし)",
+  "vi": "hẳn là, chắc chắn là"
+ },
+ "v1-189": {
+  "w": "定まる",
+  "vi": "được quyết định, ổn định"
+ },
+ "v1-190": {
+  "w": "定める",
+  "vi": "quyết định, quy định, định ra"
+ },
+ "v1-191": {
+  "w": "座談会",
+  "vi": "tọa đàm, buổi tọa đàm"
+ },
+ "v1-192": {
+  "w": "雑",
+  "vi": "cẩu thả, qua loa; tạp"
+ },
+ "v1-193": {
+  "w": "雑貨",
+  "vi": "tạp hóa, đồ lặt vặt"
+ },
+ "v1-194": {
+  "w": "殺人",
+  "vi": "giết người, sát nhân"
+ },
+ "v1-195": {
+  "w": "察する",
+  "vi": "đoán, cảm nhận, thông cảm"
+ },
+ "v1-196": {
+  "w": "雑談",
+  "vi": "tán gẫu, chuyện phiếm (tạp đàm)"
+ },
+ "v1-197": {
+  "w": "さっと",
+  "vi": "nhanh chóng, thoắt cái"
+ },
+ "v1-198": {
+  "w": "さっぱりする",
+  "vi": "cảm thấy sảng khoái, nhẹ nhõm"
+ },
+ "v1-199": {
+  "w": "悟る",
+  "vi": "giác ngộ, nhận ra, hiểu ra"
+ },
+ "v1-200": {
+  "w": "最中",
+  "vi": "đang giữa lúc, giữa chừng"
+ },
+ "v1-201": {
+  "w": "座標",
+  "vi": "tọa độ (tọa tiêu)"
+ },
+ "v1-202": {
+  "w": "さほど",
+  "vi": "không ~ lắm, không đến mức"
+ },
+ "v1-203": {
+  "w": "サボる",
+  "vi": "trốn học, trốn việc, lười biếng"
+ },
+ "v1-204": {
+  "w": "様",
+  "vi": "tình trạng, dáng vẻ; ông, bà, ngài"
+ },
+ "v1-205": {
+  "w": "寒気",
+  "vi": "cảm giác ớn lạnh, rùng mình"
+ },
+ "v1-206": {
+  "w": "侍",
+  "vi": "võ sĩ samurai"
+ },
+ "v1-207": {
+  "w": "さも",
+  "vi": "ra vẻ như, như thể"
+ },
+ "v1-208": {
+  "w": "作用",
+  "vi": "tác dụng"
+ },
+ "v1-209": {
+  "w": "さらう (こどもを～)",
+  "vi": "bắt cóc; cuỗm mất"
+ },
+ "v1-210": {
+  "w": "障る",
+  "vi": "có hại, ảnh hưởng xấu; làm phật ý"
+ },
+ "v1-211": {
+  "w": "酸",
+  "vi": "axit"
+ },
+ "v1-212": {
+  "w": "山岳",
+  "vi": "núi non, vùng núi (sơn nhạc)"
+ },
+ "v1-213": {
+  "w": "参議院",
+  "vi": "Thượng viện Nhật Bản (Tham nghị viện)"
+ },
+ "v1-214": {
+  "w": "産休",
+  "vi": "nghỉ thai sản"
+ },
+ "v1-215": {
+  "w": "サンキュー",
+  "vi": "cảm ơn"
+ },
+ "v1-216": {
+  "w": "残金",
+  "vi": "tiền còn lại, số dư"
+ },
+ "v1-217": {
+  "w": "産後",
+  "vi": "sau sinh"
+ },
+ "v1-218": {
+  "w": "残酷",
+  "vi": "tàn khốc, tàn nhẫn"
+ },
+ "v1-219": {
+  "w": "産出",
+  "vi": "sản xuất, khai thác (sản lượng)"
+ },
+ "v1-220": {
+  "w": "参照",
+  "vi": "tham khảo, tham chiếu"
+ },
+ "v1-221": {
+  "w": "参上",
+  "vi": "đến thăm, đến hầu (khiêm nhường)"
+ },
+ "v1-222": {
+  "w": "残高",
+  "vi": "số dư (tài khoản)"
+ },
+ "v1-223": {
+  "w": "サンタクロース",
+  "vi": "ông già Noel"
+ },
+ "v1-224": {
+  "w": "桟橋",
+  "vi": "cầu tàu, bến tàu"
+ },
+ "v1-225": {
+  "w": "賛美",
+  "vi": "ca ngợi, tán dương (tán mỹ)"
+ },
+ "v1-226": {
+  "w": "山腹",
+  "vi": "sườn núi"
+ },
+ "v1-227": {
+  "w": "産婦人科",
+  "vi": "khoa sản phụ (sản phụ nhân khoa)"
+ },
+ "v1-228": {
+  "w": "産物",
+  "vi": "sản vật, sản phẩm; kết quả"
+ },
+ "v1-229": {
+  "w": "山脈",
+  "vi": "dãy núi (sơn mạch)"
+ },
+ "v1-230": {
+  "w": "仕上がり",
+  "vi": "thành phẩm, độ hoàn thiện"
+ },
+ "v1-231": {
+  "w": "仕上",
+  "vi": "khâu hoàn thiện, bước cuối"
+ },
+ "v1-232": {
+  "w": "仕上げる",
+  "vi": "làm xong, hoàn thành"
+ },
+ "v1-233": {
+  "w": "飼育",
+  "vi": "chăn nuôi, nuôi dưỡng (tự dục)"
+ },
+ "v1-234": {
+  "w": "強いて",
+  "vi": "cố, gượng ép; nếu buộc phải nói"
+ },
+ "v1-235": {
+  "w": "シート",
+  "vi": "ghế ngồi; tấm, tờ"
+ },
+ "v1-236": {
+  "w": "ジーパン",
+  "vi": "quần jean"
+ },
+ "v1-237": {
+  "w": "仕入れる",
+  "vi": "nhập hàng, mua vào"
+ },
+ "v1-238": {
+  "w": "強いる",
+  "vi": "ép buộc, cưỡng ép"
+ },
+ "v1-239": {
+  "w": "潮",
+  "vi": "thủy triều; nước biển"
+ },
+ "v1-240": {
+  "w": "歯科",
+  "vi": "nha khoa"
+ },
+ "v1-241": {
+  "w": "自我",
+  "vi": "bản ngã, cái tôi (tự ngã)"
+ },
+ "v1-242": {
+  "w": "自覚",
+  "vi": "tự nhận thức, ý thức được; tự cảm thấy (triệu chứng)"
+ },
+ "v1-243": {
+  "w": "仕掛",
+  "vi": "cơ cấu, cơ chế; mánh khóe, bẫy"
+ },
+ "v1-244": {
+  "w": "仕掛ける",
+  "vi": "đặt (bẫy); gây ra, khiêu khích; bắt đầu làm dở"
+ },
+ "v1-245": {
+  "w": "しかしながら",
+  "vi": "tuy nhiên, thế nhưng"
+ },
+ "v1-246": {
+  "w": "色彩",
+  "vi": "màu sắc (sắc thái)"
+ },
+ "v1-247": {
+  "w": "式場",
+  "vi": "hội trường làm lễ (cưới, v.v.)"
+ },
+ "v1-248": {
+  "w": "しきたり",
+  "vi": "tập tục, lệ thường"
+ },
+ "v1-249": {
+  "w": "事業",
+  "vi": "sự nghiệp, dự án, hoạt động kinh doanh"
+ },
+ "v1-250": {
+  "w": "軽蔑",
+  "vi": "khinh miệt, coi thường"
+ },
+ "v1-251": {
+  "w": "経歴",
+  "vi": "lý lịch, quá trình công tác (kinh lịch)"
+ },
+ "v1-252": {
+  "w": "経路",
+  "vi": "đường đi, lộ trình, kênh (kinh lộ)"
+ },
+ "v1-253": {
+  "w": "けがらわしい",
+  "vi": "bẩn thỉu, ô uế, ghê tởm"
+ },
+ "v1-254": {
+  "w": "劇団",
+  "vi": "đoàn kịch"
+ },
+ "v1-255": {
+  "w": "激励",
+  "vi": "khích lệ, động viên"
+ },
+ "v1-256": {
+  "w": "ゲスト",
+  "vi": "khách mời"
+ },
+ "v1-257": {
+  "w": "獣",
+  "vi": "thú vật, súc sinh; kẻ thú tính"
+ },
+ "v1-258": {
+  "w": "決",
+  "vi": "quyết định; biểu quyết"
+ },
+ "v1-259": {
+  "w": "決意",
+  "vi": "quyết tâm"
+ },
+ "v1-260": {
+  "w": "結核",
+  "vi": "bệnh lao (kết hạch)"
+ },
+ "v1-261": {
+  "w": "決議",
+  "vi": "nghị quyết, quyết nghị"
+ },
+ "v1-262": {
+  "w": "結合",
+  "vi": "kết hợp, liên kết"
+ },
+ "v1-263": {
+  "w": "決算",
+  "vi": "quyết toán"
+ },
+ "v1-264": {
+  "w": "月謝",
+  "vi": "học phí hàng tháng"
+ },
+ "v1-265": {
+  "w": "決勝",
+  "vi": "trận chung kết (quyết thắng)"
+ },
+ "v1-266": {
+  "w": "結晶",
+  "vi": "tinh thể; kết tinh"
+ },
+ "v1-267": {
+  "w": "結成",
+  "vi": "thành lập (tổ chức, đoàn thể)"
+ },
+ "v1-268": {
+  "w": "結束",
+  "vi": "đoàn kết; bó lại"
+ },
+ "v1-269": {
+  "w": "げっそり",
+  "vi": "gầy rộc; chán nản, thất vọng"
+ },
+ "v1-270": {
+  "w": "決断",
+  "vi": "quyết đoán, quyết định"
+ },
+ "v1-271": {
+  "w": "月賦",
+  "vi": "trả góp hàng tháng"
+ },
+ "v1-272": {
+  "w": "欠乏",
+  "vi": "thiếu hụt, khan hiếm"
+ },
+ "v1-273": {
+  "w": "蹴飛ばす",
+  "vi": "đá văng, đá"
+ },
+ "v1-274": {
+  "w": "けなす",
+  "vi": "chê bai, nói xấu"
+ },
+ "v1-275": {
+  "w": "煙たい",
+  "vi": "ngạt khói, cay khói; khó gần, ngại"
+ },
+ "v1-276": {
+  "w": "煙る",
+  "vi": "bốc khói, um khói; mờ mịt"
+ },
+ "v1-277": {
+  "w": "獣",
+  "vi": "thú vật, dã thú"
+ },
+ "v1-278": {
+  "w": "家来",
+  "vi": "gia thần, thuộc hạ"
+ },
+ "v1-279": {
+  "w": "下痢",
+  "vi": "tiêu chảy"
+ },
+ "v1-280": {
+  "w": "権威",
+  "vi": "uy quyền, quyền uy; chuyên gia hàng đầu"
+ },
+ "v1-281": {
+  "w": "兼業",
+  "vi": "làm nghề phụ, kiêm nghiệp"
+ },
+ "v1-282": {
+  "w": "原形",
+  "vi": "hình dạng ban đầu, nguyên hình"
+ },
+ "v1-283": {
+  "w": "原型",
+  "vi": "nguyên mẫu, khuôn mẫu"
+ },
+ "v1-284": {
+  "w": "権限",
+  "vi": "quyền hạn"
+ },
+ "v1-285": {
+  "w": "現行",
+  "vi": "hiện hành"
+ },
+ "v1-286": {
+  "w": "健在",
+  "vi": "vẫn khỏe mạnh, vẫn hoạt động tốt"
+ },
+ "v1-287": {
+  "w": "原作",
+  "vi": "nguyên tác"
+ },
+ "v1-288": {
+  "w": "検事",
+  "vi": "công tố viên, kiểm sát viên"
+ },
+ "v1-289": {
+  "w": "原子",
+  "vi": "nguyên tử"
+ },
+ "v1-290": {
+  "w": "元首",
+  "vi": "nguyên thủ"
+ },
+ "v1-291": {
+  "w": "原書",
+  "vi": "sách nguyên bản (tiếng nước ngoài)"
+ },
+ "v1-292": {
+  "w": "懸賞",
+  "vi": "treo giải thưởng, cuộc thi có thưởng (huyền thưởng)"
+ },
+ "v1-293": {
+  "w": "健全",
+  "vi": "lành mạnh, vững mạnh (kiện toàn)"
+ },
+ "v1-294": {
+  "w": "元素",
+  "vi": "nguyên tố"
+ },
+ "v1-295": {
+  "w": "同調",
+  "vi": "đồng tình, hùa theo; đồng bộ (đồng điệu)"
+ },
+ "v1-296": {
+  "w": "到底",
+  "vi": "dù thế nào cũng (không thể)"
+ },
+ "v1-297": {
+  "w": "動的",
+  "vi": "động, mang tính động"
+ },
+ "v1-298": {
+  "w": "尊い",
+  "vi": "quý giá, cao quý, đáng kính"
+ },
+ "v1-299": {
+  "w": "貴い",
+  "vi": "quý giá, cao quý"
+ },
+ "v1-300": {
+  "w": "同等",
+  "vi": "đồng đẳng, ngang hàng, tương đương"
+ },
+ "v1-301": {
+  "w": "堂々",
+  "vi": "đường hoàng, hùng tráng; đàng hoàng, oai vệ"
+ },
+ "v1-302": {
+  "w": "尊ぶ",
+  "vi": "tôn trọng, coi trọng, quý trọng"
+ },
+ "v1-303": {
+  "w": "どうにか",
+  "vi": "bằng cách nào đó, cuối cùng cũng"
+ },
+ "v1-304": {
+  "w": "投入",
+  "vi": "bỏ vào, đầu tư (vốn, nhân lực); đóng (mạch điện) (đầu nhập)"
+ },
+ "v1-305": {
+  "w": "導入",
+  "vi": "đưa vào, du nhập, áp dụng (đạo nhập)"
+ },
+ "v1-306": {
+  "w": "当人",
+  "vi": "đương sự, người trong cuộc (đương nhân)"
+ },
+ "v1-307": {
+  "w": "同封",
+  "vi": "gửi kèm (trong thư) (đồng phong)"
+ },
+ "v1-308": {
+  "w": "逃亡",
+  "vi": "chạy trốn, đào tẩu (đào vong)"
+ },
+ "v1-309": {
+  "w": "冬眠",
+  "vi": "ngủ đông (đông miên)"
+ },
+ "v1-310": {
+  "w": "同盟",
+  "vi": "đồng minh, liên minh"
+ },
+ "v1-311": {
+  "w": "どうやら",
+  "vi": "hình như, có vẻ; bằng cách nào đó"
+ },
+ "v1-312": {
+  "w": "動力",
+  "vi": "động lực, sức đẩy (cơ khí)"
+ },
+ "v1-313": {
+  "w": "登録",
+  "vi": "đăng ký (đăng lục)"
+ },
+ "v1-314": {
+  "w": "討論",
+  "vi": "thảo luận, tranh luận"
+ },
+ "v1-315": {
+  "w": "遠ざかる",
+  "vi": "đi xa dần, xa rời"
+ },
+ "v1-316": {
+  "w": "遠回り",
+  "vi": "đường vòng, đi vòng"
+ },
+ "v1-317": {
+  "w": "トーン",
+  "vi": "tông, âm sắc, sắc độ"
+ },
+ "v1-318": {
+  "w": "とかく",
+  "vi": "hay, thường hay (có xu hướng); dù sao đi nữa"
+ },
+ "v1-319": {
+  "w": "とがめる",
+  "vi": "trách móc, quở trách; cắn rứt (lương tâm)"
+ },
+ "v1-320": {
+  "w": "時折",
+  "vi": "thỉnh thoảng"
+ },
+ "v1-321": {
+  "w": "とぎれる",
+  "vi": "bị gián đoạn, đứt quãng"
+ },
+ "v1-322": {
+  "w": "研ぐ",
+  "vi": "mài, vo (gạo)"
+ },
+ "v1-323": {
+  "w": "特技",
+  "vi": "tài năng đặc biệt, sở trường (đặc kỹ)"
+ },
+ "v1-324": {
+  "w": "独裁",
+  "vi": "độc tài"
+ },
+ "v1-325": {
+  "w": "特産",
+  "vi": "đặc sản"
+ },
+ "v1-326": {
+  "w": "独自",
+  "vi": "độc đáo, riêng biệt (độc tự)"
+ },
+ "v1-327": {
+  "w": "特集",
+  "vi": "chuyên đề, số đặc biệt (đặc tập)"
+ },
+ "v1-328": {
+  "w": "独占",
+  "vi": "độc chiếm, độc quyền"
+ },
+ "v1-329": {
+  "w": "独創",
+  "vi": "tính sáng tạo, độc sáng"
+ },
+ "v1-330": {
+  "w": "得点",
+  "vi": "điểm số, ghi điểm (đắc điểm)"
+ },
+ "v1-331": {
+  "w": "特派",
+  "vi": "phái đặc biệt (đặc phái)"
+ },
+ "v1-332": {
+  "w": "特有",
+  "vi": "đặc thù, riêng có (đặc hữu)"
+ },
+ "v1-333": {
+  "w": "とげ (をさす)",
+  "vi": "gai, dằm"
+ },
+ "v1-334": {
+  "w": "遂げる",
+  "vi": "đạt được, hoàn thành"
+ },
+ "v1-335": {
+  "w": "～どころか",
+  "vi": "nói gì đến, chẳng những không ~ mà còn"
+ },
+ "v1-336": {
+  "w": "年頃",
+  "vi": "tuổi tác; tuổi cập kê, tuổi dậy thì"
+ },
+ "v1-337": {
+  "w": "戸締り",
+  "vi": "đóng cửa, khóa cửa"
+ },
+ "v1-338": {
+  "w": "途上",
+  "vi": "đang trên đường, đang trong quá trình (đồ thượng)"
+ },
+ "v1-339": {
+  "w": "土台",
+  "vi": "nền móng, cơ sở; vốn dĩ (thổ đài)"
+ },
+ "v1-340": {
+  "w": "途絶える",
+  "vi": "bị gián đoạn, ngưng bặt"
+ },
+ "v1-341": {
+  "w": "特許",
+  "vi": "bằng sáng chế (đặc hứa)"
+ },
+ "v1-342": {
+  "w": "特権",
+  "vi": "đặc quyền"
+ },
+ "v1-343": {
+  "w": "とっさに",
+  "vi": "ngay lập tức, phản xạ tức thì"
+ },
+ "v1-344": {
+  "w": "突如",
+  "vi": "đột nhiên (đột như)"
+ },
+ "v1-345": {
+  "w": "とって",
+  "vi": "tay cầm, quai"
+ },
+ "v1-346": {
+  "w": "突破",
+  "vi": "đột phá, vượt qua (đột phá)"
+ },
+ "v1-347": {
+  "w": "土手",
+  "vi": "đê, bờ đê"
+ },
+ "v1-348": {
+  "w": "届",
+  "vi": "đơn trình báo, giấy khai báo"
+ },
+ "v1-349": {
+  "w": "滞る",
+  "vi": "đình trệ, bị chậm trễ; nợ đọng"
+ },
+ "v1-350": {
+  "w": "整える",
+  "vi": "sắp xếp, chỉnh đốn; chuẩn bị"
+ },
+ "v1-351": {
+  "w": "止める",
+  "vi": "dừng lại, giữ lại; lưu lại (dấu vết)"
+ },
+ "v1-352": {
+  "w": "唱える",
+  "vi": "tụng, niệm; đề xướng, chủ trương"
+ },
+ "v1-353": {
+  "w": "殿様",
+  "vi": "lãnh chúa, chúa (điện dạng)"
+ },
+ "v1-354": {
+  "w": "土俵",
+  "vi": "võ đài sumo"
+ },
+ "v1-355": {
+  "w": "扉",
+  "vi": "cánh cửa; trang bìa"
+ },
+ "v1-356": {
+  "w": "溝",
+  "vi": "rãnh, cống"
+ },
+ "v1-357": {
+  "w": "徒歩",
+  "vi": "đi bộ (đồ bộ)"
+ },
+ "v1-358": {
+  "w": "土木",
+  "vi": "công trình xây dựng, xây dựng dân dụng (thổ mộc)"
+ },
+ "v1-359": {
+  "w": "とぼける",
+  "vi": "giả ngu, giả vờ không biết; lẩm cẩm"
+ },
+ "v1-360": {
+  "w": "乏しい",
+  "vi": "nghèo nàn, thiếu thốn"
+ },
+ "v1-361": {
+  "w": "富",
+  "vi": "của cải, sự giàu có"
+ },
+ "v1-362": {
+  "w": "富む",
+  "vi": "giàu, dồi dào"
+ },
+ "v1-363": {
+  "w": "共稼ぎ",
+  "vi": "vợ chồng cùng đi làm"
+ },
+ "v1-364": {
+  "w": "伴う",
+  "vi": "đi kèm, kéo theo"
+ },
+ "v1-365": {
+  "w": "共働き",
+  "vi": "vợ chồng cùng đi làm"
+ },
+ "v1-366": {
+  "w": "ドライ",
+  "vi": "khô; lạnh lùng, thực tế"
+ },
+ "v1-367": {
+  "w": "ドライクリーニング",
+  "vi": "giặt khô"
+ },
+ "v1-368": {
+  "w": "ドライバー",
+  "vi": "tài xế; tua vít"
+ },
+ "v1-369": {
+  "w": "ドライブイン",
+  "vi": "nhà hàng ven đường cho xe dừng"
+ },
+ "v1-370": {
+  "w": "トラブル",
+  "vi": "rắc rối, sự cố"
+ },
+ "v1-371": {
+  "w": "トランジスター",
+  "vi": "bóng bán dẫn, tranzito"
+ },
+ "v1-372": {
+  "w": "とりあえず",
+  "vi": "trước mắt, tạm thời; trước hết"
+ },
+ "v1-373": {
+  "w": "取扱",
+  "vi": "xử lý, cách sử dụng, đối xử"
+ },
+ "v1-374": {
+  "w": "取り扱う",
+  "vi": "xử lý, đối xử; kinh doanh (mặt hàng)"
+ },
+ "v1-375": {
+  "w": "鳥居",
+  "vi": "cổng torii (đền Thần đạo)"
+ },
+ "v1-376": {
+  "w": "取り替え",
+  "vi": "thay thế, đổi"
+ },
+ "v1-377": {
+  "w": "取り組む",
+  "vi": "nỗ lực giải quyết, bắt tay vào"
+ },
+ "v1-378": {
+  "w": "取締り",
+  "vi": "kiểm soát, trấn áp, quản lý"
+ },
+ "v1-379": {
+  "w": "取り締まる",
+  "vi": "trấn áp, kiểm soát, quản lý"
+ },
+ "v1-380": {
+  "w": "取り調べる",
+  "vi": "điều tra, thẩm vấn"
+ },
+ "v1-381": {
+  "w": "取り立てる",
+  "vi": "thu (tiền), đòi nợ; đề bạt"
+ },
+ "v1-382": {
+  "w": "取り次ぐ",
+  "vi": "chuyển lời, truyền đạt; làm trung gian"
+ },
+ "v1-383": {
+  "w": "取り付ける",
+  "vi": "lắp đặt; đạt được (thỏa thuận)"
+ },
+ "v1-384": {
+  "w": "取り除く",
+  "vi": "loại bỏ, gỡ bỏ"
+ },
+ "v1-385": {
+  "w": "取引",
+  "vi": "giao dịch, mua bán"
+ },
+ "v1-386": {
+  "w": "取り巻く",
+  "vi": "vây quanh, bao quanh"
+ },
+ "v1-387": {
+  "w": "取り混ぜる",
+  "vi": "trộn lẫn"
+ },
+ "v1-388": {
+  "w": "取り戻す",
+  "vi": "lấy lại, khôi phục"
+ },
+ "v1-389": {
+  "w": "取り寄せる",
+  "vi": "đặt mua, gọi hàng"
+ },
+ "v1-390": {
+  "w": "ドリル",
+  "vi": "mũi khoan, máy khoan; bài luyện tập"
+ },
+ "v1-391": {
+  "w": "副",
+  "vi": "đặc biệt là"
+ },
+ "v1-392": {
+  "w": "とろける",
+  "vi": "tan chảy; say mê, ngây ngất"
+ },
+ "v1-393": {
+  "w": "鈍感",
+  "vi": "chậm hiểu, thiếu nhạy cảm (độn cảm)"
+ },
+ "v1-394": {
+  "w": "とんだ",
+  "vi": "không ngờ, tai hại, quá đáng"
+ },
+ "v1-395": {
+  "w": "度忘れ",
+  "vi": "quên bẵng, chợt quên"
+ },
+ "v1-396": {
+  "w": "問屋",
+  "vi": "cửa hàng bán buôn"
+ },
+ "v1-397": {
+  "w": "内閣",
+  "vi": "nội các"
+ },
+ "v1-398": {
+  "w": "乃至",
+  "vi": "từ ~ đến ~; hoặc"
+ },
+ "v1-399": {
+  "w": "内緒",
+  "vi": "bí mật, giấu kín"
+ },
+ "v1-400": {
+  "w": "内心",
+  "vi": "trong lòng, thâm tâm (nội tâm)"
+ },
+ "v1-401": {
+  "w": "内蔵",
+  "vi": "lắp sẵn bên trong (nội tàng)"
+ },
+ "v1-402": {
+  "w": "ナイター",
+  "vi": "trận đấu buổi tối (bóng chày)"
+ },
+ "v1-403": {
+  "w": "内部",
+  "vi": "bên trong, nội bộ"
+ },
+ "v1-404": {
+  "w": "内乱",
+  "vi": "nội loạn, nội chiến"
+ },
+ "v1-405": {
+  "w": "内陸",
+  "vi": "nội địa, vùng sâu trong đất liền (nội lục)"
+ },
+ "v1-406": {
+  "w": "苗",
+  "vi": "mạ, cây giống"
+ },
+ "v1-407": {
+  "w": "なおさら",
+  "vi": "càng thêm, huống chi"
+ },
+ "v1-408": {
+  "w": "流し",
+  "vi": "bồn rửa; đi rong, hát rong"
+ },
+ "v1-409": {
+  "w": "長々",
+  "vi": "dài dòng, dài lê thê"
+ },
+ "v1-410": {
+  "w": "中程",
+  "vi": "giữa chừng, khoảng giữa"
+ },
+ "v1-411": {
+  "w": "渚",
+  "vi": "bờ nước, bãi biển"
+ },
+ "v1-412": {
+  "w": "嘆く",
+  "vi": "than thở, đau buồn"
+ },
+ "v1-413": {
+  "w": "投げ出す",
+  "vi": "ném ra, vứt bỏ, từ bỏ"
+ },
+ "v1-414": {
+  "w": "仲人",
+  "vi": "người mai mối"
+ },
+ "v1-415": {
+  "w": "和やか",
+  "vi": "êm ả, hòa thuận, ôn hòa"
+ },
+ "v1-416": {
+  "w": "名残",
+  "vi": "dấu vết, di tích; lưu luyến"
+ },
+ "v1-417": {
+  "w": "情け",
+  "vi": "lòng thương, tình cảm"
+ },
+ "v1-418": {
+  "w": "情無い",
+  "vi": "đáng hổ thẹn, thảm hại"
+ },
+ "v1-419": {
+  "w": "情深い",
+  "vi": "giàu lòng thương"
+ },
+ "v1-420": {
+  "w": "詰る",
+  "vi": "trách mắng, chỉ trích"
+ },
+ "v1-421": {
+  "w": "名高い",
+  "vi": "nổi tiếng"
+ },
+ "v1-422": {
+  "w": "雪崩",
+  "vi": "tuyết lở"
+ },
+ "v1-423": {
+  "w": "懐く",
+  "vi": "quấn quýt, thân thiết"
+ },
+ "v1-424": {
+  "w": "名付ける",
+  "vi": "đặt tên"
+ },
+ "v1-425": {
+  "w": "何気ない",
+  "vi": "vô tình, tự nhiên, thản nhiên"
+ },
+ "v1-426": {
+  "w": "なにとぞ",
+  "vi": "xin vui lòng, rất mong"
+ },
+ "v1-427": {
+  "w": "なにより",
+  "vi": "hơn hết, tốt nhất"
+ },
+ "v1-428": {
+  "w": "ナプキン",
+  "vi": "khăn ăn"
+ },
+ "v1-429": {
+  "w": "名札",
+  "vi": "bảng tên"
+ },
+ "v1-430": {
+  "w": "生臭い",
+  "vi": "tanh (mùi cá, máu)"
+ },
+ "v1-431": {
+  "w": "生温い",
+  "vi": "âm ấm; nửa vời, lỏng lẻo"
+ },
+ "v1-432": {
+  "w": "生身",
+  "vi": "cơ thể sống, con người bằng xương bằng thịt"
+ },
+ "v1-433": {
+  "w": "鉛",
+  "vi": "chì"
+ },
+ "v1-434": {
+  "w": "滑らか",
+  "vi": "trơn tru, nhẵn mịn; trôi chảy"
+ },
+ "v1-435": {
+  "w": "嘗める",
+  "vi": "liếm; nếm trải; coi thường"
+ },
+ "v1-436": {
+  "w": "悩ましい",
+  "vi": "khêu gợi; phiền não, day dứt"
+ },
+ "v1-437": {
+  "w": "悩ます",
+  "vi": "làm phiền, làm khổ"
+ },
+ "v1-438": {
+  "w": "悩み",
+  "vi": "nỗi lo, phiền muộn"
+ },
+ "v1-439": {
+  "w": "並びに",
+  "vi": "và, cùng với"
+ },
+ "v1-440": {
+  "w": "成り立つ",
+  "vi": "được cấu thành; được thành lập, khả thi"
+ },
+ "v1-441": {
+  "w": "なるたけ",
+  "vi": "càng ~ càng tốt, nếu có thể"
+ },
+ "v1-442": {
+  "w": "慣れ",
+  "vi": "sự quen, sự thành thạo"
+ },
+ "v1-443": {
+  "w": "馴々しい",
+  "vi": "suồng sã, quá thân mật"
+ },
+ "v1-444": {
+  "w": "～なんか",
+  "vi": "chẳng ~ chút nào; những thứ như ~"
+ },
+ "v1-445": {
+  "w": "ナンセンス",
+  "vi": "vô nghĩa, vô lý"
+ },
+ "v1-446": {
+  "w": "何だか",
+  "vi": "không hiểu sao, hơi"
+ },
+ "v1-447": {
+  "w": "なんだかんだ",
+  "vi": "này nọ, đủ thứ"
+ },
+ "v1-448": {
+  "w": "なんなり",
+  "vi": "bất cứ điều gì"
+ },
+ "v1-449": {
+  "w": "荷",
+  "vi": "hàng hóa, hành lý; gánh nặng"
+ },
+ "v1-450": {
+  "w": "似通う",
+  "vi": "giống nhau"
+ },
+ "v1-451": {
+  "w": "にきび",
+  "vi": "mụn trứng cá"
+ },
+ "v1-452": {
+  "w": "賑わう",
+  "vi": "nhộn nhịp, đông vui; thịnh vượng"
+ },
+ "v1-453": {
+  "w": "憎しみ",
+  "vi": "lòng căm ghét"
+ },
+ "v1-454": {
+  "w": "肉親",
+  "vi": "ruột thịt, người thân"
+ },
+ "v1-455": {
+  "w": "肉体",
+  "vi": "thể xác, nhục thể"
+ },
+ "v1-456": {
+  "w": "逃げ出す",
+  "vi": "bỏ chạy, trốn thoát"
+ },
+ "v1-457": {
+  "w": "西日",
+  "vi": "nắng chiều"
+ },
+ "v1-458": {
+  "w": "滲む",
+  "vi": "thấm, nhòe; rớm (máu, mồ hôi)"
+ },
+ "v1-459": {
+  "w": "にせ物",
+  "vi": "đồ giả"
+ },
+ "v1-460": {
+  "w": "日夜",
+  "vi": "ngày đêm, luôn luôn (nhật dạ)"
+ },
+ "v1-461": {
+  "w": "荷造り",
+  "vi": "đóng gói hành lý"
+ },
+ "v1-462": {
+  "w": "担う",
+  "vi": "gánh vác, đảm nhận"
+ },
+ "v1-463": {
+  "w": "鈍る",
+  "vi": "cùn đi; kém đi, chậm đi"
+ },
+ "v1-464": {
+  "w": "にも関わらず",
+  "vi": "mặc dù, tuy vậy"
+ },
+ "v1-465": {
+  "w": "ニュアンス",
+  "vi": "sắc thái"
+ },
+ "v1-466": {
+  "w": "ニュー",
+  "vi": "mới"
+ },
+ "v1-467": {
+  "w": "入手",
+  "vi": "có được, nhận được (nhập thủ)"
+ },
+ "v1-468": {
+  "w": "入賞",
+  "vi": "đoạt giải (nhập thưởng)"
+ },
+ "v1-469": {
+  "w": "入浴",
+  "vi": "tắm (nhập dục)"
+ },
+ "v1-470": {
+  "w": "尿",
+  "vi": "nước tiểu"
+ },
+ "v1-471": {
+  "w": "認識",
+  "vi": "nhận thức"
+ },
+ "v1-472": {
+  "w": "妊娠",
+  "vi": "mang thai, có thai (nhâm thần)"
+ },
+ "v1-473": {
+  "w": "任務",
+  "vi": "nhiệm vụ"
+ },
+ "v1-474": {
+  "w": "任命",
+  "vi": "bổ nhiệm (nhậm mệnh)"
+ },
+ "v1-475": {
+  "w": "抜かす",
+  "vi": "bỏ sót, bỏ qua; nói (thô tục)"
+ },
+ "v1-476": {
+  "w": "抜け出す",
+  "vi": "lẻn ra, trốn ra; thoát khỏi"
+ },
+ "v1-477": {
+  "w": "主",
+  "vi": "chủ, chủ nhân; thần (hồ, núi)"
+ },
+ "v1-478": {
+  "w": "沼",
+  "vi": "đầm lầy, ao"
+ },
+ "v1-479": {
+  "w": "音色",
+  "vi": "âm sắc"
+ },
+ "v1-480": {
+  "w": "値打ち",
+  "vi": "giá trị"
+ },
+ "v1-481": {
+  "w": "ネガ",
+  "vi": "âm bản (ảnh)"
+ },
+ "v1-482": {
+  "w": "寝かせる",
+  "vi": "đặt nằm, cho ngủ; ủ (lên men); để không"
+ },
+ "v1-483": {
+  "w": "ねじまわし",
+  "vi": "tua vít"
+ },
+ "v1-484": {
+  "w": "捩れる",
+  "vi": "bị xoắn, vặn vẹo; ngang ngạnh"
+ },
+ "v1-485": {
+  "w": "妬む",
+  "vi": "ghen tị, đố kỵ"
+ },
+ "v1-486": {
+  "w": "ねだる",
+  "vi": "nài nỉ, vòi vĩnh"
+ },
+ "v1-487": {
+  "w": "熱意",
+  "vi": "nhiệt tình, nhiệt huyết (nhiệt ý)"
+ },
+ "v1-488": {
+  "w": "熱湯",
+  "vi": "nước sôi"
+ },
+ "v1-489": {
+  "w": "熱量",
+  "vi": "nhiệt lượng"
+ },
+ "v1-490": {
+  "w": "粘り",
+  "vi": "độ dính; sự bền bỉ, dẻo dai"
+ },
+ "v1-491": {
+  "w": "粘る",
+  "vi": "dính; kiên trì, bám trụ"
+ },
+ "v1-492": {
+  "w": "値引き",
+  "vi": "giảm giá"
+ },
+ "v1-493": {
+  "w": "根回し",
+  "vi": "vận động hành lang, chuẩn bị trước; đào quanh gốc cây"
+ },
+ "v1-494": {
+  "w": "眠たい",
+  "vi": "buồn ngủ"
+ },
+ "v1-495": {
+  "w": "練る",
+  "vi": "nhào (bột); trau chuốt, cân nhắc (kế hoạch)"
+ },
+ "v1-496": {
+  "w": "念",
+  "vi": "ý niệm, cảm giác; sự chú ý"
+ },
+ "v1-497": {
+  "w": "年賀",
+  "vi": "chúc Tết, thiệp chúc mừng năm mới (niên hạ)"
+ },
+ "v1-498": {
+  "w": "念願",
+  "vi": "nguyện vọng ấp ủ (niệm nguyện)"
+ },
+ "v1-499": {
+  "w": "年号",
+  "vi": "niên hiệu"
+ },
+ "v1-500": {
+  "w": "燃焼",
+  "vi": "sự đốt cháy (nhiên thiêu)"
+ },
+ "v1-501": {
+  "w": "年長",
+  "vi": "lớn tuổi hơn (niên trưởng)"
+ },
+ "v1-502": {
+  "w": "燃料",
+  "vi": "nhiên liệu"
+ },
+ "v1-503": {
+  "w": "年輪",
+  "vi": "vòng tuổi cây (niên luân)"
+ },
+ "v1-504": {
+  "w": "ノイローゼ",
+  "vi": "bệnh thần kinh, suy nhược thần kinh"
+ },
+ "v1-505": {
+  "w": "農耕",
+  "vi": "nghề nông, cày cấy (nông canh)"
+ },
+ "v1-506": {
+  "w": "農場",
+  "vi": "nông trại, nông trường"
+ },
+ "v1-507": {
+  "w": "農地",
+  "vi": "đất nông nghiệp"
+ },
+ "v1-508": {
+  "w": "納入",
+  "vi": "nộp (tiền, hàng), giao hàng (nạp nhập)"
+ },
+ "v1-509": {
+  "w": "逃す",
+  "vi": "để lỡ, bỏ lỡ; để xổng mất"
+ },
+ "v1-510": {
+  "w": "逃れる",
+  "vi": "trốn thoát, thoát khỏi"
+ },
+ "v1-511": {
+  "w": "軒並",
+  "vi": "dãy nhà; đồng loạt, nhất loạt"
+ },
+ "v1-512": {
+  "w": "望ましい",
+  "vi": "đáng mong muốn"
+ },
+ "v1-513": {
+  "w": "乗っ取る",
+  "vi": "chiếm đoạt, cướp (máy bay), thâu tóm"
+ },
+ "v1-514": {
+  "w": "のどか",
+  "vi": "thanh bình, yên ả"
+ },
+ "v1-515": {
+  "w": "罵る",
+  "vi": "chửi rủa, mắng nhiếc"
+ },
+ "v1-516": {
+  "w": "延べ",
+  "vi": "tổng cộng (tính lặp lại); trả chậm"
+ },
+ "v1-517": {
+  "w": "飲み込む",
+  "vi": "nuốt chửng; hiểu, lĩnh hội"
+ },
+ "v1-518": {
+  "w": "乗り込む",
+  "vi": "lên (xe, tàu); tiến vào"
+ },
+ "v1-519": {
+  "w": "刃",
+  "vi": "lưỡi dao"
+ },
+ "v1-520": {
+  "w": "～派",
+  "vi": "phái, phe"
+ },
+ "v1-521": {
+  "w": "バー",
+  "vi": "quầy bar; thanh, xà"
+ },
+ "v1-522": {
+  "w": "把握",
+  "vi": "nắm bắt, nắm vững (bả ác)"
+ },
+ "v1-523": {
+  "w": "パート",
+  "vi": "công việc bán thời gian"
+ },
+ "v1-524": {
+  "w": "廃棄",
+  "vi": "vứt bỏ, hủy bỏ (phế khí)"
+ },
+ "v1-525": {
+  "w": "配給",
+  "vi": "phân phối, cung cấp (phối cấp)"
+ },
+ "v1-526": {
+  "w": "ばい菌",
+  "vi": "vi khuẩn, vi trùng"
+ },
+ "v1-527": {
+  "w": "配偶者",
+  "vi": "vợ/chồng, người phối ngẫu (phối ngẫu giả)"
+ },
+ "v1-528": {
+  "w": "拝啓",
+  "vi": "kính gửi (mở đầu thư) (bái khải)"
+ },
+ "v1-529": {
+  "w": "背景",
+  "vi": "bối cảnh, phông nền"
+ },
+ "v1-530": {
+  "w": "背後",
+  "vi": "phía sau, đằng sau (bối hậu)"
+ },
+ "v1-531": {
+  "w": "廃止",
+  "vi": "bãi bỏ, hủy bỏ (phế chỉ)"
+ },
+ "v1-532": {
+  "w": "拝借",
+  "vi": "mượn (khiêm nhường) (bái tá)"
+ },
+ "v1-533": {
+  "w": "排除",
+  "vi": "loại trừ, gạt bỏ (bài trừ)"
+ },
+ "v1-534": {
+  "w": "賠償",
+  "vi": "bồi thường"
+ },
+ "v1-535": {
+  "w": "排水",
+  "vi": "thoát nước (bài thủy)"
+ },
+ "v1-536": {
+  "w": "敗戦",
+  "vi": "bại trận, thua trận"
+ },
+ "v1-537": {
+  "w": "配置",
+  "vi": "bố trí, sắp đặt"
+ },
+ "v1-538": {
+  "w": "配布",
+  "vi": "phân phát"
+ },
+ "v1-539": {
+  "w": "配分",
+  "vi": "phân phối, phân chia"
+ },
+ "v1-540": {
+  "w": "敗北",
+  "vi": "thất bại, thua cuộc (bại bắc)"
+ },
+ "v1-541": {
+  "w": "倍率",
+  "vi": "độ phóng đại; tỷ lệ chọi (bội suất)"
+ },
+ "v1-542": {
+  "w": "配慮",
+  "vi": "quan tâm, lưu ý, cân nhắc chu đáo (phối lự)"
+ },
+ "v1-543": {
+  "w": "配列",
+  "vi": "sắp xếp, mảng (lập trình) (phối liệt)"
+ },
+ "v1-544": {
+  "w": "破壊",
+  "vi": "phá hoại, phá hủy"
+ },
+ "v1-545": {
+  "w": "いたわる",
+  "vi": "quan tâm, chăm sóc, an ủi"
+ },
+ "v1-546": {
+  "w": "一概に",
+  "vi": "nhất loạt (không thể ~), không phải lúc nào cũng"
+ },
+ "v1-547": {
+  "w": "著しい",
+  "vi": "đáng kể, rõ rệt"
+ },
+ "v1-548": {
+  "w": "一同",
+  "vi": "tất cả mọi người (nhất đồng)"
+ },
+ "v1-549": {
+  "w": "一部分",
+  "vi": "một phần"
+ },
+ "v1-550": {
+  "w": "一別",
+  "vi": "chia tay, từ biệt (từ khi chia tay)"
+ },
+ "v1-551": {
+  "w": "一面",
+  "vi": "một mặt; khắp mặt, toàn bộ (nhất diện)"
+ },
+ "v1-552": {
+  "w": "一目",
+  "vi": "nhìn qua; hơn một bậc (nhất mục)"
+ },
+ "v1-553": {
+  "w": "一様",
+  "vi": "đồng đều, giống nhau"
+ },
+ "v1-554": {
+  "w": "一律",
+  "vi": "đồng loạt, như nhau (nhất luật)"
+ },
+ "v1-555": {
+  "w": "一連",
+  "vi": "một loạt, chuỗi (nhất liên)"
+ },
+ "v1-556": {
+  "w": "一括",
+  "vi": "gộp chung, gom lại một lần (nhất quát)"
+ },
+ "v1-557": {
+  "w": "一気",
+  "vi": "một hơi, một mạch"
+ },
+ "v1-558": {
+  "w": "一挙に",
+  "vi": "một lượt, một loạt (nhất cử)"
+ },
+ "v1-559": {
+  "w": "一見",
+  "vi": "thoạt nhìn; nhìn qua"
+ },
+ "v1-560": {
+  "w": "一切",
+  "vi": "tất cả; hoàn toàn (không) (nhất thiết)"
+ },
+ "v1-561": {
+  "w": "一心",
+  "vi": "một lòng, chuyên tâm (nhất tâm)"
+ },
+ "v1-562": {
+  "w": "いっそ",
+  "vi": "thà rằng, chi bằng"
+ },
+ "v1-563": {
+  "w": "一変",
+  "vi": "thay đổi hoàn toàn (nhất biến)"
+ },
+ "v1-564": {
+  "w": "意図",
+  "vi": "ý đồ, ý định"
+ },
+ "v1-565": {
+  "w": "営む",
+  "vi": "kinh doanh, điều hành; tiến hành, cử hành"
+ },
+ "v1-566": {
+  "w": "挑む",
+  "vi": "thách thức, thử sức"
+ },
+ "v1-567": {
+  "w": "稲光",
+  "vi": "tia chớp"
+ },
+ "v1-568": {
+  "w": "祈り",
+  "vi": "lời cầu nguyện"
+ },
+ "v1-569": {
+  "w": "いびき",
+  "vi": "tiếng ngáy"
+ },
+ "v1-570": {
+  "w": "今更",
+  "vi": "đến bây giờ, giờ thì đã muộn"
+ },
+ "v1-571": {
+  "w": "未だ",
+  "vi": "vẫn chưa, vẫn còn"
+ },
+ "v1-572": {
+  "w": "移民",
+  "vi": "di dân, người nhập cư"
+ },
+ "v1-573": {
+  "w": "嫌々",
+  "vi": "miễn cưỡng, bất đắc dĩ; không, không đâu"
+ },
+ "v1-574": {
+  "w": "卑しい",
+  "vi": "hèn hạ, đê tiện; tham lam"
+ },
+ "v1-575": {
+  "w": "いやに",
+  "vi": "quá, lạ thường"
+ },
+ "v1-576": {
+  "w": "いやらしい",
+  "vi": "khó chịu, đáng ghét; dâm dục"
+ },
+ "v1-577": {
+  "w": "意欲",
+  "vi": "ý muốn, động lực, hăng hái (ý dục)"
+ },
+ "v1-578": {
+  "w": "威力",
+  "vi": "uy lực, sức mạnh"
+ },
+ "v1-579": {
+  "w": "衣類",
+  "vi": "quần áo (y loại)"
+ },
+ "v1-580": {
+  "w": "異論",
+  "vi": "ý kiến khác, phản đối (dị luận)"
+ },
+ "v1-581": {
+  "w": "印鑑",
+  "vi": "con dấu (ấn giám)"
+ },
+ "v1-582": {
+  "w": "陰気",
+  "vi": "u ám, ảm đạm (âm khí)"
+ },
+ "v1-583": {
+  "w": "隠居",
+  "vi": "nghỉ hưu, ẩn cư; người ẩn cư"
+ },
+ "v1-584": {
+  "w": "インターチェンジ",
+  "vi": "nút giao thông (đường cao tốc)"
+ },
+ "v1-585": {
+  "w": "インターナショナル",
+  "vi": "quốc tế"
+ },
+ "v1-586": {
+  "w": "インターフォン",
+  "vi": "điện thoại nội bộ, chuông cửa có loa"
+ },
+ "v1-587": {
+  "w": "インテリ",
+  "vi": "giới trí thức"
+ },
+ "v1-588": {
+  "w": "インフォメーション",
+  "vi": "thông tin; quầy thông tin"
+ },
+ "v1-589": {
+  "w": "インフレ",
+  "vi": "lạm phát"
+ },
+ "v1-590": {
+  "w": "受かる",
+  "vi": "đỗ, thi đậu"
+ },
+ "v1-591": {
+  "w": "受け入れ",
+  "vi": "tiếp nhận, chấp nhận"
+ },
+ "v1-592": {
+  "w": "受け入れる",
+  "vi": "tiếp nhận, chấp nhận"
+ },
+ "v1-593": {
+  "w": "受け継ぐ",
+  "vi": "kế thừa, thừa hưởng"
+ },
+ "v1-594": {
+  "w": "受け付ける",
+  "vi": "tiếp nhận (hồ sơ), thụ lý"
+ },
+ "v1-595": {
+  "w": "受け止める",
+  "vi": "đỡ, bắt lấy; tiếp nhận, đón nhận"
+ },
+ "v1-596": {
+  "w": "受身",
+  "vi": "bị động, thụ động"
+ },
+ "v1-597": {
+  "w": "受持ち",
+  "vi": "phụ trách, phần việc đảm nhận"
+ },
+ "v1-598": {
+  "w": "動き",
+  "vi": "chuyển động, hoạt động, xu hướng"
+ },
+ "v1-599": {
+  "w": "埋める",
+  "vi": "chôn, lấp đầy"
+ },
+ "v1-600": {
+  "w": "嘘つき",
+  "vi": "kẻ nói dối"
+ },
+ "v1-601": {
+  "w": "うたた寝",
+  "vi": "ngủ gật, chợp mắt"
+ },
+ "v1-602": {
+  "w": "打ち明ける",
+  "vi": "thổ lộ, bộc bạch"
+ },
+ "v1-603": {
+  "w": "打ち切る",
+  "vi": "cắt đứt, chấm dứt, dừng giữa chừng"
+ },
+ "v1-604": {
+  "w": "打ち消し",
+  "vi": "phủ định, phủ nhận"
+ },
+ "v1-605": {
+  "w": "打ち込む",
+  "vi": "dốc sức, miệt mài; đóng (đinh), bắn vào"
+ },
+ "v1-606": {
+  "w": "団扇",
+  "vi": "quạt nan, quạt tròn"
+ },
+ "v1-607": {
+  "w": "内訳",
+  "vi": "chi tiết, bảng kê chi tiết"
+ },
+ "v1-608": {
+  "w": "写し",
+  "vi": "bản sao"
+ },
+ "v1-609": {
+  "w": "訴え",
+  "vi": "lời kiện, đơn kiện; lời than phiền"
+ },
+ "v1-610": {
+  "w": "うっとうしい",
+  "vi": "u ám, nặng nề; khó chịu, phiền phức"
+ },
+ "v1-611": {
+  "w": "うつむく",
+  "vi": "cúi đầu, cúi mặt"
+ },
+ "v1-612": {
+  "w": "空ろ",
+  "vi": "trống rỗng, vô hồn"
+ },
+ "v1-613": {
+  "w": "器",
+  "vi": "đồ đựng, bát đĩa; tầm vóc, năng lực"
+ },
+ "v1-614": {
+  "w": "腕前",
+  "vi": "tay nghề, bản lĩnh"
+ },
+ "v1-615": {
+  "w": "雨天",
+  "vi": "trời mưa (vũ thiên)"
+ },
+ "v1-616": {
+  "w": "促す",
+  "vi": "thúc giục, thúc đẩy"
+ },
+ "v1-617": {
+  "w": "うぬぼれ",
+  "vi": "tự mãn, tự phụ"
+ },
+ "v1-618": {
+  "w": "生まれつき",
+  "vi": "bẩm sinh, trời sinh"
+ },
+ "v1-619": {
+  "w": "埋め込む",
+  "vi": "chôn vào, gắn vào, nhúng vào"
+ },
+ "v1-620": {
+  "w": "梅干し",
+  "vi": "mơ muối umeboshi"
+ },
+ "v1-621": {
+  "w": "裏返し",
+  "vi": "lộn trái, mặt trái"
+ },
+ "v1-622": {
+  "w": "売り出し",
+  "vi": "đợt bán hạ giá; mới nổi (nghệ sĩ)"
+ },
+ "v1-623": {
+  "w": "売り出す",
+  "vi": "bày bán, tung ra thị trường; bắt đầu nổi tiếng"
+ },
+ "v1-624": {
+  "w": "潤う",
+  "vi": "ẩm ướt; được hưởng lợi, khấm khá"
+ },
+ "v1-625": {
+  "w": "浮気",
+  "vi": "ngoại tình, lăng nhăng"
+ },
+ "v1-626": {
+  "w": "上回る",
+  "vi": "vượt quá, cao hơn"
+ },
+ "v1-627": {
+  "w": "植わる",
+  "vi": "được trồng"
+ },
+ "v1-628": {
+  "w": "運営",
+  "vi": "vận hành, điều hành, quản lý (vận doanh)"
+ },
+ "v1-629": {
+  "w": "うんざり",
+  "vi": "chán ngấy, ngán ngẩm"
+ },
+ "v1-630": {
+  "w": "運送",
+  "vi": "vận chuyển (vận tống)"
+ },
+ "v1-631": {
+  "w": "運賃",
+  "vi": "cước vận chuyển, tiền vé (vận nhẫm)"
+ },
+ "v1-632": {
+  "w": "云々",
+  "vi": "vân vân, v.v.; bàn tán"
+ },
+ "v1-633": {
+  "w": "運搬",
+  "vi": "vận chuyển, khuân vác (vận ban)"
+ },
+ "v1-634": {
+  "w": "運命",
+  "vi": "vận mệnh, số phận"
+ },
+ "v1-635": {
+  "w": "運輸",
+  "vi": "vận tải (vận thâu)"
+ },
+ "v1-636": {
+  "w": "運用",
+  "vi": "vận dụng, sử dụng"
+ },
+ "v1-637": {
+  "w": "エアメール",
+  "vi": "thư máy bay"
+ },
+ "v1-638": {
+  "w": "～営",
+  "vi": "do ~ điều hành (doanh)"
+ },
+ "v1-639": {
+  "w": "英字",
+  "vi": "chữ cái tiếng Anh"
+ },
+ "v1-640": {
+  "w": "映写",
+  "vi": "chiếu phim (ánh tả)"
+ },
+ "v1-641": {
+  "w": "映像",
+  "vi": "hình ảnh, hình ảnh video (ánh tượng)"
+ },
+ "v1-642": {
+  "w": "英雄",
+  "vi": "anh hùng"
+ },
+ "v1-643": {
+  "w": "液",
+  "vi": "chất lỏng, dịch"
+ },
+ "v1-644": {
+  "w": "閲覧",
+  "vi": "đọc, xem (tài liệu), duyệt (duyệt lãm)"
+ },
+ "v1-645": {
+  "w": "獲物",
+  "vi": "con mồi, chiến lợi phẩm"
+ },
+ "v1-646": {
+  "w": "襟",
+  "vi": "cổ áo; gáy"
+ },
+ "v1-647": {
+  "w": "エレガント",
+  "vi": "thanh lịch"
+ },
+ "v1-648": {
+  "w": "円滑",
+  "vi": "trôi chảy, suôn sẻ (viên hoạt)"
+ },
+ "v1-649": {
+  "w": "縁側",
+  "vi": "hiên nhà (kiểu Nhật)"
+ },
+ "v1-650": {
+  "w": "沿岸",
+  "vi": "ven biển (duyên ngạn)"
+ },
+ "v1-651": {
+  "w": "婉曲",
+  "vi": "uyển chuyển, nói tránh, gián tiếp (uyển khúc)"
+ },
+ "v1-652": {
+  "w": "演出",
+  "vi": "dàn dựng, đạo diễn (diễn xuất)"
+ },
+ "v1-653": {
+  "w": "エンジニア",
+  "vi": "kỹ sư"
+ },
+ "v1-654": {
+  "w": "演じる",
+  "vi": "diễn, đóng vai"
+ },
+ "v1-655": {
+  "w": "演ずる",
+  "vi": "diễn, đóng vai"
+ },
+ "v1-656": {
+  "w": "沿線",
+  "vi": "dọc tuyến đường sắt (duyên tuyến)"
+ },
+ "v1-657": {
+  "w": "縁談",
+  "vi": "chuyện dạm hỏi, mai mối (duyên đàm)"
+ },
+ "v1-658": {
+  "w": "遠方",
+  "vi": "nơi xa, phương xa (viễn phương)"
+ },
+ "v1-659": {
+  "w": "円満",
+  "vi": "viên mãn, êm ấm, hòa thuận"
+ },
+ "v1-660": {
+  "w": "追い込む",
+  "vi": "dồn vào, dồn ép, đưa vào thế bí"
+ },
+ "v1-661": {
+  "w": "追い出す",
+  "vi": "đuổi ra, trục xuất"
+ },
+ "v1-662": {
+  "w": "於いて",
+  "vi": "tại, ở (trong văn viết)"
+ },
+ "v1-663": {
+  "w": "老いる",
+  "vi": "già đi"
+ },
+ "v1-664": {
+  "w": "応急",
+  "vi": "cấp cứu, ứng cứu khẩn cấp (ứng cấp)"
+ },
+ "v1-665": {
+  "w": "黄金",
+  "vi": "vàng, hoàng kim"
+ },
+ "v1-666": {
+  "w": "往診",
+  "vi": "bác sĩ khám tại nhà (vãng chẩn)"
+ },
+ "v1-667": {
+  "w": "応募",
+  "vi": "ứng tuyển, đăng ký tham gia (ứng mộ)"
+ },
+ "v1-668": {
+  "w": "おおい (かん)",
+  "vi": "này!, ơi! (gọi)"
+ },
+ "v1-669": {
+  "w": "大方",
+  "vi": "phần lớn, đại khái; mọi người"
+ },
+ "v1-670": {
+  "w": "大柄",
+  "vi": "to người, vóc lớn; hoa văn lớn"
+ },
+ "v1-671": {
+  "w": "おおげさ",
+  "vi": "khoa trương, phóng đại"
+ },
+ "v1-672": {
+  "w": "大筋",
+  "vi": "đại ý, nét chính"
+ },
+ "v1-673": {
+  "w": "大空",
+  "vi": "bầu trời"
+ },
+ "v1-674": {
+  "w": "オートマチック",
+  "vi": "tự động"
+ },
+ "v1-675": {
+  "w": "大幅",
+  "vi": "quy mô lớn, mạnh, đáng kể; khổ rộng"
+ },
+ "v1-676": {
+  "w": "おおまかな",
+  "vi": "đại khái, sơ lược"
+ },
+ "v1-677": {
+  "w": "大水",
+  "vi": "lũ lụt"
+ },
+ "v1-678": {
+  "w": "公",
+  "vi": "công, công khai; nhà nước"
+ },
+ "v1-679": {
+  "w": "犯す",
+  "vi": "phạm (tội), vi phạm; xâm hại"
+ },
+ "v1-680": {
+  "w": "侵す",
+  "vi": "xâm phạm, xâm lấn"
+ },
+ "v1-681": {
+  "w": "臆病",
+  "vi": "nhút nhát, hèn nhát"
+ },
+ "v1-682": {
+  "w": "遅らす",
+  "vi": "làm chậm, hoãn lại"
+ },
+ "v1-683": {
+  "w": "厳か",
+  "vi": "trang nghiêm, uy nghiêm"
+ },
+ "v1-684": {
+  "w": "行い",
+  "vi": "hành vi, cách cư xử"
+ },
+ "v1-685": {
+  "w": "おごる (ゆうしょくを～)",
+  "vi": "khao, đãi"
+ },
+ "v1-686": {
+  "w": "収まる",
+  "vi": "nằm gọn trong; được giải quyết, yên ổn"
+ },
+ "v1-687": {
+  "w": "納まる",
+  "vi": "nằm gọn, được đặt vào; được nộp"
+ },
+ "v1-688": {
+  "w": "治まる",
+  "vi": "yên ổn, lắng xuống; dịu đi"
+ },
+ "v1-689": {
+  "w": "お産",
+  "vi": "sinh nở"
+ },
+ "v1-690": {
+  "w": "押し切る",
+  "vi": "bất chấp, cương quyết làm; cắt đứt"
+ },
+ "v1-691": {
+  "w": "押し込む",
+  "vi": "nhét vào, đẩy vào; đột nhập"
+ },
+ "v1-692": {
+  "w": "惜しむ",
+  "vi": "tiếc, luyến tiếc; tiếc rẻ, dè sẻn"
+ },
+ "v1-693": {
+  "w": "押し寄せる",
+  "vi": "ùa tới, kéo đến dồn dập"
+ },
+ "v1-694": {
+  "w": "雄",
+  "vi": "con đực"
+ },
+ "v1-695": {
+  "w": "御世辞",
+  "vi": "lời nịnh, lời khen xã giao"
+ },
+ "v1-696": {
+  "w": "襲う",
+  "vi": "tấn công, tập kích; ập đến"
+ },
+ "v1-697": {
+  "w": "遅くとも",
+  "vi": "muộn nhất là"
+ },
+ "v1-698": {
+  "w": "恐れ",
+  "vi": "nỗi sợ; nguy cơ, e rằng"
+ },
+ "v1-699": {
+  "w": "恐れ入る",
+  "vi": "xin lỗi, cảm ơn (khiêm tốn); kinh ngạc, khâm phục"
+ },
+ "v1-700": {
+  "w": "おだてる",
+  "vi": "tâng bốc, xúi giục"
+ },
+ "v1-701": {
+  "w": "落ち込む",
+  "vi": "chán nản, suy sụp; sụt giảm"
+ },
+ "v1-702": {
+  "w": "落ち着き",
+  "vi": "sự bình tĩnh, điềm đạm"
+ },
+ "v1-703": {
+  "w": "落葉",
+  "vi": "lá rụng"
+ },
+ "v1-704": {
+  "w": "乙",
+  "vi": "ất (bậc hai); bên B"
+ },
+ "v1-705": {
+  "w": "お使い",
+  "vi": "việc vặt, chạy việc"
+ },
+ "v1-706": {
+  "w": "おっかない",
+  "vi": "đáng sợ"
+ },
+ "v1-707": {
+  "w": "お手上げ",
+  "vi": "bó tay, chịu thua"
+ },
+ "v1-708": {
+  "w": "おどおど",
+  "vi": "rụt rè, sợ sệt"
+ },
+ "v1-709": {
+  "w": "脅す",
+  "vi": "đe dọa, uy hiếp"
+ },
+ "v1-710": {
+  "w": "訪れる",
+  "vi": "thăm, đến thăm; đến (mùa, thời khắc)"
+ },
+ "v1-711": {
+  "w": "お供",
+  "vi": "đi theo hầu, người tùy tùng"
+ },
+ "v1-712": {
+  "w": "衰える",
+  "vi": "suy yếu, suy giảm"
+ },
+ "v1-713": {
+  "w": "同い年",
+  "vi": "bằng tuổi"
+ },
+ "v1-714": {
+  "w": "自ずから",
+  "vi": "tự nhiên, tự khắc"
+ },
+ "v1-715": {
+  "w": "怯える",
+  "vi": "sợ hãi, khiếp sợ"
+ },
+ "v1-716": {
+  "w": "おびただしい",
+  "vi": "vô số, rất nhiều; quá mức"
+ },
+ "v1-717": {
+  "w": "脅かす",
+  "vi": "đe dọa, uy hiếp"
+ },
+ "v1-718": {
+  "w": "帯びる",
+  "vi": "mang, đeo; mang tính chất, nhuốm; được giao (nhiệm vụ)"
+ },
+ "v1-719": {
+  "w": "お袋",
+  "vi": "mẹ (cách nói của nam giới)"
+ },
+ "v1-720": {
+  "w": "覚え",
+  "vi": "trí nhớ; sự tự tin (về khả năng); được tin tưởng"
+ },
+ "v1-721": {
+  "w": "おまけ",
+  "vi": "hàng tặng kèm, khuyến mãi; bớt giá"
+ },
+ "v1-722": {
+  "w": "お宮",
+  "vi": "đền thờ Thần đạo"
+ },
+ "v1-723": {
+  "w": "おむつ",
+  "vi": "tã, bỉm"
+ },
+ "v1-724": {
+  "w": "思い付き",
+  "vi": "ý tưởng chợt nảy ra"
+ },
+ "v1-725": {
+  "w": "趣",
+  "vi": "phong vị, vẻ thú vị; nội dung chính"
+ },
+ "v1-726": {
+  "w": "赴く",
+  "vi": "đi đến, hướng đến"
+ },
+ "v1-727": {
+  "w": "重んじる",
+  "vi": "coi trọng, tôn trọng"
+ },
+ "v1-728": {
+  "w": "重んずる",
+  "vi": "coi trọng, tôn trọng"
+ },
+ "v1-729": {
+  "w": "親父",
+  "vi": "bố, ông già; ông chủ"
+ },
+ "v1-730": {
+  "w": "及び",
+  "vi": "và, cũng như"
+ },
+ "v1-731": {
+  "w": "及ぶ",
+  "vi": "lan đến, đạt tới"
+ },
+ "v1-732": {
+  "w": "折",
+  "vi": "dịp, lúc"
+ },
+ "v1-733": {
+  "w": "檻",
+  "vi": "chuồng, cũi, xà lim"
+ },
+ "v1-734": {
+  "w": "オリエンテーション",
+  "vi": "buổi định hướng"
+ },
+ "v1-735": {
+  "w": "折り返す",
+  "vi": "gập lại; quay lại (giữa đường); gọi lại"
+ },
+ "v1-736": {
+  "w": "織物",
+  "vi": "hàng dệt, vải vóc"
+ },
+ "v1-737": {
+  "w": "俺",
+  "vi": "tao, tôi (nam giới, thân mật)"
+ },
+ "v1-738": {
+  "w": "愚か",
+  "vi": "ngu ngốc, dại dột"
+ },
+ "v1-739": {
+  "w": "おろそか",
+  "vi": "cẩu thả, lơ là"
+ },
+ "v1-740": {
+  "w": "おんぶ",
+  "vi": "cõng (trên lưng); dựa dẫm"
+ },
+ "v1-741": {
+  "w": "オンライン",
+  "vi": "trực tuyến"
+ },
+ "v1-742": {
+  "w": "温和",
+  "vi": "ôn hòa, hiền hòa"
+ },
+ "v1-743": {
+  "w": "我",
+  "vi": "cái tôi, bản ngã"
+ },
+ "v1-744": {
+  "w": "カーペット",
+  "vi": "thảm"
+ },
+ "v1-745": {
+  "w": "～界",
+  "vi": "giới (giới văn học, v.v.)"
+ },
+ "v1-746": {
+  "w": "～街",
+  "vi": "phố (khu phố ~)"
+ },
+ "v1-747": {
+  "w": "改悪",
+  "vi": "sửa đổi làm xấu đi (cải ác)"
+ },
+ "v1-748": {
+  "w": "海運",
+  "vi": "vận tải biển (hải vận)"
+ },
+ "v1-749": {
+  "w": "外貨",
+  "vi": "ngoại tệ (ngoại hóa)"
+ },
+ "v1-750": {
+  "w": "改革",
+  "vi": "cải cách"
+ },
+ "v1-751": {
+  "w": "貝殻",
+  "vi": "vỏ sò, vỏ ốc"
+ },
+ "v1-752": {
+  "w": "外観",
+  "vi": "bề ngoài, vẻ ngoài (ngoại quan)"
+ },
+ "v1-753": {
+  "w": "階級",
+  "vi": "giai cấp, cấp bậc"
+ },
+ "v1-754": {
+  "w": "海峡",
+  "vi": "eo biển (hải hiệp)"
+ },
+ "v1-755": {
+  "w": "会見",
+  "vi": "họp báo, gặp mặt (hội kiến)"
+ },
+ "v1-756": {
+  "w": "介護",
+  "vi": "chăm sóc, điều dưỡng (người già, người bệnh) (giới hộ)"
+ },
+ "v1-757": {
+  "w": "開催",
+  "vi": "tổ chức (hội nghị, sự kiện) (khai thôi)"
+ },
+ "v1-758": {
+  "w": "回収",
+  "vi": "thu hồi"
+ },
+ "v1-759": {
+  "w": "改修",
+  "vi": "tu sửa, cải tạo"
+ },
+ "v1-760": {
+  "w": "怪獣",
+  "vi": "quái vật, quái thú"
+ },
+ "v1-761": {
+  "w": "解除",
+  "vi": "hủy bỏ, giải trừ, gỡ bỏ"
+ },
+ "v1-762": {
+  "w": "外相",
+  "vi": "Bộ trưởng Ngoại giao (ngoại tướng)"
+ },
+ "v1-763": {
+  "w": "害する",
+  "vi": "làm hại, làm tổn thương"
+ },
+ "v1-764": {
+  "w": "概説",
+  "vi": "khái quát, giới thiệu sơ lược"
+ },
+ "v1-765": {
+  "w": "回送",
+  "vi": "chuyển tiếp; chạy xe không (về bến) (hồi tống)"
+ },
+ "v1-766": {
+  "w": "階層",
+  "vi": "tầng lớp, giai tầng, thứ bậc"
+ },
+ "v1-767": {
+  "w": "開拓",
+  "vi": "khai hoang, khai thác, mở đường"
+ },
+ "v1-768": {
+  "w": "会談",
+  "vi": "hội đàm"
+ },
+ "v1-769": {
+  "w": "改定",
+  "vi": "sửa đổi (quy định, giá cả) (cải định)"
+ },
+ "v1-770": {
+  "w": "改訂",
+  "vi": "hiệu đính, sửa đổi (sách)"
+ },
+ "v1-771": {
+  "w": "ガイド",
+  "vi": "hướng dẫn viên"
+ },
+ "v1-772": {
+  "w": "街道",
+  "vi": "đường cái, quốc lộ (nhai đạo)"
+ },
+ "v1-773": {
+  "w": "該当",
+  "vi": "tương ứng, thuộc diện, phù hợp (cai đương)"
+ },
+ "v1-774": {
+  "w": "街頭",
+  "vi": "đường phố, ngoài phố (nhai đầu)"
+ },
+ "v1-775": {
+  "w": "ガイドブック",
+  "vi": "sách hướng dẫn"
+ },
+ "v1-776": {
+  "w": "介入",
+  "vi": "can thiệp (giới nhập)"
+ },
+ "v1-777": {
+  "w": "概念",
+  "vi": "khái niệm"
+ },
+ "v1-778": {
+  "w": "開発",
+  "vi": "phát triển, khai thác (khai phát)"
+ },
+ "v1-779": {
+  "w": "海抜",
+  "vi": "độ cao so với mực nước biển (hải bạt)"
+ },
+ "v1-780": {
+  "w": "介抱",
+  "vi": "chăm sóc, săn sóc (người ốm, say)"
+ },
+ "v1-781": {
+  "w": "解剖",
+  "vi": "giải phẫu, mổ xẻ"
+ },
+ "v1-782": {
+  "w": "外来",
+  "vi": "ngoại lai; khám ngoại trú"
+ },
+ "v1-783": {
+  "w": "回覧",
+  "vi": "chuyền tay nhau đọc (hồi lãm)"
+ },
+ "v1-784": {
+  "w": "概略",
+  "vi": "đại cương, tóm tắt (khái lược)"
+ },
+ "v1-785": {
+  "w": "海流",
+  "vi": "hải lưu"
+ },
+ "v1-786": {
+  "w": "改良",
+  "vi": "cải tiến, cải thiện (cải lương)"
+ },
+ "v1-787": {
+  "w": "回路",
+  "vi": "mạch điện (hồi lộ)"
+ },
+ "v1-788": {
+  "w": "海路",
+  "vi": "đường biển (hải lộ)"
+ },
+ "v1-789": {
+  "w": "省みる",
+  "vi": "tự xét lại, phản tỉnh"
+ },
+ "v1-790": {
+  "w": "顧みる",
+  "vi": "nhìn lại, hồi tưởng; quan tâm"
+ },
+ "v1-791": {
+  "w": "顔付き",
+  "vi": "nét mặt, vẻ mặt"
+ },
+ "v1-792": {
+  "w": "課外",
+  "vi": "ngoại khóa"
+ },
+ "v1-793": {
+  "w": "掲げる",
+  "vi": "giương lên, treo; nêu lên"
+ },
+ "v1-794": {
+  "w": "かかと",
+  "vi": "gót chân, gót giày"
+ },
+ "v1-795": {
+  "w": "書き取る",
+  "vi": "ghi lại, chép chính tả"
+ },
+ "v1-796": {
+  "w": "掻き回す",
+  "vi": "khuấy, khuấy đảo; làm rối"
+ },
+ "v1-797": {
+  "w": "かく (はじを)",
+  "vi": "xấu hổ, bẽ mặt"
+ },
+ "v1-798": {
+  "w": "～画",
+  "vi": "nét (chữ Hán)"
+ },
+ "v1-799": {
+  "w": "学芸",
+  "vi": "học thuật và nghệ thuật"
+ },
+ "v1-800": {
+  "w": "格差",
+  "vi": "chênh lệch, khoảng cách (cách sai)"
+ },
+ "v1-801": {
+  "w": "拡散",
+  "vi": "khuếch tán, lan rộng"
+ },
+ "v1-802": {
+  "w": "学士",
+  "vi": "cử nhân"
+ },
+ "v1-803": {
+  "w": "各種",
+  "vi": "các loại (các chủng)"
+ },
+ "v1-804": {
+  "w": "隔週",
+  "vi": "cách tuần"
+ },
+ "v1-805": {
+  "w": "確信",
+  "vi": "tin chắc (xác tín)"
+ },
+ "v1-806": {
+  "w": "革新",
+  "vi": "cải cách, đổi mới (cách tân)"
+ },
+ "v1-807": {
+  "w": "学説",
+  "vi": "học thuyết"
+ },
+ "v1-808": {
+  "w": "確定",
+  "vi": "xác định, quyết định"
+ },
+ "v1-809": {
+  "w": "カクテル",
+  "vi": "cocktail"
+ },
+ "v1-810": {
+  "w": "獲得",
+  "vi": "giành được, thu được (hoạch đắc)"
+ },
+ "v1-811": {
+  "w": "楽譜",
+  "vi": "bản nhạc (nhạc phổ)"
+ },
+ "v1-812": {
+  "w": "確保",
+  "vi": "bảo đảm, đảm bảo có được (xác bảo)"
+ },
+ "v1-813": {
+  "w": "革命",
+  "vi": "cách mạng"
+ },
+ "v1-814": {
+  "w": "確立",
+  "vi": "thiết lập, xác lập"
+ },
+ "v1-815": {
+  "w": "賭",
+  "vi": "đánh cược, cá cược"
+ },
+ "v1-816": {
+  "w": "掛～",
+  "vi": "mua chịu, nợ"
+ },
+ "v1-817": {
+  "w": "～掛け",
+  "vi": "giá treo, móc treo; đang làm dở"
+ },
+ "v1-818": {
+  "w": "崖",
+  "vi": "vách đá"
+ },
+ "v1-819": {
+  "w": "駆け足",
+  "vi": "chạy nhanh, chạy bước nhỏ"
+ },
+ "v1-820": {
+  "w": "家計",
+  "vi": "kinh tế gia đình, chi tiêu gia đình (gia kế)"
+ },
+ "v1-821": {
+  "w": "駆けっこ",
+  "vi": "chạy đua (trẻ con)"
+ },
+ "v1-822": {
+  "w": "加工",
+  "vi": "gia công, chế biến"
+ },
+ "v1-823": {
+  "w": "化合",
+  "vi": "hóa hợp"
+ },
+ "v1-824": {
+  "w": "かさばる",
+  "vi": "cồng kềnh"
+ },
+ "v1-825": {
+  "w": "かさむ",
+  "vi": "tăng lên, chồng chất (chi phí)"
+ },
+ "v1-826": {
+  "w": "箇条書",
+  "vi": "ghi theo từng mục, liệt kê"
+ },
+ "v1-827": {
+  "w": "頭",
+  "vi": "đầu; người đứng đầu, thủ lĩnh"
+ },
+ "v1-828": {
+  "w": "微か",
+  "vi": "mờ nhạt, yếu ớt, thoang thoảng"
+ },
+ "v1-829": {
+  "w": "霞む",
+  "vi": "mờ đi, mù sương; (mắt) mờ"
+ },
+ "v1-830": {
+  "w": "擦る",
+  "vi": "sượt qua, cọ quẹt"
+ },
+ "v1-831": {
+  "w": "火星",
+  "vi": "sao Hỏa"
+ },
+ "v1-832": {
+  "w": "化石",
+  "vi": "hóa thạch"
+ },
+ "v1-833": {
+  "w": "河川",
+  "vi": "sông ngòi (hà xuyên)"
+ },
+ "v1-834": {
+  "w": "化繊",
+  "vi": "sợi tổng hợp (hóa tiêm)"
+ },
+ "v1-835": {
+  "w": "過疎",
+  "vi": "thưa dân, giảm dân số (quá sơ)"
+ },
+ "v1-836": {
+  "w": "片～",
+  "vi": "một (bên); hẻo lánh"
+ },
+ "v1-837": {
+  "w": "片言",
+  "vi": "nói bập bẹ, nói lơ lớ"
+ },
+ "v1-838": {
+  "w": "傾ける",
+  "vi": "nghiêng; dồn (sức); lắng nghe"
+ },
+ "v1-839": {
+  "w": "固める",
+  "vi": "làm cứng, củng cố"
+ },
+ "v1-840": {
+  "w": "傍ら",
+  "vi": "bên cạnh; đồng thời, vừa ~ vừa"
+ },
+ "v1-841": {
+  "w": "花壇",
+  "vi": "bồn hoa (hoa đàn)"
+ },
+ "v1-842": {
+  "w": "家畜",
+  "vi": "gia súc"
+ },
+ "v1-843": {
+  "w": "且つ",
+  "vi": "và, hơn nữa"
+ },
+ "v1-844": {
+  "w": "がっくり",
+  "vi": "thất vọng, chán nản; gục xuống"
+ },
+ "v1-845": {
+  "w": "合唱",
+  "vi": "hợp xướng"
+ },
+ "v1-846": {
+  "w": "がっしり",
+  "vi": "chắc chắn, vạm vỡ"
+ },
+ "v1-847": {
+  "w": "合致",
+  "vi": "phù hợp, khớp nhau (hợp trí)"
+ },
+ "v1-848": {
+  "w": "がっちり",
+  "vi": "vạm vỡ; chặt chẽ; chi li, tính toán"
+ },
+ "v1-849": {
+  "w": "かつて",
+  "vi": "đã từng, trước đây"
+ },
+ "v1-850": {
+  "w": "勝手",
+  "vi": "ích kỷ, tùy tiện; bếp; cách làm, tình hình"
+ },
+ "v1-851": {
+  "w": "カット",
+  "vi": "cắt; tranh minh họa"
+ },
+ "v1-852": {
+  "w": "活発",
+  "vi": "hoạt bát, sôi nổi, sôi động"
+ },
+ "v1-853": {
+  "w": "合併",
+  "vi": "sáp nhập, hợp nhất (hợp tính)"
+ },
+ "v1-854": {
+  "w": "カテゴリー",
+  "vi": "phạm trù, loại"
+ },
+ "v1-855": {
+  "w": "叶う",
+  "vi": "thành hiện thực, như ý"
+ },
+ "v1-856": {
+  "w": "叶える",
+  "vi": "thực hiện (ước mơ), đáp ứng (mong muốn)"
+ },
+ "v1-857": {
+  "w": "金槌",
+  "vi": "búa sắt; người không biết bơi"
+ },
+ "v1-858": {
+  "w": "かなわない",
+  "vi": "không địch nổi; không chịu nổi"
+ },
+ "v1-859": {
+  "w": "加入",
+  "vi": "gia nhập"
+ },
+ "v1-860": {
+  "w": "予て",
+  "vi": "từ trước, đã từ lâu"
+ },
+ "v1-861": {
+  "w": "庇う",
+  "vi": "bao che, bênh vực"
+ },
+ "v1-862": {
+  "w": "株式",
+  "vi": "cổ phần, cổ phiếu (chu thức)"
+ },
+ "v1-863": {
+  "w": "かぶれる",
+  "vi": "bị dị ứng, nổi mẩn; bị ảnh hưởng, nhiễm"
+ },
+ "v1-864": {
+  "w": "花粉",
+  "vi": "phấn hoa"
+ },
+ "v1-865": {
+  "w": "貨幣",
+  "vi": "tiền tệ (hóa tệ)"
+ },
+ "v1-866": {
+  "w": "構える",
+  "vi": "dựng (nhà); giữ tư thế, chuẩn bị sẵn"
+ },
+ "v1-867": {
+  "w": "過密",
+  "vi": "quá đông đúc (quá mật)"
+ },
+ "v1-868": {
+  "w": "噛み切る",
+  "vi": "cắn đứt"
+ },
+ "v1-869": {
+  "w": "カムバック",
+  "vi": "trở lại (sau thời gian vắng bóng)"
+ },
+ "v1-870": {
+  "w": "カメラマン",
+  "vi": "thợ ảnh, quay phim"
+ },
+ "v1-871": {
+  "w": "粥",
+  "vi": "cháo"
+ },
+ "v1-872": {
+  "w": "体付き",
+  "vi": "vóc dáng"
+ },
+ "v1-873": {
+  "w": "絡む",
+  "vi": "quấn, vướng vào; liên quan; gây sự"
+ },
+ "v1-874": {
+  "w": "かりに",
+  "vi": "giả sử; tạm thời"
+ },
+ "v1-875": {
+  "w": "カルテ",
+  "vi": "bệnh án"
+ },
+ "v1-876": {
+  "w": "ガレージ",
+  "vi": "nhà để xe, ga-ra"
+ },
+ "v1-877": {
+  "w": "過労",
+  "vi": "làm việc quá sức (quá lao)"
+ },
+ "v1-878": {
+  "w": "かろうじて",
+  "vi": "vừa đủ, suýt soát"
+ },
+ "v1-879": {
+  "w": "交す",
+  "vi": "trao đổi"
+ },
+ "v1-880": {
+  "w": "代る代る",
+  "vi": "luân phiên, lần lượt"
+ },
+ "v1-881": {
+  "w": "簡易",
+  "vi": "đơn giản, giản tiện (giản dị)"
+ },
+ "v1-882": {
+  "w": "灌漑",
+  "vi": "tưới tiêu, thủy lợi (quán khái)"
+ },
+ "v1-883": {
+  "w": "眼科",
+  "vi": "khoa mắt (nhãn khoa)"
+ },
+ "v1-884": {
+  "w": "眼球",
+  "vi": "nhãn cầu"
+ },
+ "v1-885": {
+  "w": "玩具",
+  "vi": "đồ chơi"
+ },
+ "v1-886": {
+  "w": "簡潔",
+  "vi": "ngắn gọn, súc tích (giản khiết)"
+ },
+ "v1-887": {
+  "w": "還元",
+  "vi": "hoàn lại, trả lại; khử (hóa học) (hoàn nguyên)"
+ },
+ "v1-888": {
+  "w": "看護",
+  "vi": "chăm sóc, điều dưỡng (khán hộ)"
+ },
+ "v1-889": {
+  "w": "漢語",
+  "vi": "từ Hán, từ gốc Hán (Hán ngữ)"
+ },
+ "v1-890": {
+  "w": "頑固",
+  "vi": "ngoan cố, bướng bỉnh"
+ },
+ "v1-891": {
+  "w": "勧告",
+  "vi": "khuyến cáo, khuyên bảo"
+ },
+ "v1-892": {
+  "w": "換算",
+  "vi": "quy đổi (hoán toán)"
+ },
+ "v1-893": {
+  "w": "監視",
+  "vi": "giám sát, theo dõi"
+ },
+ "v1-894": {
+  "w": "慣習",
+  "vi": "tập quán"
+ },
+ "v1-895": {
+  "w": "観衆",
+  "vi": "khán giả (quan chúng)"
+ },
+ "v1-896": {
+  "w": "願書",
+  "vi": "đơn xin, hồ sơ đăng ký (nguyện thư)"
+ },
+ "v1-897": {
+  "w": "干渉",
+  "vi": "can thiệp, can dự; giao thoa (sóng)"
+ },
+ "v1-898": {
+  "w": "頑丈",
+  "vi": "chắc chắn, bền chắc, khỏe mạnh"
+ },
+ "v1-899": {
+  "w": "感触",
+  "vi": "cảm giác (khi chạm), xúc cảm"
+ }
+}

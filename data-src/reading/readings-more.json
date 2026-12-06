@@ -1,0 +1,519 @@
+[
+  {
+    "id": "r-n5-9",
+    "level": 5,
+    "kind": "info",
+    "title": "ひまわり市民プール",
+    "title_vi": "Hồ bơi thành phố Himawari",
+    "text": "ひまわり市民プール\nあいている　じかん\n　月よう日　　　　　　休み\n　火よう日～金よう日　午後１時～午後８時\n　土よう日・日よう日　午前９時～午後５時\nりょうきん（１かい）\n　おとな（１６さいから）　４００円\n　こども（６さい～１５さい）　２００円\n　５さいまで　　　　　　　０円\n※水よう日は、こどもは１００円です。\n※プールに　入る　ときは、ぼうしを　かぶって　ください。",
+    "translation": "Hồ bơi thành phố Himawari\nGiờ mở cửa\n　Thứ Hai　　　　　　Nghỉ\n　Thứ Ba ~ thứ Sáu　1 giờ chiều ~ 8 giờ tối\n　Thứ Bảy, Chủ nhật　9 giờ sáng ~ 5 giờ chiều\nGiá vé (1 lần)\n　Người lớn (từ 16 tuổi)　400 yên\n　Trẻ em (6 ~ 15 tuổi)　200 yên\n　Đến 5 tuổi　　　　　0 yên\n※ Thứ Tư, trẻ em chỉ 100 yên.\n※ Khi xuống hồ bơi, hãy đội mũ bơi.",
+    "questions": [
+      {
+        "q": "林さん（３５さい）と　むすこ（８さい）は　水よう日に　プールへ　行きます。ふたりで　いくら　はらいますか。",
+        "options": [
+          "４００円",
+          "５００円",
+          "６００円",
+          "８００円"
+        ],
+        "answer": 1,
+        "explain": "Anh Hayashi là người lớn: 400 yên. Con trai 8 tuổi là trẻ em, nhưng ghi chú 「水よう日は、こどもは１００円です」 nên chỉ 100 yên. Tổng 400 + 100 = 500 yên."
+      },
+      {
+        "q": "山田さんは　午後６時半に　プールへ　行きたいです。何よう日に　行けますか。",
+        "options": [
+          "月よう日",
+          "土よう日",
+          "日よう日",
+          "木よう日"
+        ],
+        "answer": 3,
+        "explain": "Thứ Hai nghỉ; thứ Bảy, Chủ nhật đóng cửa lúc 5 giờ chiều. Chỉ từ thứ Ba đến thứ Sáu mở đến 8 giờ tối (「午後１時～午後８時」), nên thứ Năm đi lúc 6 giờ rưỡi được."
+      }
+    ]
+  },
+  {
+    "id": "r-n5-10",
+    "level": 5,
+    "kind": "info",
+    "title": "レストランさくらのランチ",
+    "title_vi": "Bữa trưa ở nhà hàng Sakura",
+    "text": "レストラン　さくら　ランチ\nランチの　じかん：午前１１時～午後２時\n　Ａランチ　ハンバーグ・ごはん・サラダ　８００円\n　Ｂランチ　さかな・ごはん・みそしる　　７００円\n　Ｃランチ　カレー・サラダ　　　　　　　６５０円\n※コーヒーは　１００円です。\n※土よう日と　日よう日は、Ａランチだけです。",
+    "translation": "Nhà hàng Sakura - Bữa trưa\nGiờ phục vụ bữa trưa: 11 giờ sáng ~ 2 giờ chiều\n　Suất A　Thịt băm viên (hamburger), cơm, salad　800 yên\n　Suất B　Cá, cơm, canh miso　　　　　　　　700 yên\n　Suất C　Cơm cà ri, salad　　　　　　　　　650 yên\n※ Cà phê giá 100 yên.\n※ Thứ Bảy và Chủ nhật chỉ có suất A.",
+    "questions": [
+      {
+        "q": "マリアさんは　月よう日に　さかなの　ランチと　コーヒーを　たのみます。いくらですか。",
+        "options": [
+          "７００円",
+          "７５０円",
+          "８００円",
+          "９００円"
+        ],
+        "answer": 2,
+        "explain": "Suất có cá là suất B: 700 yên. Thêm cà phê 100 yên (「コーヒーは　１００円です」). Tổng 800 yên. Thứ Hai là ngày thường nên vẫn gọi được suất B."
+      },
+      {
+        "q": "日よう日の　１２時に　この　レストランへ　行きました。何を　食べますか。",
+        "options": [
+          "カレーと　サラダ",
+          "さかなと　ごはん",
+          "みそしると　ごはん",
+          "ハンバーグと　ごはん"
+        ],
+        "answer": 3,
+        "explain": "Ghi chú 「土よう日と　日よう日は、Ａランチだけです」 – Chủ nhật chỉ có suất A gồm hamburger, cơm và salad."
+      }
+    ]
+  },
+  {
+    "id": "r-n4-9",
+    "level": 4,
+    "kind": "info",
+    "title": "料理教室のお知らせ",
+    "title_vi": "Thông báo lớp học nấu ăn",
+    "text": "さくら市民センター　６月の料理教室\n①やさしい和食\n　６月７日（土）　午前１０時～１２時　１，５００円\n②パンを作ろう\n　６月１１日（水）　午後６時半～８時半　１，２００円\n③親子でおかし作り（小学生とその親）\n　６月１５日（日）　午後１時～３時　１組２，０００円\n④かんたん中華料理\n　６月２０日（金）　午後７時～９時　１，８００円\n・申し込みは、教室の日の３日前までに、電話でお願いします。\n・材料のお金は、料金に入っています。エプロンを持ってきてください。",
+    "translation": "Trung tâm thị dân Sakura - Lớp nấu ăn tháng 6\n① Món Nhật dễ làm\n　Ngày 7/6 (thứ Bảy)　10 giờ ~ 12 giờ trưa　1.500 yên\n② Cùng làm bánh mì\n　Ngày 11/6 (thứ Tư)　6 giờ rưỡi ~ 8 giờ rưỡi tối　1.200 yên\n③ Bố mẹ và con cùng làm bánh kẹo (học sinh tiểu học và bố mẹ)\n　Ngày 15/6 (Chủ nhật)　1 giờ ~ 3 giờ chiều　2.000 yên một cặp\n④ Món Trung Hoa đơn giản\n　Ngày 20/6 (thứ Sáu)　7 giờ ~ 9 giờ tối　1.800 yên\n・Xin đăng ký bằng điện thoại chậm nhất 3 ngày trước ngày học.\n・Tiền nguyên liệu đã gồm trong học phí. Hãy mang theo tạp dề.",
+    "questions": [
+      {
+        "q": "リンさんは、平日は午後６時まで仕事です。会社から市民センターまで４０分かかります。土曜日と日曜日はアルバイトがあります。リンさんが行けるのはどれですか。",
+        "options": [
+          "かんたん中華料理",
+          "パンを作ろう",
+          "やさしい和食",
+          "親子でおかし作り"
+        ],
+        "answer": 0,
+        "explain": "Thứ Bảy, Chủ nhật bận làm thêm nên loại ① và ③. Tan làm 6 giờ, đi 40 phút thì 6 giờ 40 mới tới, không kịp lớp ② (bắt đầu 6 giờ rưỡi). Lớp ④ thứ Sáu bắt đầu 7 giờ (「午後７時～９時」) nên kịp."
+      },
+      {
+        "q": "田中さんは、小学生の娘と③に行きたいです。いつまでに申し込みますか。",
+        "options": [
+          "６月１１日",
+          "６月１２日",
+          "６月１３日",
+          "６月１５日"
+        ],
+        "answer": 1,
+        "explain": "Lớp ③ vào ngày 15/6, phải đăng ký 「教室の日の３日前までに」 – chậm nhất 3 ngày trước, tức là ngày 12/6."
+      }
+    ]
+  },
+  {
+    "id": "r-n4-10",
+    "level": 4,
+    "kind": "info",
+    "title": "みなと美術館のご案内",
+    "title_vi": "Hướng dẫn tham quan Bảo tàng mỹ thuật Minato",
+    "text": "みなと美術館　ご案内\n開館時間　午前９時半～午後５時（入館は午後４時半まで）\n　　　　　金曜日は午後８時まで（入館は午後７時半まで）\n休館日　　毎週月曜日（月曜日が祝日のときは、次の日が休みです）\n入館料　　大人　　　　１，０００円\n　　　　　大学生　　　７００円\n　　　　　６５さい以上　５００円\n　　　　　高校生以下　無料\n※２０人以上のグループは、１人１００円安くなります。\n※金曜日の午後５時からは、大人と大学生は５００円です。",
+    "translation": "Bảo tàng mỹ thuật Minato - Hướng dẫn\nGiờ mở cửa　9 giờ rưỡi sáng ~ 5 giờ chiều (vào cửa đến 4 giờ rưỡi)\n　　　　　Thứ Sáu mở đến 8 giờ tối (vào cửa đến 7 giờ rưỡi)\nNgày nghỉ　Thứ Hai hằng tuần (nếu thứ Hai là ngày lễ thì nghỉ vào ngày hôm sau)\nVé vào cửa　Người lớn　　　　1.000 yên\n　　　　　Sinh viên đại học　700 yên\n　　　　　Từ 65 tuổi　　　　500 yên\n　　　　　Từ học sinh cấp 3 trở xuống　Miễn phí\n※ Nhóm từ 20 người trở lên được giảm 100 yên mỗi người.\n※ Thứ Sáu từ 5 giờ chiều, người lớn và sinh viên đại học chỉ 500 yên.",
+    "questions": [
+      {
+        "q": "大学生のキムさんは、金曜日の授業が午後５時半に終わります。授業のあとで美術館に行くと、入館料はいくらですか。",
+        "options": [
+          "無料",
+          "５００円",
+          "６００円",
+          "７００円"
+        ],
+        "answer": 1,
+        "explain": "Bình thường sinh viên 700 yên, nhưng 「金曜日の午後５時からは、大人と大学生は５００円です」. Kim đến sau 5 giờ rưỡi chiều thứ Sáu, trước giờ vào cửa cuối (7 giờ rưỡi), nên trả 500 yên."
+      },
+      {
+        "q": "来週の月曜日は祝日です。来週、美術館が休みなのは何曜日ですか。",
+        "options": [
+          "休みの日はない",
+          "月曜日",
+          "日曜日",
+          "火曜日"
+        ],
+        "answer": 3,
+        "explain": "「月曜日が祝日のときは、次の日が休みです」 – thứ Hai là ngày lễ thì bảo tàng mở, và nghỉ vào hôm sau là thứ Ba."
+      }
+    ]
+  },
+  {
+    "id": "r-n3-9",
+    "level": 3,
+    "kind": "info",
+    "title": "フィットネスクラブの会員プラン",
+    "title_vi": "Các gói hội viên câu lạc bộ thể hình",
+    "text": "フィットネスクラブ・ライフ　会員プランのご案内\n■フルタイム会員　　毎日　　　　　７：００～２３：００　月会費９，８００円\n■デイタイム会員　　平日のみ　　　１０：００～１７：００　月会費６，５００円\n■ナイト会員　　　　平日のみ　　　１８：００～２３：００　月会費７，０００円\n■ホリデー会員　　　土・日・祝日　９：００～２０：００　月会費５，５００円\n※学生の方は、月会費から１，０００円割引いたします（学生証が必要です）。\n※入会金５，０００円は、今月中にお申し込みの方に限り無料です。\n※プールをご利用いただけるのは、フルタイム会員とホリデー会員のみです。",
+    "translation": "Câu lạc bộ thể hình Life - Hướng dẫn các gói hội viên\n■ Hội viên toàn thời gian　Hằng ngày　　　　　7:00 ~ 23:00　Phí tháng 9.800 yên\n■ Hội viên ban ngày　　　Chỉ ngày thường　　10:00 ~ 17:00　Phí tháng 6.500 yên\n■ Hội viên buổi tối　　　Chỉ ngày thường　　18:00 ~ 23:00　Phí tháng 7.000 yên\n■ Hội viên ngày nghỉ　　Thứ Bảy, Chủ nhật, ngày lễ　9:00 ~ 20:00　Phí tháng 5.500 yên\n※ Sinh viên, học sinh được giảm 1.000 yên phí tháng (cần thẻ sinh viên).\n※ Phí nhập hội 5.000 yên chỉ được miễn cho người đăng ký trong tháng này.\n※ Chỉ hội viên toàn thời gian và hội viên ngày nghỉ được dùng hồ bơi.",
+    "questions": [
+      {
+        "q": "会社員のグエンさんは、平日は毎日午後７時まで仕事があり、週末はクラブを使うつもりはありません。できるだけ安いプランを選びたいと思っています。どのプランがいいですか。",
+        "options": [
+          "デイタイム会員　６，５００円",
+          "ナイト会員　７，０００円",
+          "ホリデー会員　５，５００円",
+          "フルタイム会員　９，８００円"
+        ],
+        "answer": 1,
+        "explain": "Chỉ dùng buổi tối ngày thường (sau 7 giờ). Gói ban ngày kết thúc lúc 17:00, gói ngày nghỉ chỉ cho cuối tuần. Gói buổi tối (18:00~23:00) rẻ hơn gói toàn thời gian, nên chọn 「ナイト会員」 7.000 yên."
+      },
+      {
+        "q": "大学生の佐藤さんは、土曜日と日曜日にプールを使いたいと思っています。来月申し込む場合、最初の月に払うお金は全部でいくらですか。",
+        "options": [
+          "４，５００円",
+          "５，５００円",
+          "９，５００円",
+          "１０，５００円"
+        ],
+        "answer": 2,
+        "explain": "Muốn dùng hồ bơi vào cuối tuần → gói ngày nghỉ 5.500 yên, sinh viên giảm 1.000 yên còn 4.500 yên. Đăng ký tháng sau nên không được miễn phí nhập hội 5.000 yên (「今月中にお申し込みの方に限り無料」). Tổng 4.500 + 5.000 = 9.500 yên."
+      }
+    ]
+  },
+  {
+    "id": "r-n3-10",
+    "level": 3,
+    "kind": "info",
+    "title": "ごみの出し方",
+    "title_vi": "Cách bỏ rác",
+    "text": "ごみの出し方（東町地区）\n燃えるごみ　　　　　　　　　　毎週月曜日・木曜日\nプラスチック　　　　　　　　　毎週水曜日\nびん・かん　　　　　　　　　　第１・第３金曜日\n古紙（新聞・雑誌・段ボール）　第２・第４金曜日\n・ごみは、収集日の朝８時までに、決められた場所に出してください。前の日の夜に出すことはできません。\n・祝日も収集します。ただし、１２月３０日～１月３日は収集しません。\n・大きさが５０センチ以上のもの（家具など）は「粗大ごみ」です。市の粗大ごみセンターに電話で申し込んでください。料金がかかります。",
+    "translation": "Cách bỏ rác (khu Higashimachi)\nRác cháy được　　　　　　　　　　Thứ Hai, thứ Năm hằng tuần\nNhựa　　　　　　　　　　　　　　Thứ Tư hằng tuần\nChai lọ, lon　　　　　　　　　　Thứ Sáu tuần 1 và tuần 3\nGiấy cũ (báo, tạp chí, thùng các-tông)　Thứ Sáu tuần 2 và tuần 4\n・Hãy để rác ở nơi quy định trước 8 giờ sáng ngày thu gom. Không được để rác từ tối hôm trước.\n・Ngày lễ vẫn thu gom. Tuy nhiên, từ 30/12 đến 3/1 không thu gom.\n・Đồ có kích thước từ 50 cm trở lên (đồ nội thất…) là 「rác cỡ lớn」. Hãy gọi điện đăng ký với Trung tâm rác cỡ lớn của thành phố. Có tính phí.",
+    "questions": [
+      {
+        "q": "今月の１日は火曜日です。古い雑誌を出せる日はどれですか。",
+        "options": [
+          "１８日",
+          "４日",
+          "２０日",
+          "１１日"
+        ],
+        "answer": 3,
+        "explain": "Ngày 1 là thứ Ba nên các thứ Sáu là 4, 11, 18, 25. Giấy cũ (tạp chí) bỏ vào 「第２・第４金曜日」 – thứ Sáu tuần 2 và 4, tức ngày 11 và 25. Trong các lựa chọn chỉ có ngày 11."
+      },
+      {
+        "q": "この知らせの内容に合うものはどれですか。",
+        "options": [
+          "６０センチの古いいすを捨てたいときは、電話で申し込む",
+          "燃えるごみは、前の日の夜に出してもいい",
+          "祝日には、ごみを出すことができない",
+          "粗大ごみは、お金を払わずに出せる"
+        ],
+        "answer": 0,
+        "explain": "Ghế 60 cm là đồ từ 50 cm trở lên nên là rác cỡ lớn, phải gọi điện đăng ký. Không được bỏ rác từ tối hôm trước, ngày lễ vẫn thu gom, và rác cỡ lớn có tính phí (「料金がかかります」)."
+      }
+    ]
+  },
+  {
+    "id": "r-n3-11",
+    "level": 3,
+    "kind": "info",
+    "title": "アルバイト募集",
+    "title_vi": "Tuyển nhân viên làm thêm",
+    "text": "アルバイト募集　カフェ・ミモザ駅前店\n仕事内容：ホール（注文を聞く・料理を運ぶ）／キッチン（簡単な調理）\n勤務時間：\n　Ａ　７：００～１１：００（平日のみ）\n　Ｂ　１１：００～１６：００（毎日）\n　Ｃ　１７：００～２２：００（毎日）\n時給：１，１００円（Ｃの時間は１，２００円）\n　　　※土曜日・日曜日は、すべての時間帯で５０円アップ\n条件：週２日以上、１日４時間以上働ける方。高校生は不可。\n　　　キッチンは調理の経験がある方のみ。\n交通費：１日５００円まで支給",
+    "translation": "Tuyển nhân viên làm thêm - Quán cà phê Mimosa chi nhánh trước ga\nCông việc: Phục vụ sảnh (nhận gọi món, bưng đồ ăn) / Bếp (nấu nướng đơn giản)\nGiờ làm:\n　A　7:00 ~ 11:00 (chỉ ngày thường)\n　B　11:00 ~ 16:00 (hằng ngày)\n　C　17:00 ~ 22:00 (hằng ngày)\nLương giờ: 1.100 yên (ca C là 1.200 yên)\n　　　※ Thứ Bảy, Chủ nhật tăng 50 yên ở mọi ca\nĐiều kiện: Làm được từ 2 ngày/tuần trở lên, mỗi ngày từ 4 tiếng trở lên. Không nhận học sinh cấp 3.\n　　　Bếp chỉ nhận người có kinh nghiệm nấu ăn.\nTiền đi lại: Hỗ trợ tối đa 500 yên/ngày",
+    "questions": [
+      {
+        "q": "大学生のチャンさんは、ホールの仕事で、金曜日と土曜日にＣの時間帯に働きました。２日間の給料は、交通費を除いていくらですか。",
+        "options": [
+          "１１，５００円",
+          "１２，０００円",
+          "１２，２５０円",
+          "１２，５００円"
+        ],
+        "answer": 2,
+        "explain": "Ca C dài 5 tiếng, lương 1.200 yên/giờ. Thứ Sáu: 5 × 1.200 = 6.000 yên. Thứ Bảy được tăng 50 yên (「土曜日・日曜日は…５０円アップ」): 5 × 1.250 = 6.250 yên. Tổng 12.250 yên."
+      },
+      {
+        "q": "この募集に申し込める人はだれですか。",
+        "options": [
+          "平日の朝７時から１１時まで、週３日働きたい主婦",
+          "料理をしたことがなく、キッチンで働きたい大学生",
+          "土曜日の朝だけ、週１日働きたい会社員",
+          "週２日、夜の時間帯に働きたい高校生"
+        ],
+        "answer": 0,
+        "explain": "Ca A (7:00~11:00, ngày thường) đủ 4 tiếng, làm 3 ngày/tuần nên đạt điều kiện. Bếp chỉ nhận người có kinh nghiệm; làm 1 ngày/tuần không đủ 「週２日以上」 (và ca A không có thứ Bảy); học sinh cấp 3 không được nhận."
+      }
+    ]
+  },
+  {
+    "id": "r-n3-12",
+    "level": 3,
+    "kind": "long",
+    "title": "手書きの手紙",
+    "title_vi": "Lá thư viết tay",
+    "text": "先日、引っ越しの準備をしていたら、押し入れの奥から古い箱が出てきた。中に入っていたのは、学生時代に友人や家族からもらった手紙の束だった。懐かしくなって、作業の手を止めて一通ずつ読み返しているうちに、気がつくと二時間も過ぎていた。\n不思議なことに、手紙の内容はほとんど覚えていなかったのに、字を見ただけで、誰が書いたものかすぐに分かった。丸くて大きな字は高校の友人、小さくて少し右に傾いた字は母のものだ。母の手紙には、何度も消して書き直した跡があった。電話では「元気でやりなさい」としか言わない母が、言葉を選びながらペンを動かしている姿が目に浮かび、胸が熱くなった。\n今、私が人と連絡を取るのは、ほとんどがメールやメッセージアプリだ。すぐに届くし、返事もすぐに来る。忙しい毎日の中で、これほど便利なものはない。しかし、画面の文字は誰が打っても同じ形をしている。書き直した跡も残らない。それに、スマートフォンを買い替えたとき、昔のメッセージの多くは消えてしまった。十年後、二十年後に読み返せるものが、私の手元にどれだけ残るだろうか。\nもちろん、すべての連絡を手紙にするのは現実的ではない。待ち合わせの時間を伝えるのに、わざわざ手紙を書く人はいないだろう。ただ、本当に伝えたい気持ちがあるときくらいは、時間をかけて手で書いてみてもいいのではないか。上手な字でなくてもかまわない。むしろ、その人らしい字だからこそ、読む人の心に残るのだと思う。\n箱を新しい部屋に運び終えたあと、私は久しぶりに便せんを買いに出かけた。最初の一通は、母に書こうと決めている。",
+    "translation": "Hôm trước, khi đang chuẩn bị chuyển nhà, tôi tìm thấy một chiếc hộp cũ trong góc sâu của tủ âm tường. Bên trong là một xấp thư tôi nhận được từ bạn bè và gia đình hồi còn đi học. Thấy bồi hồi, tôi dừng tay đọc lại từng lá một, đến khi nhận ra thì đã hai tiếng trôi qua.\nKỳ lạ là tôi gần như không nhớ nội dung các lá thư, vậy mà chỉ nhìn nét chữ là biết ngay ai viết. Chữ tròn và to là của người bạn thời cấp 3, chữ nhỏ và hơi nghiêng sang phải là của mẹ. Trên thư của mẹ có những vết tẩy đi viết lại nhiều lần. Hình ảnh người mẹ vốn chỉ nói 「Sống khỏe nhé」 qua điện thoại, nay đang vừa chọn từ vừa đưa bút hiện lên trước mắt, khiến lòng tôi nghẹn lại.\nGiờ đây, tôi liên lạc với mọi người hầu hết qua email hay ứng dụng nhắn tin. Gửi đi là đến ngay, hồi âm cũng đến ngay. Giữa những ngày bận rộn, không gì tiện bằng. Nhưng chữ trên màn hình thì ai gõ cũng cùng một hình dạng. Không để lại vết viết lại. Hơn nữa, khi tôi đổi điện thoại, phần lớn tin nhắn cũ đã mất. Mười năm, hai mươi năm sau, trong tay tôi sẽ còn lại bao nhiêu thứ để đọc lại đây?\nTất nhiên, chuyển mọi liên lạc sang thư tay là không thực tế. Chắc chẳng ai mất công viết thư chỉ để báo giờ hẹn gặp. Chỉ là, ít nhất vào những lúc có tình cảm thật sự muốn truyền đạt, ta cũng nên thử dành thời gian viết bằng tay chăng. Chữ không đẹp cũng không sao. Trái lại, tôi nghĩ chính vì là nét chữ mang dấu ấn của người đó nên mới đọng lại trong lòng người đọc.\nSau khi chuyển xong chiếc hộp sang phòng mới, lần đầu tiên sau một thời gian dài tôi ra ngoài mua giấy viết thư. Tôi đã quyết định lá thư đầu tiên sẽ viết cho mẹ.",
+    "questions": [
+      {
+        "q": "「胸が熱くなった」とあるが、それはなぜか。",
+        "options": [
+          "母の字がとても上手だったから",
+          "母が言葉を選びながら一生懸命書いた様子が想像できたから",
+          "母の手紙の内容をよく覚えていたから",
+          "母から長い間手紙をもらっていなかったから"
+        ],
+        "answer": 1,
+        "explain": "Câu ngay trước: 「言葉を選びながらペンを動かしている姿が目に浮かび」 – tác giả hình dung ra cảnh mẹ vừa chọn lời vừa viết (có cả vết tẩy viết lại). Tác giả lại nói không nhớ nội dung thư, nên đáp án 3 sai."
+      },
+      {
+        "q": "筆者は、メールやメッセージアプリについてどう考えているか。",
+        "options": [
+          "便利ではないので、あまり使わないほうがいい",
+          "手紙よりも気持ちが伝わりやすい",
+          "返事がすぐに来ないので困る",
+          "便利だが、時間がたつと読み返せなくなることがある"
+        ],
+        "answer": 3,
+        "explain": "Đoạn 3: 「これほど便利なものはない」 nhưng 「昔のメッセージの多くは消えてしまった」 và lo không còn gì để đọc lại sau mười, hai mươi năm."
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "options": [
+          "連絡はすべて手紙でするべきだ",
+          "字が上手な人だけが手紙を書けばいい",
+          "大切な気持ちを伝えるときは、手で書くのもいい",
+          "古い手紙は引っ越しのときに捨てたほうがいい"
+        ],
+        "answer": 2,
+        "explain": "Đoạn 4: 「本当に伝えたい気持ちがあるときくらいは、時間をかけて手で書いてみてもいいのではないか」. Tác giả nói chuyển mọi liên lạc sang thư là không thực tế, và chữ không đẹp cũng không sao."
+      }
+    ]
+  },
+  {
+    "id": "r-n3-13",
+    "level": 3,
+    "kind": "long",
+    "title": "紺色の傘",
+    "title_vi": "Chiếc ô màu xanh đậm",
+    "text": "去年の六月のことだ。会社からの帰り、駅を出ると、急に強い雨が降り出した。天気予報では晴れると言っていたので、傘を持っていなかった。コンビニまで走ろうかと迷っていると、隣に立っていた年配の女性が「よかったら、これを使ってください」と言って、紺色の傘を差し出してくれた。\n私は驚いて、「それでは、あなたがぬれてしまいます」と断った。すると女性は笑って、「もうすぐ家族が車で迎えに来るから大丈夫。その傘は、いつか返してくれればいいですよ」と言った。名前を聞こうとしたが、ちょうどそのとき白い車が止まり、女性は急いで乗っていってしまった。\n次の日から、私はその傘を持って、同じ時間に駅に立つようにした。しかし、一週間たっても、一か月たっても、あの女性に会うことはできなかった。駅員さんに事情を話してみたが、それだけでは誰なのか分からないと言われた。\n傘を返せないまま、季節は秋になった。ある雨の朝、駅の改札の前で、小学生の男の子が困った顔で空を見上げていた。ランドセルはもうぬれ始めている。私は少し考えてから、かばんの中の紺色の傘を取り出した。「これ、使って。返さなくていいからね」。男の子は何度も頭を下げて、走っていった。\n会社に向かいながら、私は、あの女性が言った「いつか返してくれればいい」という言葉の意味を考えていた。もしかしたら、あの人は、自分に返してほしかったのではなく、誰かに同じことをしてほしかったのかもしれない。そう思うと、ずっと心に残っていた重いものが、少し軽くなった気がした。\n傘は私の手を離れたが、借りたものは確かに返せたのだと、今は思っている。",
+    "translation": "Đó là chuyện tháng Sáu năm ngoái. Trên đường đi làm về, vừa ra khỏi ga thì trời bỗng đổ mưa lớn. Dự báo thời tiết nói trời nắng nên tôi không mang ô. Khi tôi còn đang phân vân có nên chạy đến cửa hàng tiện lợi không, một người phụ nữ lớn tuổi đứng bên cạnh nói 「Nếu được thì cậu dùng cái này đi」 và đưa cho tôi một chiếc ô màu xanh đậm.\nTôi ngạc nhiên và từ chối: 「Như vậy thì bác sẽ bị ướt mất」. Bà cười và nói: 「Sắp có người nhà lái xe đến đón nên không sao. Chiếc ô đó, khi nào trả lại cũng được」. Tôi định hỏi tên thì đúng lúc ấy một chiếc xe màu trắng dừng lại, bà vội vàng lên xe đi mất.\nTừ hôm sau, tôi mang chiếc ô ấy và đứng ở ga vào đúng giờ đó. Nhưng một tuần rồi một tháng trôi qua, tôi vẫn không gặp lại người phụ nữ ấy. Tôi thử kể sự tình với nhân viên nhà ga, nhưng họ nói chỉ với chừng ấy thông tin thì không biết đó là ai.\nChưa trả được chiếc ô thì mùa đã sang thu. Một buổi sáng mưa, trước cửa soát vé của ga, có một cậu bé tiểu học ngước nhìn trời với vẻ mặt khó xử. Chiếc cặp randoseru đã bắt đầu ướt. Tôi suy nghĩ một chút rồi lấy chiếc ô xanh đậm trong túi ra. 「Cháu dùng cái này đi. Không cần trả lại đâu」. Cậu bé cúi đầu cảm ơn mấy lần rồi chạy đi.\nTrên đường đến công ty, tôi nghĩ về ý nghĩa câu nói 「khi nào trả lại cũng được」 của người phụ nữ kia. Có lẽ bà không mong được trả lại cho chính mình, mà mong ai đó cũng làm điều tương tự. Nghĩ vậy, tôi thấy thứ gì đó nặng nề vẫn đè trong lòng bấy lâu như nhẹ đi một chút.\nChiếc ô đã rời khỏi tay tôi, nhưng giờ tôi nghĩ rằng mình đã thật sự trả được thứ đã mượn.",
+    "questions": [
+      {
+        "q": "女性は、傘を貸しても自分は大丈夫だと言った。それはなぜか。",
+        "options": [
+          "家族が車で迎えに来るから",
+          "もう一本傘を持っていたから",
+          "駅の近くに住んでいたから",
+          "雨がすぐにやむと思ったから"
+        ],
+        "answer": 0,
+        "explain": "Đoạn 2: 「もうすぐ家族が車で迎えに来るから大丈夫」 – sắp có người nhà lái xe đến đón."
+      },
+      {
+        "q": "筆者が、次の日から同じ時間に駅に立つようにしたのはなぜか。",
+        "options": [
+          "駅員さんに頼まれたから",
+          "女性に傘を返したかったから",
+          "また雨が降ると思ったから",
+          "男の子を待っていたから"
+        ],
+        "answer": 1,
+        "explain": "Tác giả mang theo chiếc ô (「その傘を持って」) để gặp lại người phụ nữ và trả ô. Cậu bé chỉ xuất hiện vào mùa thu."
+      },
+      {
+        "q": "「ずっと心に残っていた重いもの」とは何か。",
+        "options": [
+          "男の子に傘をあげてしまったこと",
+          "天気予報を信じてしまったこと",
+          "借りた傘を返せずにいたこと",
+          "会社に遅れそうだったこと"
+        ],
+        "answer": 2,
+        "explain": "Từ tháng Sáu đến mùa thu tác giả 「傘を返せないまま」 – vẫn chưa trả được ô. Đó là điều đè nặng trong lòng."
+      },
+      {
+        "q": "最後に、筆者はどう考えるようになったか。",
+        "options": [
+          "傘は必ず持ち主に返さなければならない",
+          "女性にもう一度会って、お礼を言いたい",
+          "知らない人に物を貸すのはやめたほうがいい",
+          "受けた親切を別の人にすることでも、返したことになる"
+        ],
+        "answer": 3,
+        "explain": "Tác giả nghĩ người phụ nữ 「誰かに同じことをしてほしかった」, và kết luận 「借りたものは確かに返せた」 – đưa ô cho cậu bé cũng là đã trả lại."
+      }
+    ]
+  },
+  {
+    "id": "r-n3-14",
+    "level": 3,
+    "kind": "long",
+    "title": "「分かりません」と言えること",
+    "title_vi": "Dám nói 「Tôi không hiểu」",
+    "text": "新入社員だったころ、私は「分かりません」と言うのがとても苦手だった。分からないと言えば、仕事ができない人だと思われるのではないかと心配だったからだ。そのため、上司の説明がよく理解できなくても、「はい、分かりました」と答えてしまうことがよくあった。\nある日、取引先に送る資料の作成を頼まれた。説明の中に知らない言葉がいくつかあったが、私はいつものように質問をしなかった。自分で調べれば何とかなると思ったのだ。ところが、調べても意味がはっきりせず、結局、間違った内容のまま資料を作ってしまった。締め切りの前日にそれが分かり、上司と二人で夜遅くまで作り直すことになった。\n作業が終わったあと、上司は私を責めなかった。その代わりに、こう言った。「最初に五分質問してくれれば、二人で三時間もかからなかったね」。その言葉は、どんなに強く叱られるよりも、私の心に深く残った。分からないことを隠すほうが、周りの人にずっと大きな迷惑をかけるのだと、そのとき初めて気がついたのである。\nそれ以来、私は分からないことがあれば、できるだけ早く聞くようにしている。もちろん、何でもすぐに人に頼ればいいというわけではない。まず自分で考え、それでも分からない点をはっきりさせてから質問すると、相手も答えやすい。質問の仕方にも工夫が必要なのだ。\n今、私には後輩が何人かいる。彼らが「分かりません」と言いに来たとき、私はできるだけ嫌な顔をしないように気をつけている。質問しやすい雰囲気を作ることも、先に働き始めた者の大切な仕事だと思うからだ。「分からない」と言える人と、それを受け止められる人。その両方がいる職場こそ、本当に強い職場なのではないだろうか。",
+    "translation": "Hồi còn là nhân viên mới, tôi rất ngại nói 「Tôi không hiểu」. Vì tôi lo rằng nếu nói không hiểu, mình sẽ bị cho là người làm việc kém. Vì thế, dù không hiểu rõ lời giải thích của cấp trên, tôi vẫn thường trả lời 「Vâng, tôi hiểu rồi」.\nMột hôm, tôi được giao soạn tài liệu gửi cho đối tác. Trong phần giải thích có vài từ tôi không biết, nhưng như mọi khi, tôi không hỏi. Tôi nghĩ tự tra cứu thì sẽ xoay xở được. Thế nhưng tra rồi vẫn không rõ nghĩa, và cuối cùng tôi đã làm tài liệu với nội dung sai. Đến hôm trước hạn chót mới phát hiện ra, tôi và cấp trên phải cùng nhau làm lại đến tận khuya.\nLàm xong, cấp trên không trách tôi. Thay vào đó, anh ấy nói: 「Nếu ngay từ đầu cậu hỏi năm phút thì hai chúng ta đã không mất đến ba tiếng nhỉ」. Câu nói đó đọng lại trong lòng tôi sâu hơn bất kỳ lời mắng nặng nề nào. Lúc đó tôi mới lần đầu nhận ra rằng che giấu điều mình không hiểu còn gây phiền phức lớn hơn nhiều cho người xung quanh.\nTừ đó, hễ có gì không hiểu, tôi cố gắng hỏi sớm nhất có thể. Tất nhiên, không phải chuyện gì cũng lập tức dựa vào người khác là được. Nếu tự suy nghĩ trước, làm rõ những điểm vẫn chưa hiểu rồi mới hỏi, thì người kia cũng dễ trả lời. Cách đặt câu hỏi cũng cần có sự khéo léo.\nGiờ tôi đã có vài đàn em. Khi họ đến nói 「Em không hiểu」, tôi cố gắng hết sức để không tỏ vẻ khó chịu. Vì tôi nghĩ tạo bầu không khí dễ đặt câu hỏi cũng là công việc quan trọng của người đi làm trước. Người dám nói 「không hiểu」 và người biết đón nhận điều đó. Chẳng phải nơi làm việc có cả hai kiểu người ấy mới là nơi làm việc thực sự vững mạnh sao?",
+    "questions": [
+      {
+        "q": "新入社員のころ、筆者が「分かりません」と言えなかったのはなぜか。",
+        "options": [
+          "仕事ができない人だと思われたくなかったから",
+          "上司がいつも忙しそうだったから",
+          "自分で調べるのが好きだったから",
+          "質問する時間がなかったから"
+        ],
+        "answer": 0,
+        "explain": "Đoạn 1: 「仕事ができない人だと思われるのではないかと心配だったからだ」."
+      },
+      {
+        "q": "「その言葉」とは、どんな言葉か。",
+        "options": [
+          "上司が筆者を強く叱った言葉",
+          "筆者が上司にあやまった言葉",
+          "最初に質問すれば早く終わったという上司の言葉",
+          "取引先が資料について言った言葉"
+        ],
+        "answer": 2,
+        "explain": "「その言葉」 chỉ câu cấp trên nói ngay trước đó: 「最初に五分質問してくれれば、二人で三時間もかからなかったね」. Cấp trên không mắng (「責めなかった」)."
+      },
+      {
+        "q": "筆者は、質問するときに何が大切だと言っているか。",
+        "options": [
+          "上司ではなく、同僚に聞くこと",
+          "分からないことは、考える前にすぐ聞くこと",
+          "質問は、締め切りの前日までにすること",
+          "自分で考えてから、分からない点をはっきりさせて聞くこと"
+        ],
+        "answer": 3,
+        "explain": "Đoạn 4: 「まず自分で考え、それでも分からない点をはっきりさせてから質問すると、相手も答えやすい」. Tác giả nói rõ không phải cái gì cũng hỏi ngay."
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "options": [
+          "質問しやすい雰囲気を作ることも、先輩の大切な仕事だ",
+          "後輩は、先輩に質問しないほうがいい",
+          "分からないことは、最後まで自分だけで調べるべきだ",
+          "強く叱られたほうが、仕事を早く覚えられる"
+        ],
+        "answer": 0,
+        "explain": "Đoạn 5: 「質問しやすい雰囲気を作ることも、先に働き始めた者の大切な仕事だと思う」."
+      }
+    ]
+  },
+  {
+    "id": "r-n2-9",
+    "level": 2,
+    "kind": "info",
+    "title": "留学生奨学金のご案内",
+    "title_vi": "Thông tin học bổng dành cho du học sinh",
+    "text": "２０２７年度　あおば国際交流財団　留学生奨学金のご案内\n■対象\n　日本の大学・大学院に在籍する私費外国人留学生で、次の条件をすべて満たす方\n　・２０２７年４月１日現在、３５歳以下であること\n　・前年度の成績の平均がＢ以上であること\n　・他の団体から月額３万円以上の奨学金を受けていないこと\n■支給内容\n　Ａ種（大学院生）　月額８万円\n　Ｂ種（学部生）　　月額５万円\n　※Ｂ種のうち、理系学部の３年生以上の方は月額６万円とします。\n　※支給期間はいずれも１年間です。\n■募集人数　Ａ種１０名、Ｂ種２０名\n■応募方法\n　在籍する大学の留学生担当窓口を通じて、次の書類を提出してください。個人からの応募は受け付けておりません。\n　①申請書（財団ホームページからダウンロード）\n　②成績証明書\n　③指導教員または担当教員の推薦書\n■締切　２０２７年４月２０日（火）財団必着\n　※学内の締切は大学によって異なりますので、必ず事前にご確認ください。\n■その他\n　奨学生には、年２回（６月・１２月）の交流行事への参加をお願いしています。",
+    "translation": "Năm học 2027 - Thông tin học bổng du học sinh của Quỹ giao lưu quốc tế Aoba\n■ Đối tượng\n　Du học sinh nước ngoài tự túc đang theo học tại đại học hoặc cao học ở Nhật, đáp ứng tất cả các điều kiện sau\n　・Tính đến ngày 1/4/2027, không quá 35 tuổi\n　・Điểm trung bình năm học trước từ B trở lên\n　・Không nhận học bổng từ 30.000 yên/tháng trở lên của tổ chức khác\n■ Nội dung cấp\n　Loại A (học viên cao học)　80.000 yên/tháng\n　Loại B (sinh viên đại học)　50.000 yên/tháng\n　※ Trong loại B, sinh viên khối tự nhiên từ năm 3 trở lên được 60.000 yên/tháng.\n　※ Thời gian cấp của cả hai loại đều là 1 năm.\n■ Số lượng　Loại A 10 người, loại B 20 người\n■ Cách ứng tuyển\n　Hãy nộp các hồ sơ sau thông qua bộ phận phụ trách du học sinh của trường đang theo học. Không nhận hồ sơ cá nhân nộp trực tiếp.\n　① Đơn đăng ký (tải từ trang web của Quỹ)\n　② Bảng điểm\n　③ Thư giới thiệu của giáo viên hướng dẫn hoặc giáo viên phụ trách\n■ Hạn chót　Ngày 20/4/2027 (thứ Ba), hồ sơ phải đến Quỹ\n　※ Hạn nộp trong trường khác nhau tùy trường, nhất định hãy xác nhận trước.\n■ Khác\n　Người nhận học bổng được đề nghị tham gia sự kiện giao lưu 2 lần/năm (tháng 6 và tháng 12).",
+    "questions": [
+      {
+        "q": "次の留学生のうち、この奨学金に応募できるのは誰か。",
+        "options": [
+          "大学院１年、３８歳、前年度の成績の平均がＡ、他の奨学金は受けていない私費留学生",
+          "学部３年、２４歳、前年度の成績の平均がＣ、他の奨学金は受けていない私費留学生",
+          "学部２年、２２歳、前年度の成績の平均がＢ、別の団体から月額２万円の奨学金を受けている私費留学生",
+          "学部４年、２３歳、前年度の成績の平均がＡ、国の奨学金で留学している国費留学生"
+        ],
+        "answer": 2,
+        "explain": "Người 38 tuổi quá 35; người điểm C không đạt 「Ｂ以上」; người du học bằng học bổng nhà nước không phải 「私費」. Người nhận 20.000 yên/tháng vẫn dưới mức 30.000 yên nên đủ điều kiện."
+      },
+      {
+        "q": "工学部３年のワンさんは、条件をすべて満たしている。ワンさんがこの奨学金に応募し、選ばれた場合について、正しいものはどれか。",
+        "options": [
+          "１年間で６０万円を受け取る。書類は直接財団に送る",
+          "１年間で７２万円を受け取る。書類は大学の窓口を通じて提出する",
+          "１年間で７２万円を受け取る。書類は直接財団に送る",
+          "１年間で９６万円を受け取る。書類は大学の窓口を通じて提出する"
+        ],
+        "answer": 1,
+        "explain": "Sinh viên khoa Kỹ thuật (khối tự nhiên) năm 3 thuộc loại B mức 60.000 yên/tháng × 12 tháng = 720.000 yên. Hồ sơ phải nộp 「在籍する大学の留学生担当窓口を通じて」, không nhận nộp cá nhân."
+      }
+    ]
+  },
+  {
+    "id": "r-n2-10",
+    "level": 2,
+    "kind": "long",
+    "title": "道に迷うということ",
+    "title_vi": "Chuyện lạc đường",
+    "text": "初めて訪れる街でも、スマートフォンの地図アプリさえあれば、目的地まで迷わずにたどり着ける。画面の矢印に従って歩くだけでよいのだから、これほど便利なことはない。私自身、出張先で地図アプリに助けられたことは数え切れない。\nしかし先日、ある経験をきっかけに、この便利さについて考え直すことになった。地方の小さな町を訪れた際、スマートフォンの電池が切れてしまったのである。駅からホテルまでは歩いて十五分ほどの距離だったが、私には自分がどちらを向いて立っているのかさえ分からなかった。思い返してみれば、ここ数年、私は街の景色をほとんど見ていなかった。見ていたのは画面だけだったのだ。\n仕方なく、近くの商店で道を尋ねた。店の主人は丁寧に教えてくれたうえ、「この先の神社の桜が今ちょうど見ごろだから、ちょっと寄っていくといい」と付け加えた。言われたとおりに回り道をしてみると、地元の人しか知らないような静かな境内に、満開の桜が広がっていた。地図アプリが示す最短ルートを歩いていたら、決して出会えなかった景色である。\n地図アプリは、目的地に「早く、確実に」着くことを最優先に作られている。それ自体は決して悪いことではない。だが、移動が単に目的地へ向かうための手段になってしまうと、途中にある偶然の出会いは、無駄なものとして切り捨てられてしまう。道に迷うことは、確かに時間の損失かもしれない。けれども、迷ったからこそ人に話しかけ、思いがけないものを目にする機会が生まれるのも事実だ。\nとはいえ、私は地図アプリを手放そうとは思わない。時間に追われる仕事の場面では、やはり欠かせない道具である。大切なのは、道具に頼りきるのではなく、使う場面を自分で選ぶことだろう。最近、私は時間に余裕のある休日には、あえてスマートフォンをかばんにしまったまま歩くようにしている。少し遠回りになることもあるが、その分、街が以前よりも立体的に見えるようになった気がする。",
+    "translation": "Dù là thành phố lần đầu đến, chỉ cần có ứng dụng bản đồ trên điện thoại là có thể đến nơi mà không lạc. Chỉ việc đi theo mũi tên trên màn hình, còn gì tiện hơn thế. Bản thân tôi cũng đã không đếm xuể số lần được ứng dụng bản đồ cứu nguy khi đi công tác.\nThế nhưng hôm trước, một trải nghiệm đã khiến tôi phải nghĩ lại về sự tiện lợi này. Khi đến một thị trấn nhỏ ở địa phương, điện thoại của tôi hết pin. Từ ga đến khách sạn chỉ khoảng mười lăm phút đi bộ, vậy mà tôi thậm chí không biết mình đang đứng quay mặt về hướng nào. Nghĩ lại thì mấy năm nay, tôi gần như chẳng nhìn cảnh phố phường. Thứ tôi nhìn chỉ có màn hình.\nKhông còn cách nào khác, tôi hỏi đường ở một cửa hàng gần đó. Ông chủ tiệm không chỉ chỉ đường tận tình mà còn nói thêm: 「Hoa anh đào ở đền phía trước đang vào độ đẹp nhất, ghé qua một chút đi」. Làm theo lời ông, tôi đi vòng một đoạn, và trong khuôn viên đền yên tĩnh mà dường như chỉ người địa phương mới biết, hoa anh đào đang nở rộ. Nếu đi theo tuyến đường ngắn nhất mà ứng dụng bản đồ chỉ, tôi sẽ không bao giờ gặp được cảnh ấy.\nỨng dụng bản đồ được tạo ra với ưu tiên hàng đầu là đến đích 「nhanh và chắc chắn」. Bản thân điều đó không hề xấu. Nhưng khi việc di chuyển chỉ còn là phương tiện để đến đích, những cuộc gặp gỡ tình cờ trên đường sẽ bị gạt bỏ như thứ vô ích. Lạc đường quả thật có thể là mất thời gian. Song cũng là sự thật rằng chính vì lạc đường mà ta bắt chuyện với người khác và có cơ hội nhìn thấy những điều không ngờ tới.\nDù vậy, tôi không định từ bỏ ứng dụng bản đồ. Trong công việc luôn bị thời gian đuổi theo, nó vẫn là công cụ không thể thiếu. Điều quan trọng có lẽ là không phụ thuộc hoàn toàn vào công cụ, mà tự mình chọn lúc sử dụng. Gần đây, vào những ngày nghỉ có thời gian thong thả, tôi cố ý để điện thoại trong túi mà đi bộ. Đôi khi phải đi đường vòng một chút, nhưng bù lại, tôi có cảm giác phố phường trông có chiều sâu hơn trước.",
+    "questions": [
+      {
+        "q": "「見ていたのは画面だけだった」とあるが、筆者はどのようなことに気づいたのか。",
+        "options": [
+          "地図アプリに頼るあまり、周りの景色に目を向けていなかったこと",
+          "地図アプリの正しい使い方を知らなかったこと",
+          "スマートフォンの電池が切れやすくなっていたこと",
+          "地方の町では地図アプリが役に立たないこと"
+        ],
+        "answer": 0,
+        "explain": "Câu trước đó: 「ここ数年、私は街の景色をほとんど見ていなかった」 – vì chỉ dựa vào ứng dụng nên tác giả không nhìn cảnh vật xung quanh, đến mức không biết mình đang quay về hướng nào."
+      },
+      {
+        "q": "筆者は、道に迷うことについてどのように考えているか。",
+        "options": [
+          "時間の無駄なので、できるだけ避けるべきだ",
+          "迷わないように、事前に地図を印刷しておくべきだ",
+          "時間はかかるが、思いがけない出会いにつながることがある",
+          "地元の人に迷惑をかけるので、避けたほうがいい"
+        ],
+        "answer": 2,
+        "explain": "Đoạn 4: lạc đường 「確かに時間の損失かもしれない」 nhưng 「迷ったからこそ人に話しかけ、思いがけないものを目にする機会が生まれる」."
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "options": [
+          "地図アプリは不便なので、使うのをやめるべきだ",
+          "旅行先では、必ず地元の人に道を尋ねるべきだ",
+          "仕事の場面でこそ、地図アプリを控えるべきだ",
+          "便利な道具に頼りきらず、使う場面を自分で選ぶことが大切だ"
+        ],
+        "answer": 3,
+        "explain": "Đoạn cuối: 「大切なのは、道具に頼りきるのではなく、使う場面を自分で選ぶことだろう」. Tác giả không bỏ ứng dụng và cho rằng nó không thể thiếu trong công việc."
+      }
+    ]
+  },
+  {
+    "id": "r-n1-9",
+    "level": 1,
+    "kind": "long",
+    "title": "要約の時代に",
+    "title_vi": "Trong thời đại của những bản tóm tắt",
+    "text": "近年、「三分で分かる」「一枚の図で理解する」といった言葉を冠した書籍や動画が目立つ。難解な古典も最新の学説も、要点だけを手際よくまとめたものが手軽に手に入る。限られた時間の中で多くを知りたいという欲求に応えるものとして、こうした要約が重宝されるのは無理もない。私自身、専門外の分野について大まかな見取り図を得たいときには、その恩恵にあずかっている。\nだが、要約で事足りるという感覚が広まることには、一抹の危うさを覚えずにはいられない。要約とは、誰かが取捨選択を済ませた後の残りである。何を要点とみなし、何を枝葉として切り捨てるかという判断そのものに、すでに要約者の解釈が入り込んでいる。にもかかわらず、受け手はそれを原典の縮小版であるかのように受け取りがちだ。結果として、私たちは他人の読みを自分の理解と取り違えることになりかねない。\nより根本的な問題は、分かりにくさと格闘する経験そのものが失われていくことにあるように思う。難解な文章を前にして、何度も読み返し、前後を行き来し、ときには数日考え込んだ末にようやく腑に落ちる。その過程で私たちが得ているのは、単なる知識ではない。曖昧なものに耐え、性急に結論を求めずに考え続ける力である。現実の問題の多くは、あらかじめ要点が整理された形では現れない。何が要点なのかを見極めること自体が問われているのだ。そうした力は、整えられた答えを受け取るだけでは決して養われない。\nとはいえ、要約を一切排せよと言いたいわけではない。すべての書物を原典で読むことなど、誰にとっても不可能である。問題は要約の存在ではなく、要約を理解の終点とみなす態度にある。要約はあくまで入り口であり、地図にすぎない。地図を眺めただけで、その土地を歩いたことにはならないのと同じである。\n分かりやすさが歓迎される時代だからこそ、あえて分かりにくいものと向き合う時間を意識的に確保する必要があるのではないか。すぐには理解できないという居心地の悪さを、知的な怠慢の証としてではなく、思考が始まる兆しとして受け止めること。それが、情報があふれる時代において、自らの頭で考えることを手放さないための、ささやかだが確かな手立てであるように思われる。",
+    "translation": "Những năm gần đây, sách và video mang những cụm từ như 「Hiểu trong ba phút」 hay 「Nắm bắt qua một sơ đồ」 xuất hiện nhiều. Từ các tác phẩm kinh điển khó hiểu đến những học thuyết mới nhất, ta đều dễ dàng có được bản tóm gọn khéo léo những điểm chính. Việc những bản tóm tắt như vậy được ưa chuộng, như một cách đáp ứng mong muốn biết nhiều điều trong thời gian hạn hẹp, cũng là điều dễ hiểu. Bản thân tôi, khi muốn có một bức tranh tổng quát về lĩnh vực ngoài chuyên môn, cũng được hưởng lợi từ chúng.\nThế nhưng, tôi không khỏi cảm thấy một chút nguy hiểm khi cảm giác 「chỉ cần tóm tắt là đủ」 lan rộng. Bản tóm tắt là phần còn lại sau khi ai đó đã chọn lọc xong. Chính việc phán đoán cái gì là điểm chính, cái gì là cành lá để cắt bỏ đã chứa đựng cách diễn giải của người tóm tắt. Dù vậy, người tiếp nhận thường đón nhận nó như thể đó là phiên bản thu nhỏ của nguyên tác. Kết quả là chúng ta có nguy cơ nhầm lẫn cách đọc của người khác với sự hiểu biết của chính mình.\nVấn đề căn bản hơn, theo tôi, nằm ở chỗ chính trải nghiệm vật lộn với sự khó hiểu đang dần mất đi. Đứng trước một văn bản khó, ta đọc đi đọc lại, lật tới lật lui, có khi suy nghĩ mấy ngày rồi mới vỡ lẽ. Điều ta thu được trong quá trình đó không đơn thuần là kiến thức. Đó là năng lực chịu đựng sự mơ hồ, tiếp tục suy nghĩ mà không vội vàng tìm kết luận. Phần lớn vấn đề trong thực tế không xuất hiện dưới dạng điểm chính đã được sắp xếp sẵn. Chính việc nhận ra đâu là điểm chính mới là điều đang được đòi hỏi. Năng lực ấy không bao giờ được nuôi dưỡng chỉ bằng việc tiếp nhận những câu trả lời đã được chỉnh chu.\nDù vậy, tôi không có ý nói phải loại bỏ hoàn toàn bản tóm tắt. Đọc mọi cuốn sách bằng nguyên tác là điều không ai làm được. Vấn đề không nằm ở sự tồn tại của bản tóm tắt, mà ở thái độ coi bản tóm tắt là điểm cuối của sự hiểu. Bản tóm tắt suy cho cùng chỉ là lối vào, chỉ là tấm bản đồ. Cũng giống như chỉ ngắm bản đồ thì không có nghĩa là đã đi bộ trên vùng đất ấy.\nChính vì đây là thời đại mà sự dễ hiểu được hoan nghênh, có lẽ chúng ta cần chủ động dành thời gian đối diện với những điều khó hiểu. Đón nhận cảm giác khó chịu khi không thể hiểu ngay, không phải như bằng chứng của sự lười biếng trí tuệ, mà như dấu hiệu cho thấy tư duy đang bắt đầu. Đối với tôi, đó dường như là một phương cách nhỏ bé nhưng chắc chắn để không đánh mất việc tự mình suy nghĩ trong thời đại tràn ngập thông tin.",
+    "questions": [
+      {
+        "q": "筆者が要約に「危うさ」を感じる理由として、最も適当なものはどれか。",
+        "options": [
+          "要約の多くには、事実と異なる内容が含まれているから",
+          "要約者の解釈が入っているにもかかわらず、原典と同じように受け取られがちだから",
+          "要約を作るには、多くの時間と労力がかかるから",
+          "要約は専門家の間で正式な資料として認められていないから"
+        ],
+        "answer": 1,
+        "explain": "Đoạn 2: 「判断そのものに、すでに要約者の解釈が入り込んでいる。にもかかわらず、受け手はそれを原典の縮小版であるかのように受け取りがちだ」. Tác giả không nói tóm tắt có nội dung sai sự thật."
+      },
+      {
+        "q": "筆者によれば、分かりにくさと格闘する経験によって得られるものは何か。",
+        "options": [
+          "多くの分野にわたる幅広い知識",
+          "難解な文章を速く読みこなす技術",
+          "曖昧さに耐え、結論を急がずに考え続ける力",
+          "他人の解釈を正確に要約する力"
+        ],
+        "answer": 2,
+        "explain": "Đoạn 3: 「単なる知識ではない。曖昧なものに耐え、性急に結論を求めずに考え続ける力である」."
+      },
+      {
+        "q": "「地図を眺めただけで、その土地を歩いたことにはならない」とは、どういうことか。",
+        "options": [
+          "要約を読んだだけでは、本当に理解したことにはならない",
+          "要約は不正確なので、何の役にも立たない",
+          "原典を読む前に、必ず要約を読んでおくべきだ",
+          "実際に旅をすることは、読書よりも大切だ"
+        ],
+        "answer": 0,
+        "explain": "Câu ví von nối tiếp 「要約はあくまで入り口であり、地図にすぎない」: đọc tóm tắt (ngắm bản đồ) chưa phải là thật sự hiểu (đi trên vùng đất). Tác giả vẫn thừa nhận tóm tắt có ích, nên đáp án 2 sai."
+      },
+      {
+        "q": "筆者の主張に最も近いものはどれか。",
+        "options": [
+          "要約は思考を妨げるので、一切読むべきではない",
+          "分かりやすさを求める読者の態度こそ改めるべきだ",
+          "専門外の分野であれば、要約で理解すれば十分である",
+          "すぐに理解できない居心地の悪さを、考え始めるきっかけとして受け止めるべきだ"
+        ],
+        "answer": 3,
+        "explain": "Đoạn cuối: 「居心地の悪さを…思考が始まる兆しとして受け止めること」. Tác giả nói rõ 「要約を一切排せよと言いたいわけではない」, nên đáp án 1 sai; đáp án 3 bỏ qua lập luận rằng tóm tắt chỉ là lối vào."
+      }
+    ]
+  }
+]

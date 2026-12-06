@@ -1,0 +1,14 @@
+{
+  "name": "nihongo-michi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-data.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "node scripts/serve.mjs 8080",
+    "furigana": "node scripts/build-data.mjs && node scripts/furigana.mjs && node scripts/build-data.mjs"
+  },
+  "devDependencies": {
+    "kuromoji": "^0.1.2"
+  }
+}

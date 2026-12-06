@@ -1,0 +1,552 @@
+[
+  {
+    "id": "l-n3-01",
+    "level": 3,
+    "type": "task",
+    "title_vi": "Đổi ca làm thêm",
+    "situation": "アルバイト先で店長と女の人が話しています。",
+    "q": "女の人は来週、何曜日に働きますか。",
+    "lines": [
+      {"s": "M", "jp": "中村さん、ちょっといい？来週のシフトのことなんだけど。"},
+      {"s": "F", "jp": "はい、何でしょうか。"},
+      {"s": "M", "jp": "火曜日に入ってもらう予定だったけど、木曜日に変えてもらえないかな。木曜日に休む人が出ちゃって。"},
+      {"s": "F", "jp": "木曜日は夕方まで授業があるので、六時からなら働けます。"},
+      {"s": "M", "jp": "六時からでも助かるよ。じゃあ、火曜日はなしでいい？"},
+      {"s": "F", "jp": "はい。あ、でも土曜日はいつもどおりですよね。"},
+      {"s": "M", "jp": "うん、土曜日はそのままでお願い。"},
+      {"s": "F", "jp": "わかりました。"}
+    ],
+    "options": ["火曜日と土曜日", "木曜日と土曜日", "火曜日と木曜日", "木曜日だけ"],
+    "answer": 1,
+    "explain": "Ca thứ Ba được chuyển sang thứ Năm (từ 6 giờ), còn thứ Bảy giữ nguyên. Bẫy: \"thứ Ba và thứ Bảy\" là lịch cũ trước khi đổi.",
+    "translation": "Nam: Nakamura, em có rảnh chút không? Chuyện ca làm tuần sau ấy.\nNữ: Vâng, có chuyện gì ạ?\nNam: Định cho em làm thứ Ba, nhưng em đổi sang thứ Năm được không? Thứ Năm có người xin nghỉ.\nNữ: Thứ Năm em có tiết học đến chiều tối, nếu từ 6 giờ thì em làm được.\nNam: Từ 6 giờ cũng giúp anh nhiều rồi. Vậy thứ Ba em nghỉ nhé?\nNữ: Vâng. À, còn thứ Bảy vẫn như mọi khi phải không ạ?\nNam: Ừ, thứ Bảy giữ nguyên nhé.\nNữ: Em hiểu rồi."
+  },
+  {
+    "id": "l-n3-02",
+    "level": 3,
+    "type": "task",
+    "title_vi": "Chuẩn bị chuyển nhà",
+    "situation": "男の人と女の人が引っ越しについて話しています。",
+    "q": "女の人はまず何をしなければなりませんか。",
+    "lines": [
+      {"s": "F", "jp": "来月引っ越すことになったんだけど、何から始めればいいかな。"},
+      {"s": "M", "jp": "まずは今の大家さんに連絡しないと。ふつう、一か月前までに言わなきゃいけないんだよ。"},
+      {"s": "F", "jp": "え、そうなの？もう三週間しかないんだけど。"},
+      {"s": "M", "jp": "じゃあ、急いだほうがいいね。"},
+      {"s": "F", "jp": "でも、引っ越し屋さんも早く予約しないと高くなるって聞いたよ。"},
+      {"s": "M", "jp": "それも大事だけど、契約のことがあるから、大家さんが先だよ。電気やガスの手続きは一週間前でも大丈夫。"},
+      {"s": "F", "jp": "わかった。じゃあ、今日すぐ電話してみる。"}
+    ],
+    "options": ["大家さんに連絡する", "引っ越し屋を予約する", "電気とガスの手続きをする", "新しい部屋の契約をする"],
+    "answer": 0,
+    "explain": "Người nam khẳng định phải báo chủ nhà trước vì liên quan đến hợp đồng. Bẫy: đặt dịch vụ chuyển nhà cũng quan trọng nhưng xếp sau; điện, ga làm trước một tuần là được.",
+    "translation": "Nữ: Tháng sau tớ chuyển nhà, nên bắt đầu từ việc gì nhỉ?\nNam: Trước hết phải báo cho chủ nhà hiện tại. Thường phải báo trước một tháng đấy.\nNữ: Ơ, thật à? Chỉ còn ba tuần thôi.\nNam: Vậy thì nên nhanh lên.\nNữ: Nhưng tớ nghe nói không đặt dịch vụ chuyển nhà sớm thì sẽ đắt hơn.\nNam: Cái đó cũng quan trọng, nhưng vì còn chuyện hợp đồng nên chủ nhà trước. Thủ tục điện với ga thì trước một tuần cũng được.\nNữ: Hiểu rồi. Vậy hôm nay tớ gọi điện luôn."
+  },
+  {
+    "id": "l-n3-03",
+    "level": 3,
+    "type": "task",
+    "title_vi": "Tàu dừng chạy",
+    "situation": "駅で女の人と駅員が話しています。",
+    "q": "女の人はこれからどうやって空港へ行きますか。",
+    "lines": [
+      {"s": "F", "jp": "すみません、空港へ行きたいんですが、電車が止まっているんですか。"},
+      {"s": "M", "jp": "はい、事故のため、空港線は一時間ほど運転を見合わせております。"},
+      {"s": "F", "jp": "困ったな。三時の飛行機なんです。タクシーで行ったら間に合いますか。"},
+      {"s": "M", "jp": "今の時間は道が混んでいますので、タクシーですと一時間半ほどかかると思います。"},
+      {"s": "F", "jp": "えっ、それじゃ間に合わない。"},
+      {"s": "M", "jp": "二番乗り場から空港行きのバスが出ています。高速道路を使うので、四十分ほどで着きますよ。"},
+      {"s": "F", "jp": "次のバスは何時ですか。"},
+      {"s": "M", "jp": "十五分後に出ます。"},
+      {"s": "F", "jp": "じゃあ、それにします。ありがとうございます。"}
+    ],
+    "options": ["電車が動くまで待つ", "タクシーで行く", "バスで行く", "別の電車に乗りかえる"],
+    "answer": 2,
+    "explain": "Tàu dừng một tiếng, taxi mất một tiếng rưỡi nên không kịp; cô chọn xe buýt sân bay đi đường cao tốc. Bẫy: taxi là phương án cô định đi lúc đầu.",
+    "translation": "Nữ: Xin lỗi, tôi muốn ra sân bay, tàu đang dừng chạy ạ?\nNam: Vâng, do sự cố, tuyến sân bay tạm ngừng chạy khoảng một tiếng.\nNữ: Khổ quá. Máy bay của tôi lúc 3 giờ. Đi taxi thì có kịp không ạ?\nNam: Giờ này đường đông nên đi taxi chắc mất khoảng một tiếng rưỡi.\nNữ: Hả, vậy thì không kịp rồi.\nNam: Từ bến số 2 có xe buýt đi sân bay. Xe chạy đường cao tốc nên khoảng 40 phút là tới.\nNữ: Chuyến tiếp theo lúc mấy giờ ạ?\nNam: 15 phút nữa xe chạy.\nNữ: Vậy tôi đi xe đó. Cảm ơn anh."
+  },
+  {
+    "id": "l-n3-04",
+    "level": 3,
+    "type": "point",
+    "title_vi": "Nghỉ làm thêm",
+    "situation": "男の学生と女の学生が話しています。",
+    "q": "女の学生がアルバイトをやめた理由は何ですか。",
+    "lines": [
+      {"s": "M", "jp": "最近、駅前のカフェで見かけないけど、バイトやめたの？"},
+      {"s": "F", "jp": "うん、先月やめたんだ。"},
+      {"s": "M", "jp": "え、どうして？店長が厳しかったとか？"},
+      {"s": "F", "jp": "ううん、店長はすごく優しかったよ。仕事も楽しかったし。"},
+      {"s": "M", "jp": "じゃあ、時給が安かった？"},
+      {"s": "F", "jp": "時給はふつうかな。実は、来年の春から留学することになって、その準備で忙しくなっちゃったの。"},
+      {"s": "M", "jp": "へえ、すごいね。どこに行くの？"},
+      {"s": "F", "jp": "カナダ。今、英語の授業も週三回取ってるんだ。"}
+    ],
+    "options": ["時給が安かったから", "留学の準備で忙しいから", "店長が厳しかったから", "仕事が楽しくなかったから"],
+    "answer": 1,
+    "explain": "Cô sẽ đi du học từ mùa xuân năm sau nên bận chuẩn bị. Bẫy: quản lý nghiêm khắc và lương thấp đều được nam sinh đoán nhưng cô phủ nhận; công việc thì cô thấy vui.",
+    "translation": "Nam: Dạo này không thấy cậu ở quán cà phê trước ga, cậu nghỉ làm thêm rồi à?\nNữ: Ừ, tháng trước tớ nghỉ rồi.\nNam: Ơ, sao vậy? Quản lý khó tính à?\nNữ: Không, quản lý hiền lắm. Công việc cũng vui nữa.\nNam: Vậy là lương theo giờ thấp à?\nNữ: Lương thì bình thường. Thật ra từ mùa xuân năm sau tớ sẽ đi du học, nên bận chuẩn bị quá.\nNam: Ồ, giỏi thế. Đi đâu vậy?\nNữ: Canada. Giờ tớ còn học thêm tiếng Anh ba buổi một tuần."
+  },
+  {
+    "id": "l-n3-05",
+    "level": 3,
+    "type": "point",
+    "title_vi": "Bong gân cổ chân",
+    "situation": "病院で医者と男の人が話しています。",
+    "q": "男の人はこれから何に気をつけなければなりませんか。",
+    "lines": [
+      {"s": "F", "jp": "検査の結果ですが、骨は折れていませんでした。"},
+      {"s": "M", "jp": "よかった。じゃあ、来週のサッカーの試合に出られますか。"},
+      {"s": "F", "jp": "それはやめてください。足首をひねっているので、二週間は激しい運動はだめです。"},
+      {"s": "M", "jp": "歩くのは大丈夫ですか。"},
+      {"s": "F", "jp": "ふつうに歩くのは問題ありません。お風呂も入っていいですよ。ただ、今日と明日は、よく冷やすようにしてください。"},
+      {"s": "M", "jp": "わかりました。ありがとうございます。"}
+    ],
+    "options": ["なるべく歩かないようにする", "お風呂に入らないようにする", "毎日病院に通うようにする", "激しい運動をしないようにする"],
+    "answer": 3,
+    "explain": "Bác sĩ dặn hai tuần không được vận động mạnh, nên không thể đá trận tuần sau. Bẫy: đi bộ và tắm bồn đều được hỏi tới nhưng bác sĩ nói không sao.",
+    "translation": "Nữ: Kết quả kiểm tra là xương không bị gãy.\nNam: May quá. Vậy tôi có thể đá trận bóng tuần sau không ạ?\nNữ: Anh đừng đá. Cổ chân anh bị trẹo nên hai tuần không được vận động mạnh.\nNam: Đi bộ thì có sao không ạ?\nNữ: Đi bộ bình thường thì không vấn đề gì. Tắm bồn cũng được. Có điều hôm nay và ngày mai anh nhớ chườm lạnh kỹ.\nNam: Tôi hiểu rồi. Cảm ơn bác sĩ."
+  },
+  {
+    "id": "l-n3-06",
+    "level": 3,
+    "type": "point",
+    "title_vi": "Đổi đôi giày",
+    "situation": "店で女の人と店員が話しています。",
+    "q": "女の人はどうしてくつを交換したいのですか。",
+    "lines": [
+      {"s": "F", "jp": "すみません、きのうこのくつを買ったんですが、交換できますか。"},
+      {"s": "M", "jp": "はい。レシートはお持ちですか。"},
+      {"s": "F", "jp": "はい、これです。色はとても気に入っているんですけど。"},
+      {"s": "M", "jp": "ありがとうございます。サイズが合いませんでしたか。"},
+      {"s": "F", "jp": "サイズはちょうどいいんです。ただ、家で見たら、右のくつに小さい傷がついていて。"},
+      {"s": "M", "jp": "申し訳ございません。すぐに同じものをお持ちします。"}
+    ],
+    "options": ["色が気に入らないから", "サイズが合わないから", "くつに傷があるから", "値段が高かったから"],
+    "answer": 2,
+    "explain": "Về nhà cô phát hiện chiếc giày phải có vết xước nhỏ. Bẫy: cô rất thích màu, và cỡ giày thì vừa vặn.",
+    "translation": "Nữ: Xin lỗi, hôm qua tôi mua đôi giày này, có đổi được không ạ?\nNam: Vâng. Chị có mang hóa đơn không ạ?\nNữ: Có, đây ạ. Màu thì tôi rất thích.\nNam: Cảm ơn chị. Cỡ giày không vừa ạ?\nNữ: Cỡ thì vừa vặn. Nhưng về nhà xem thì chiếc bên phải có vết xước nhỏ.\nNam: Thành thật xin lỗi chị. Tôi sẽ mang đôi khác y hệt ra ngay."
+  },
+  {
+    "id": "l-n3-07",
+    "level": 3,
+    "type": "response",
+    "title_vi": "Nhờ giúp chuyển nhà",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "F", "jp": "今度の土曜日、引っ越しを手伝ってもらえないかな。"}
+    ],
+    "options": ["うん、手伝ってもらったよ。", "へえ、引っ越ししたんだ。", "うん、いいよ。何時に行けばいい？"],
+    "answer": 2,
+    "explain": "Bạn nhờ giúp chuyển nhà thứ Bảy tới, nhận lời và hỏi giờ là tự nhiên. (1) \"tớ đã được giúp\" sai chủ thể; (2) \"cậu chuyển nhà rồi à\" sai thì, việc chưa xảy ra.",
+    "translation": "Nữ: Thứ Bảy này cậu giúp tớ chuyển nhà được không?\n(1) Ừ, tớ đã được giúp rồi.\n(2) Ồ, cậu chuyển nhà rồi à.\n(3) Ừ, được. Mấy giờ tớ qua?"
+  },
+  {
+    "id": "l-n3-08",
+    "level": 3,
+    "type": "response",
+    "title_vi": "Nhờ mở cửa sổ",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "M", "jp": "悪いけど、ちょっと窓を開けてくれる？"}
+    ],
+    "options": ["うん、開けてくれたよ。", "開けてもいいよ。", "あ、いいよ。"],
+    "answer": 2,
+    "explain": "Được nhờ mở cửa sổ, đáp \"À, được\". (1) \"đã mở cho tớ rồi\" sai chủ thể; (2) \"cậu mở cũng được\" là cho phép, không phải nhận lời làm.",
+    "translation": "Nam: Phiền cậu mở cửa sổ giúp tớ được không?\n(1) Ừ, người ta mở cho tớ rồi.\n(2) Cậu mở cũng được.\n(3) À, được thôi."
+  },
+  {
+    "id": "l-n3-09",
+    "level": 3,
+    "type": "response",
+    "title_vi": "Hạn nộp báo cáo",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "M", "jp": "このレポート、明日までに出せそう？"}
+    ],
+    "options": ["はい、なんとか間に合いそうです。", "はい、出してもらいました。", "いいえ、明日出しました。"],
+    "answer": 0,
+    "explain": "Hỏi \"liệu có nộp kịp trước mai không\", đáp \"chắc là kịp\". (2) \"đã được nộp giúp\" sai chủ thể; (3) \"ngày mai đã nộp\" sai thì.",
+    "translation": "Nam: Báo cáo này em có nộp kịp trước ngày mai không?\n(1) Vâng, chắc là xoay xở kịp ạ.\n(2) Vâng, em đã được nộp giúp rồi.\n(3) Không, ngày mai em đã nộp rồi."
+  },
+  {
+    "id": "l-n3-10",
+    "level": 3,
+    "type": "response",
+    "title_vi": "Đến muộn hẹn",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "M", "jp": "遅れてごめん。だいぶ待った？"}
+    ],
+    "options": ["うん、待たせてごめんね。", "ううん、さっき来たところ。", "待っててくれてありがとう。"],
+    "answer": 1,
+    "explain": "Người đến muộn xin lỗi, người chờ đáp \"không, mình cũng vừa tới\". (1) và (3) là lời của người đến muộn, ngược vai.",
+    "translation": "Nam: Xin lỗi tớ đến muộn. Cậu đợi lâu chưa?\n(1) Ừ, xin lỗi đã để cậu chờ.\n(2) Không, tớ cũng vừa mới tới.\n(3) Cảm ơn cậu đã chờ tớ."
+  },
+  {
+    "id": "l-n3-11",
+    "level": 3,
+    "type": "task",
+    "title_vi": "Đăng ký lớp yoga",
+    "situation": "スポーツセンターで女の人と受付の人が話しています。",
+    "q": "女の人はこのあとまず何をしますか。",
+    "lines": [
+      {"s": "F", "jp": "すみません、ヨガのクラスに申し込みたいんですが。"},
+      {"s": "M", "jp": "はい。初めての方は、まず会員カードを作っていただく必要があります。"},
+      {"s": "F", "jp": "会員カードですか。今日作れますか。"},
+      {"s": "M", "jp": "はい。ただ、身分証明書が必要なんですが、お持ちですか。"},
+      {"s": "F", "jp": "免許証でいいですか。"},
+      {"s": "M", "jp": "はい、大丈夫です。それから、写真も一枚いるんですが、あちらの機械で撮れますよ。"},
+      {"s": "F", "jp": "じゃあ、先に写真を撮ってきます。"},
+      {"s": "M", "jp": "はい。申込書は写真を撮ってから書いていただいても大丈夫です。"}
+    ],
+    "options": ["機械で写真を撮る", "申込書を書く", "会員カードを受け取る", "免許証を取りに帰る"],
+    "answer": 0,
+    "explain": "Người nữ nói \"chụp ảnh trước đã\", nhân viên cũng bảo đơn có thể viết sau khi chụp ảnh. Bẫy: đơn đăng ký làm sau; thẻ hội viên chỉ làm được khi đủ giấy tờ; bằng lái cô ấy có mang theo nên không cần về lấy.",
+    "translation": "Nữ: Xin lỗi, tôi muốn đăng ký lớp yoga.\nNam: Vâng. Người lần đầu thì trước hết cần làm thẻ hội viên ạ.\nNữ: Thẻ hội viên à. Hôm nay làm được không?\nNam: Được ạ. Có điều cần giấy tờ tùy thân, chị có mang không?\nNữ: Bằng lái xe được không?\nNam: Vâng, được ạ. Ngoài ra cần một tấm ảnh, chị có thể chụp ở cái máy đằng kia.\nNữ: Vậy tôi đi chụp ảnh trước.\nNam: Vâng. Đơn đăng ký thì chị chụp ảnh xong rồi viết cũng được ạ."
+  },
+  {
+    "id": "l-n3-12",
+    "level": 3,
+    "type": "task",
+    "title_vi": "Đồ mang đi cắm trại",
+    "situation": "男の人と女の人がキャンプについて話しています。",
+    "q": "男の人は何を持っていきますか。",
+    "lines": [
+      {"s": "F", "jp": "週末のキャンプ、テントは私が持っていくね。"},
+      {"s": "M", "jp": "ありがとう。じゃあ、僕はいすとテーブルを持っていこうか。"},
+      {"s": "F", "jp": "いすとテーブルはキャンプ場で借りられるって。それより、懐中電灯ある？夜は真っ暗になるらしいよ。"},
+      {"s": "M", "jp": "あるよ。じゃあ、それを持っていく。食べ物はどうする？"},
+      {"s": "F", "jp": "食べ物は向こうで買おう。近くにスーパーがあるから。"},
+      {"s": "M", "jp": "わかった。あ、寝袋もいるよね。"},
+      {"s": "F", "jp": "寝袋は田中さんがみんなの分を持ってきてくれるって。"},
+      {"s": "M", "jp": "そっか。じゃあ、僕は懐中電灯だけだね。"}
+    ],
+    "options": ["いすとテーブル", "懐中電灯", "寝袋", "テント"],
+    "answer": 1,
+    "explain": "Cuối cùng anh ấy tự chốt \"mình chỉ mang đèn pin\". Bẫy: bàn ghế là ý định ban đầu nhưng thuê được ở khu cắm trại; túi ngủ do anh Tanaka mang; lều do người nữ mang.",
+    "translation": "Nữ: Chuyến cắm trại cuối tuần, lều để em mang nhé.\nNam: Cảm ơn. Vậy anh mang ghế với bàn nhé?\nNữ: Nghe nói bàn ghế thuê được ở khu cắm trại. Quan trọng hơn, anh có đèn pin không? Nghe bảo ban đêm tối om.\nNam: Có. Vậy anh mang cái đó. Đồ ăn thì sao?\nNữ: Đồ ăn mua ở đó đi. Gần đó có siêu thị.\nNam: Được. À, cũng cần túi ngủ nhỉ.\nNữ: Túi ngủ thì anh Tanaka bảo sẽ mang cho cả nhóm.\nNam: Vậy à. Thế anh chỉ mang đèn pin thôi nhỉ."
+  },
+  {
+    "id": "l-n3-13",
+    "level": 3,
+    "type": "task",
+    "title_vi": "Sách chưa trả ở thư viện",
+    "situation": "図書館で男の人と図書館の人が話しています。",
+    "q": "男の人はこのあとまず何をしますか。",
+    "lines": [
+      {"s": "M", "jp": "すみません、この本を借りたいんですが。"},
+      {"s": "F", "jp": "カードをお願いします。あ、前にお借りになった本が一冊、まだ返されていないようです。"},
+      {"s": "M", "jp": "え、そうですか。家にあると思います。"},
+      {"s": "F", "jp": "返していただくまで、新しい本はお貸しできないんです。"},
+      {"s": "M", "jp": "そうですか。じゃあ、この本を取っておいてもらうことはできますか。"},
+      {"s": "F", "jp": "はい、こちらで取っておきます。手続きは、前の本を返すときに一緒にしましょう。"},
+      {"s": "M", "jp": "わかりました。じゃあ、今から家に取りに行ってきます。"}
+    ],
+    "options": ["新しい本を借りる", "予約の申込書を書く", "図書館のカードを作り直す", "家に前の本を取りに行く"],
+    "answer": 3,
+    "explain": "Anh ấy chưa trả sách cũ nên không mượn được sách mới, và nói \"bây giờ về nhà lấy\". Bẫy: mượn sách mới là ý định ban đầu bị từ chối; thủ tục giữ sách làm sau khi trả sách cũ; không ai nhắc làm lại thẻ.",
+    "translation": "Nam: Xin lỗi, tôi muốn mượn cuốn sách này.\nNữ: Anh cho xem thẻ ạ. À, hình như có một cuốn anh mượn trước đây vẫn chưa trả.\nNam: Ơ, vậy à. Tôi nghĩ nó ở nhà.\nNữ: Khi nào anh trả thì mới cho mượn sách mới được ạ.\nNam: Vậy à. Thế có thể giữ cuốn này lại cho tôi không?\nNữ: Vâng, chúng tôi sẽ giữ. Thủ tục thì làm luôn lúc anh trả cuốn cũ nhé.\nNam: Tôi hiểu rồi. Vậy giờ tôi về nhà lấy đây."
+  },
+  {
+    "id": "l-n3-14",
+    "level": 3,
+    "type": "task",
+    "title_vi": "Đặt chỗ họp lớp",
+    "situation": "男の人と女の人が電話で話しています。",
+    "q": "男の人は何人で店を予約しますか。",
+    "lines": [
+      {"s": "M", "jp": "もしもし、同窓会の店、今日予約しようと思うんだけど、何人になった？"},
+      {"s": "F", "jp": "来るって返事があったのは十二人。山田君と佐藤さんはまだわからないって。"},
+      {"s": "M", "jp": "そっか。じゃあ、十四人で予約しておこうか。"},
+      {"s": "F", "jp": "でも、来られなかったらキャンセル料がかかるんじゃない？"},
+      {"s": "M", "jp": "そうだね。じゃあ、とりあえず十二人で予約して、あとで増やせるか聞いてみるよ。"},
+      {"s": "F", "jp": "あ、それと、先生も来てくださるって。"},
+      {"s": "M", "jp": "本当？じゃあ、先生を入れて十三人だね。"},
+      {"s": "F", "jp": "うん、お願い。"}
+    ],
+    "options": ["十一人", "十二人", "十三人", "十四人"],
+    "answer": 2,
+    "explain": "Mười hai người đã xác nhận, cộng thêm thầy giáo là mười ba. Bẫy: mười bốn là phương án tính cả hai người chưa trả lời, bị bỏ vì sợ phí hủy; mười hai là con số trước khi biết thầy sẽ đến.",
+    "translation": "Nam: Alô, hôm nay anh định đặt quán cho buổi họp lớp, chốt được bao nhiêu người rồi?\nNữ: Có mười hai người trả lời là đến. Yamada với Sato thì bảo chưa biết.\nNam: Vậy à. Thế đặt mười bốn người luôn nhé?\nNữ: Nhưng nếu họ không đến được thì mất phí hủy mà?\nNam: Ừ nhỉ. Vậy tạm đặt mười hai người, rồi anh hỏi xem sau này thêm được không.\nNữ: À, còn nữa, thầy cũng bảo sẽ đến đấy.\nNam: Thật à? Vậy tính cả thầy là mười ba người nhỉ.\nNữ: Ừ, nhờ anh nhé."
+  },
+  {
+    "id": "l-n3-15",
+    "level": 3,
+    "type": "point",
+    "title_vi": "Lý do chọn căn hộ",
+    "situation": "男の人と女の人が話しています。",
+    "q": "女の人はどうして今のアパートに決めたのですか。",
+    "lines": [
+      {"s": "M", "jp": "新しいアパート、駅からちょっと遠いって言ってなかった？"},
+      {"s": "F", "jp": "うん、歩いて二十分かかるの。"},
+      {"s": "M", "jp": "じゃあ、家賃が安かったとか？"},
+      {"s": "F", "jp": "ううん、前の部屋とあまり変わらないよ。広さも同じくらい。"},
+      {"s": "M", "jp": "じゃあ、どうしてそこにしたの？"},
+      {"s": "F", "jp": "窓から大きな公園が見えるんだ。朝、緑を見ながらコーヒーを飲むのが夢だったの。"},
+      {"s": "M", "jp": "なるほどね。"},
+      {"s": "F", "jp": "駅まで遠いのは、運動だと思うことにしてるんだ。"}
+    ],
+    "options": ["窓から公園が見えるから", "家賃が安いから", "部屋が広いから", "駅から近いから"],
+    "answer": 0,
+    "explain": "Cô chọn căn hộ vì từ cửa sổ nhìn thấy công viên lớn, đúng ước mơ uống cà phê ngắm cây xanh. Bẫy: tiền thuê và diện tích \"gần như như cũ\"; nhà còn xa ga (đi bộ hai mươi phút).",
+    "translation": "Nam: Căn hộ mới hình như em bảo hơi xa ga phải không?\nNữ: Ừ, đi bộ mất hai mươi phút.\nNam: Vậy là vì tiền thuê rẻ à?\nNữ: Không, cũng không khác phòng cũ mấy. Rộng cũng tầm đó.\nNam: Thế sao lại chọn chỗ đó?\nNữ: Từ cửa sổ nhìn thấy một công viên lớn. Buổi sáng vừa ngắm cây xanh vừa uống cà phê là ước mơ của em.\nNam: Ra vậy.\nNữ: Xa ga thì em coi như là tập thể dục."
+  },
+  {
+    "id": "l-n3-16",
+    "level": 3,
+    "type": "point",
+    "title_vi": "Mất ngủ",
+    "situation": "女の人と男の人が話しています。",
+    "q": "男の人は、よく眠れない原因は何だと言っていますか。",
+    "lines": [
+      {"s": "F", "jp": "顔色悪いね。眠れてないの？"},
+      {"s": "M", "jp": "うん、最近夜中に何度も目が覚めちゃって。"},
+      {"s": "F", "jp": "寝る前にスマホ見てるんじゃない？"},
+      {"s": "M", "jp": "それはやめたんだ。コーヒーも夕方からは飲まないようにしてるし。"},
+      {"s": "F", "jp": "じゃあ、なんでだろう。"},
+      {"s": "M", "jp": "たぶん、隣の部屋の人が夜に洗濯機を回すからだと思う。壁が薄いから音が響くんだよね。"},
+      {"s": "F", "jp": "それは大変だね。一度話してみたら？"},
+      {"s": "M", "jp": "うん、そうしてみる。"}
+    ],
+    "options": ["寝る前にスマホを見ること", "夕方にコーヒーを飲むこと", "仕事が忙しいこと", "隣の部屋の洗濯機の音"],
+    "answer": 3,
+    "explain": "Anh ấy cho rằng nguyên nhân là tiếng máy giặt của phòng bên chạy ban đêm, tường mỏng nên vang. Bẫy: xem điện thoại trước khi ngủ thì đã bỏ; cà phê từ chiều cũng không uống; công việc không được nhắc.",
+    "translation": "Nữ: Sắc mặt cậu kém thế. Không ngủ được à?\nNam: Ừ, dạo này nửa đêm cứ tỉnh giấc mấy lần.\nNữ: Chắc trước khi ngủ lại xem điện thoại chứ gì?\nNam: Cái đó mình bỏ rồi. Cà phê từ chiều cũng cố không uống.\nNữ: Vậy thì tại sao nhỉ.\nNam: Chắc là do người phòng bên chạy máy giặt ban đêm. Tường mỏng nên tiếng vang lắm.\nNữ: Khổ nhỉ. Thử nói chuyện với họ một lần xem?\nNam: Ừ, mình sẽ thử."
+  },
+  {
+    "id": "l-n3-17",
+    "level": 3,
+    "type": "point",
+    "title_vi": "Bắt đầu chạy marathon",
+    "situation": "男の人と女の人が話しています。",
+    "q": "女の人がマラソンを始めたきっかけは何ですか。",
+    "lines": [
+      {"s": "M", "jp": "林さん、来月マラソン大会に出るんだって？"},
+      {"s": "F", "jp": "うん。走り始めてもう二年になるよ。"},
+      {"s": "M", "jp": "へえ。やせたかったから？"},
+      {"s": "F", "jp": "よくそう聞かれるけど、違うの。健康診断で何か言われたわけでもないし。"},
+      {"s": "M", "jp": "じゃあ、どうして？"},
+      {"s": "F", "jp": "姉がマラソンを走るのを応援に行ったら、ゴールしたときの顔がすごくうれしそうで。私もあの気持ちを味わいたいと思ったの。"},
+      {"s": "M", "jp": "そうなんだ。"}
+    ],
+    "options": ["やせたかったから", "姉が走る姿を見たから", "健康診断で注意されたから", "友達に誘われたから"],
+    "answer": 1,
+    "explain": "Cô bắt đầu chạy sau khi đi cổ vũ chị gái và thấy gương mặt hạnh phúc của chị lúc về đích. Bẫy: giảm cân và khám sức khỏe đều bị cô phủ nhận; không ai rủ cô cả.",
+    "translation": "Nam: Hayashi, nghe nói tháng sau cậu chạy giải marathon à?\nNữ: Ừ. Mình bắt đầu chạy được hai năm rồi.\nNam: Ồ. Vì muốn giảm cân à?\nNữ: Hay bị hỏi vậy lắm, nhưng không phải. Cũng không phải bị nhắc gì khi khám sức khỏe.\nNam: Thế thì sao?\nNữ: Mình đi cổ vũ chị gái chạy marathon, lúc về đích mặt chị trông hạnh phúc lắm. Mình cũng muốn được nếm cảm giác đó.\nNam: Ra là vậy."
+  },
+  {
+    "id": "l-n3-18",
+    "level": 3,
+    "type": "point",
+    "title_vi": "Quà Ngày của Mẹ",
+    "situation": "女の人と男の人が話しています。",
+    "q": "男の人は母の日に何をすることにしましたか。",
+    "lines": [
+      {"s": "F", "jp": "母の日、お母さんに何かあげるの？"},
+      {"s": "M", "jp": "毎年花を贈ってたんだけど、今年は違うことにしようと思って。"},
+      {"s": "F", "jp": "レストランで食事とか？"},
+      {"s": "M", "jp": "それも考えたけど、母は外で食べるのがあまり好きじゃないんだ。"},
+      {"s": "F", "jp": "じゃあ、何にするの？"},
+      {"s": "M", "jp": "母がずっと行きたがってた温泉の旅館を予約したよ。父と二人で行ってもらおうと思って。"},
+      {"s": "F", "jp": "すてき。きっと喜ぶよ。"}
+    ],
+    "options": ["花を贈る", "一緒にレストランへ行く", "温泉旅行をプレゼントする", "手紙を書く"],
+    "answer": 2,
+    "explain": "Anh ấy đã đặt nhà trọ suối nước nóng mà mẹ luôn muốn đi, để bố mẹ đi cùng nhau. Bẫy: hoa là món quà các năm trước; nhà hàng đã cân nhắc nhưng bỏ vì mẹ không thích ăn ngoài.",
+    "translation": "Nữ: Ngày của Mẹ, cậu tặng gì cho mẹ không?\nNam: Năm nào mình cũng tặng hoa, nhưng năm nay định làm khác đi.\nNữ: Kiểu đi ăn nhà hàng à?\nNam: Cũng nghĩ tới rồi, nhưng mẹ mình không thích ăn ở ngoài lắm.\nNữ: Thế cậu chọn gì?\nNam: Mình đã đặt nhà trọ suối nước nóng mà mẹ muốn đi từ lâu. Định để bố mẹ đi hai người.\nNữ: Tuyệt quá. Chắc chắn mẹ sẽ vui lắm."
+  },
+  {
+    "id": "l-n3-19",
+    "level": 3,
+    "type": "gist",
+    "title_vi": "Vận động mỗi ngày",
+    "situation": "ラジオで女の人が話しています。",
+    "q": "女の人が一番言いたいことは何ですか。",
+    "lines": [
+      {"s": "F", "jp": "運動は体にいいとわかっていても、なかなか続かないという人は多いのではないでしょうか。"},
+      {"s": "F", "jp": "週末にジムで二時間がんばる人もいますが、平日に何もしなければ、効果はあまり期待できません。"},
+      {"s": "F", "jp": "実は、毎日十分歩くだけでも、体は少しずつ変わっていきます。"},
+      {"s": "F", "jp": "駅まで少し遠回りをする、エレベーターではなく階段を使う、それだけでいいのです。"},
+      {"s": "F", "jp": "大切なのは、特別なことをするより、毎日の生活の中で無理なく体を動かすことです。"}
+    ],
+    "options": ["週末にジムで長い時間運動するべきだ", "階段を使うと足が強くなる", "毎日の生活の中で無理なく体を動かすことが大切だ", "運動を続けられない人が多い"],
+    "answer": 2,
+    "explain": "Câu kết nêu rõ ý chính: điều quan trọng là vận động vừa sức trong sinh hoạt hằng ngày. Bẫy: tập gym dài cuối tuần bị nói là ít hiệu quả; đi cầu thang chỉ là ví dụ; \"nhiều người khó duy trì\" chỉ là câu mở đầu.",
+    "translation": "Nữ: Chắc hẳn có nhiều người dù biết vận động tốt cho sức khỏe nhưng mãi không duy trì được.\nNữ: Có người cuối tuần cố tập gym hai tiếng, nhưng nếu ngày thường không làm gì thì khó mong có hiệu quả.\nNữ: Thật ra, chỉ cần mỗi ngày đi bộ mười phút, cơ thể cũng sẽ thay đổi từng chút.\nNữ: Đi đường vòng xa hơn một chút ra ga, dùng cầu thang thay vì thang máy, chỉ vậy là đủ.\nNữ: Điều quan trọng là thay vì làm gì đặc biệt, hãy vận động vừa sức trong sinh hoạt hằng ngày."
+  },
+  {
+    "id": "l-n3-20",
+    "level": 3,
+    "type": "gist",
+    "title_vi": "Đừng sợ nói sai",
+    "situation": "先生が授業で話しています。",
+    "q": "先生が一番伝えたいことは何ですか。",
+    "lines": [
+      {"s": "M", "jp": "みなさん、日本語で話すとき、間違えるのが怖いと思っていませんか。"},
+      {"s": "M", "jp": "間違えたら恥ずかしい、相手に笑われるかもしれない、そう考えて黙ってしまう人がたくさんいます。"},
+      {"s": "M", "jp": "でも、言葉は使えば使うほど上手になります。"},
+      {"s": "M", "jp": "間違いを直してもらえれば、そこで新しいことを一つ覚えられるのです。"},
+      {"s": "M", "jp": "教科書をきちんと覚えることも大事ですが、まずは間違いを気にしないで、どんどん話してみてください。"}
+    ],
+    "options": ["間違いを気にしないでたくさん話してほしい", "教科書をきちんと覚えることが大事だ", "間違えると相手に笑われることが多い", "間違いはほかの人に直してもらうべきだ"],
+    "answer": 0,
+    "explain": "Thông điệp chính là đừng ngại sai, hãy nói thật nhiều. Bẫy: học thuộc sách \"cũng quan trọng\" nhưng chỉ là ý phụ; \"bị cười\" là nỗi lo của người học chứ không phải điều thầy khẳng định; được sửa lỗi là lợi ích phụ, không phải lời khuyên chính.",
+    "translation": "Nam: Các em, khi nói tiếng Nhật, các em có thấy sợ nói sai không?\nNam: Có rất nhiều người nghĩ sai thì xấu hổ, có khi bị người khác cười, rồi im lặng luôn.\nNam: Nhưng ngôn ngữ càng dùng nhiều càng giỏi.\nNam: Nếu được sửa lỗi, các em lại học thêm được một điều mới.\nNam: Học thuộc sách giáo khoa cũng quan trọng, nhưng trước hết hãy đừng bận tâm chuyện sai mà cứ mạnh dạn nói."
+  },
+  {
+    "id": "l-n3-21",
+    "level": 3,
+    "type": "gist",
+    "title_vi": "Quán cà phê mới",
+    "situation": "男の人と女の人が話しています。",
+    "q": "男の人はこの店についてどう思っていますか。",
+    "lines": [
+      {"s": "F", "jp": "駅前に新しくできたカフェ、行ってみた？"},
+      {"s": "M", "jp": "うん、昨日行ったよ。店はおしゃれで、ケーキもおいしかった。"},
+      {"s": "F", "jp": "いいなあ。私も行きたいと思ってたんだ。"},
+      {"s": "M", "jp": "でもね、店員が少なくて、注文してから三十分も待たされたんだ。席も狭くて、隣の人の話が全部聞こえるし。"},
+      {"s": "F", "jp": "そうなんだ。"},
+      {"s": "M", "jp": "味はいいんだけど、ゆっくりしたいときには、ちょっと行く気にならないな。"}
+    ],
+    "options": ["おしゃれなので、また行きたい", "ケーキがおいしくないので、行きたくない", "店員が親切で、気持ちがいい", "味はいいが、落ち着けないので、あまり行きたくない"],
+    "answer": 3,
+    "explain": "Anh ấy khen đồ ăn ngon nhưng chê phải chờ lâu, chỗ ngồi chật, nên không muốn đến khi cần thư giãn. Bẫy: \"đẹp, muốn đến nữa\" chỉ lấy nửa đầu; bánh thực ra ngon; nhân viên thì ít, không nói là thân thiện.",
+    "translation": "Nữ: Quán cà phê mới mở trước ga, cậu đi thử chưa?\nNam: Ừ, hôm qua mình đi rồi. Quán đẹp, bánh cũng ngon.\nNữ: Thích thế. Mình cũng đang định đi.\nNam: Nhưng mà nhân viên ít, gọi món xong phải chờ tận ba mươi phút. Chỗ ngồi lại chật, nghe hết cả chuyện người bàn bên.\nNữ: Vậy à.\nNam: Đồ ăn thì ngon, nhưng lúc muốn thư thả thì mình không muốn đến lắm."
+  },
+  {
+    "id": "l-n3-22",
+    "level": 3,
+    "type": "gist",
+    "title_vi": "Thông báo về rác",
+    "situation": "町の放送で男の人が話しています。",
+    "q": "何についてのお知らせですか。",
+    "lines": [
+      {"s": "M", "jp": "市役所からのお知らせです。"},
+      {"s": "M", "jp": "来月から、ごみを出す日が一部変わります。"},
+      {"s": "M", "jp": "これまで燃えるごみと一緒に出していたプラスチックごみは、来月から毎週水曜日に別に集めます。"},
+      {"s": "M", "jp": "燃えるごみの日は、今までどおり月曜日と木曜日です。"},
+      {"s": "M", "jp": "詳しいことは、今週中に各家庭に配るお知らせの紙をご覧ください。"}
+    ],
+    "options": ["燃えるごみの日が変わること", "プラスチックごみを出す日が新しくできること", "お知らせの紙が配られること", "ごみの量が増えていること"],
+    "answer": 1,
+    "explain": "Nội dung chính là từ tháng sau rác nhựa được thu riêng vào thứ Tư hằng tuần. Bẫy: ngày rác cháy được \"giữ nguyên\"; tờ thông báo chỉ là chi tiết phụ ở cuối; lượng rác tăng không được nhắc.",
+    "translation": "Nam: Đây là thông báo từ tòa thị chính.\nNam: Từ tháng sau, một số ngày bỏ rác sẽ thay đổi.\nNam: Rác nhựa trước giờ bỏ chung với rác cháy được, từ tháng sau sẽ được thu riêng vào thứ Tư hằng tuần.\nNam: Ngày rác cháy được vẫn là thứ Hai và thứ Năm như trước.\nNam: Chi tiết xin xem tờ thông báo sẽ phát đến từng hộ trong tuần này."
+  },
+  {
+    "id": "l-n3-23",
+    "level": 3,
+    "type": "utter",
+    "title_vi": "Về trước ở công ty",
+    "situation": "会社で、先に帰ります。まだ仕事をしている人に何と言いますか。",
+    "q": "",
+    "lines": [],
+    "options": ["お邪魔しました。", "お先に失礼します。", "お待たせしました。"],
+    "answer": 1,
+    "explain": "Về trước đồng nghiệp thì nói 「お先に失礼します」. 「お邪魔しました」 dùng khi rời nhà người khác; 「お待たせしました」 là xin lỗi vì để chờ.",
+    "translation": "Ở công ty, bạn về trước. Bạn nói gì với người vẫn đang làm việc?\n(1) Tôi đã làm phiền rồi.\n(2) Tôi xin phép về trước.\n(3) Xin lỗi đã để anh chờ."
+  },
+  {
+    "id": "l-n3-24",
+    "level": 3,
+    "type": "utter",
+    "title_vi": "Làm bẩn ô của bạn",
+    "situation": "友達に借りたかさを汚してしまいました。返すときに何と言いますか。",
+    "q": "",
+    "lines": [],
+    "options": ["かさ、汚しちゃって、ごめんね。", "かさ、汚してくれて、ありがとう。", "かさ、汚したらどう？"],
+    "answer": 0,
+    "explain": "Làm bẩn đồ mượn thì xin lỗi: 「汚しちゃって、ごめんね」. 「汚してくれて、ありがとう」 là cảm ơn người khác làm bẩn, vô lý; 「汚したらどう」 là khuyên người khác làm bẩn.",
+    "translation": "Bạn lỡ làm bẩn chiếc ô mượn của bạn. Khi trả, bạn nói gì?\n(1) Mình lỡ làm bẩn ô rồi, xin lỗi nhé.\n(2) Cảm ơn cậu đã làm bẩn ô.\n(3) Cậu làm bẩn ô thử xem?"
+  },
+  {
+    "id": "l-n3-25",
+    "level": 3,
+    "type": "utter",
+    "title_vi": "Ghế có đồ trên tàu",
+    "situation": "電車で、空いている席に荷物が置いてあります。座りたいです。隣の人に何と言いますか。",
+    "q": "",
+    "lines": [],
+    "options": ["ここ、座りましょうか。", "荷物、持ちましょうか。", "すみません、ここ、空いていますか。"],
+    "answer": 2,
+    "explain": "Hỏi ghế còn trống không là cách nhờ khéo người bên cạnh dọn đồ. 「座りましょうか」 nghe như mời người khác ngồi; 「荷物、持ちましょうか」 là đề nghị xách giúp, không liên quan.",
+    "translation": "Trên tàu, có hành lý đặt trên ghế trống. Bạn muốn ngồi. Bạn nói gì với người bên cạnh?\n(1) Chúng ta ngồi đây nhé?\n(2) Để tôi xách hành lý giúp nhé?\n(3) Xin lỗi, chỗ này còn trống không ạ?"
+  },
+  {
+    "id": "l-n3-26",
+    "level": 3,
+    "type": "utter",
+    "title_vi": "Nhờ thầy xem bài văn",
+    "situation": "先生に作文を見てほしいです。何と言いますか。",
+    "q": "",
+    "lines": [],
+    "options": ["先生、作文を見てあげましょうか。", "先生、作文を見ていただけませんか。", "先生、作文を見せてもらいましたか。"],
+    "answer": 1,
+    "explain": "Nhờ người trên làm gì cho mình dùng 「ていただけませんか」. 「見てあげましょうか」 là mình đề nghị xem giúp thầy, ngược vai và thất lễ; câu còn lại hỏi chuyện đã được cho xem chưa.",
+    "translation": "Bạn muốn thầy xem giúp bài văn. Bạn nói gì?\n(1) Thầy ơi, để em xem bài văn giúp thầy nhé?\n(2) Thầy ơi, thầy xem giúp em bài văn được không ạ?\n(3) Thầy ơi, thầy đã được cho xem bài văn chưa ạ?"
+  },
+  {
+    "id": "l-n3-27",
+    "level": 3,
+    "type": "response",
+    "title_vi": "Trông đồ giúp",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "M", "jp": "悪いけど、この荷物、ちょっと見ててくれる？"}
+    ],
+    "options": ["うん、見せてあげる。", "うん、見たことあるよ。", "うん、いいよ。早く戻ってきてね。"],
+    "answer": 2,
+    "explain": "「見ててくれる？」 ở đây là nhờ trông đồ, đáp \"ừ, được, về sớm nhé\". (1) \"cho xem\" nhầm với 「見せる」; (2) \"từng thấy rồi\" hiểu sai nghĩa 「見る」.",
+    "translation": "Nam: Phiền cậu, trông hộ mình đống đồ này một lát được không?\n(1) Ừ, mình cho cậu xem.\n(2) Ừ, mình từng thấy rồi.\n(3) Ừ, được. Về sớm nhé."
+  },
+  {
+    "id": "l-n3-28",
+    "level": 3,
+    "type": "response",
+    "title_vi": "Trận đấu tiếc nuối",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "F", "jp": "昨日の試合、惜しかったね。"}
+    ],
+    "options": ["うん、あと一点だったのに。", "うん、勝ってよかった。", "うん、見に行かなかったよ。"],
+    "answer": 0,
+    "explain": "「惜しかった」 là suýt thắng mà thua, đáp \"chỉ còn một điểm nữa thôi\". (2) \"thắng thật tốt\" trái nghĩa; (3) \"không đi xem\" không ăn nhập với lời tiếc nuối.",
+    "translation": "Nữ: Trận hôm qua tiếc thật nhỉ.\n(1) Ừ, chỉ thiếu một điểm nữa thôi.\n(2) Ừ, thắng được thật tốt.\n(3) Ừ, mình không đi xem."
+  },
+  {
+    "id": "l-n3-29",
+    "level": 3,
+    "type": "response",
+    "title_vi": "Đưa ra ga",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "M", "jp": "駅まで車で送っていこうか。"}
+    ],
+    "options": ["ええ、送ってあげます。", "本当？助かる。", "うん、送ってもらったよ。"],
+    "answer": 1,
+    "explain": "Được đề nghị chở ra ga thì đáp \"thật à, may quá\". (1) \"tôi sẽ đưa anh\" sai vai; (2) \"đã được đưa rồi\" sai thì.",
+    "translation": "Nam: Để anh chở em ra ga nhé?\n(1) Vâng, tôi sẽ đưa anh.\n(2) Thật à? Đỡ cho em quá.\n(3) Ừ, em được đưa đi rồi."
+  },
+  {
+    "id": "l-n3-30",
+    "level": 3,
+    "type": "response",
+    "title_vi": "Hỏi cách đọc chữ Hán",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "F", "jp": "この漢字、なんて読むか知ってる？"}
+    ],
+    "options": ["うん、知らせたよ。", "ううん、もう読み終わったよ。", "ちょっと待って、辞書で調べてみる。"],
+    "answer": 2,
+    "explain": "Được hỏi cách đọc chữ Hán, đáp \"chờ chút, để tra từ điển\" là tự nhiên. (1) \"đã báo rồi\" nhầm 「知る」 với 「知らせる」; (2) \"đọc xong rồi\" hiểu 「読む」 là đọc sách.",
+    "translation": "Nữ: Chữ Hán này đọc là gì, cậu biết không?\n(1) Ừ, mình báo rồi.\n(2) Không, mình đọc xong rồi.\n(3) Chờ chút, để mình tra từ điển."
+  }
+]

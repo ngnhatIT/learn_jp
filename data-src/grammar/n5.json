@@ -1,0 +1,2746 @@
+[
+ {
+  "id": "n5-001",
+  "pattern": "〜は〜です",
+  "meaning": "N1 là N2",
+  "form": "N1 は N2 です",
+  "explain": "Mẫu câu khẳng định cơ bản nhất, dùng để giới thiệu hoặc nói N1 là gì. は (đọc là \"wa\") đánh dấu chủ đề câu, です đặt cuối câu thể hiện sự lịch sự. Trong hội thoại thân mật có thể thay です bằng だ hoặc lược bỏ.",
+  "examples": [
+   {
+    "jp": "わたしは ベトナム人です。",
+    "vi": "Tôi là người Việt Nam."
+   },
+   {
+    "jp": "あの 人は 先生です。",
+    "vi": "Người kia là giáo viên."
+   },
+   {
+    "jp": "今日は 月よう日です。",
+    "vi": "Hôm nay là thứ Hai."
+   }
+  ],
+  "quiz": {
+   "q": "これ（　）わたしの かさです。",
+   "options": [
+    "で",
+    "は",
+    "を",
+    "へ"
+   ],
+   "answer": 1,
+   "vi": "Đây là cái ô của tôi."
+  }
+ },
+ {
+  "id": "n5-002",
+  "pattern": "〜は〜じゃありません／ではありません",
+  "meaning": "N1 không phải là N2",
+  "form": "N1 は N2 じゃありません（ではありません）",
+  "explain": "Dạng phủ định của です với danh từ. ではありません trang trọng hơn, thường dùng trong văn viết; じゃありません hay dùng khi nói. Dạng thân mật là じゃない.",
+  "examples": [
+   {
+    "jp": "わたしは 医者じゃありません。",
+    "vi": "Tôi không phải là bác sĩ."
+   },
+   {
+    "jp": "それは わたしの 本ではありません。",
+    "vi": "Đó không phải là sách của tôi."
+   }
+  ],
+  "quiz": {
+   "q": "田中さんは 学生（　）。かいしゃいんです。",
+   "options": [
+    "じゃありません",
+    "です",
+    "でした",
+    "ですか"
+   ],
+   "answer": 0,
+   "vi": "Anh Tanaka không phải là học sinh. Anh ấy là nhân viên công ty."
+  }
+ },
+ {
+  "id": "n5-003",
+  "pattern": "〜は〜ですか",
+  "meaning": "N1 có phải là N2 không?",
+  "form": "N1 は N2 ですか",
+  "explain": "Thêm か vào cuối câu để biến câu khẳng định thành câu hỏi, không cần đổi trật tự từ. Trả lời bằng はい、そうです hoặc いいえ、ちがいます. Khi viết, câu hỏi với か thường không cần dấu chấm hỏi.",
+  "examples": [
+   {
+    "jp": "あなたは 日本人ですか。",
+    "vi": "Bạn có phải là người Nhật không?"
+   },
+   {
+    "jp": "A：これは ペンですか。B：はい、そうです。",
+    "vi": "A: Đây là cái bút à? B: Vâng, đúng vậy."
+   }
+  ],
+  "quiz": {
+   "q": "すみません、ここは 駅です（　）。",
+   "options": [
+    "ね",
+    "よ",
+    "も",
+    "か"
+   ],
+   "answer": 3,
+   "vi": "Xin lỗi, đây có phải là nhà ga không?"
+  }
+ },
+ {
+  "id": "n5-004",
+  "pattern": "〜も",
+  "meaning": "cũng",
+  "form": "N も",
+  "explain": "も thay thế cho は, が hoặc を để diễn tả \"cũng\" — điều đã nói về một đối tượng cũng đúng với đối tượng khác. Với các trợ từ khác như に, で, へ thì も đứng sau chúng: にも, でも.",
+  "examples": [
+   {
+    "jp": "わたしも 学生です。",
+    "vi": "Tôi cũng là học sinh."
+   },
+   {
+    "jp": "きのうは 雨でした。今日も 雨です。",
+    "vi": "Hôm qua trời mưa. Hôm nay cũng mưa."
+   },
+   {
+    "jp": "東京にも 行きました。",
+    "vi": "Tôi cũng đã đi Tokyo."
+   }
+  ],
+  "quiz": {
+   "q": "マイさんは 二十さいです。わたし（　）二十さいです。",
+   "options": [
+    "を",
+    "の",
+    "も",
+    "は"
+   ],
+   "answer": 2,
+   "vi": "Mai 20 tuổi. Tôi cũng 20 tuổi."
+  }
+ },
+ {
+  "id": "n5-005",
+  "pattern": "〜の〜",
+  "meaning": "của / thuộc về",
+  "form": "N1 の N2",
+  "explain": "の nối hai danh từ, N1 bổ nghĩa cho N2: chỉ sở hữu, xuất xứ, nội dung, thuộc tính... Thứ tự ngược với tiếng Việt: わたしの 本 = sách của tôi. Khi N2 đã rõ có thể lược bỏ: これは わたしのです.",
+  "examples": [
+   {
+    "jp": "これは 母の くるまです。",
+    "vi": "Đây là xe ô tô của mẹ tôi."
+   },
+   {
+    "jp": "日本語の 本を 読みます。",
+    "vi": "Tôi đọc sách tiếng Nhật."
+   },
+   {
+    "jp": "その かばんは だれのですか。",
+    "vi": "Cái cặp đó là của ai?"
+   }
+  ],
+  "quiz": {
+   "q": "それは 先生（　）かさです。",
+   "options": [
+    "と",
+    "の",
+    "が",
+    "に"
+   ],
+   "answer": 1,
+   "vi": "Đó là cái ô của thầy giáo."
+  }
+ },
+ {
+  "id": "n5-006",
+  "pattern": "これ／それ／あれ",
+  "meaning": "cái này / cái đó / cái kia",
+  "form": "これ・それ・あれ は N です",
+  "explain": "Đại từ chỉ định đứng một mình, làm chủ ngữ hoặc tân ngữ. これ: vật gần người nói; それ: vật gần người nghe; あれ: vật xa cả hai. Không đặt danh từ ngay sau これ/それ/あれ.",
+  "examples": [
+   {
+    "jp": "これは わたしの 時計です。",
+    "vi": "Cái này là đồng hồ của tôi."
+   },
+   {
+    "jp": "それは 何ですか。",
+    "vi": "Cái đó là gì?"
+   },
+   {
+    "jp": "あれは 山田さんの くるまです。",
+    "vi": "Cái kia là xe của anh Yamada."
+   }
+  ],
+  "quiz": {
+   "q": "A：（　）は 何ですか。（Bの 手の 中の ものを 見て）B：これは ペンです。",
+   "options": [
+    "それ",
+    "これ",
+    "あれ",
+    "どれ"
+   ],
+   "answer": 0,
+   "vi": "A: Cái đó là gì? (nhìn vật trong tay B) B: Cái này là cây bút."
+  }
+ },
+ {
+  "id": "n5-007",
+  "pattern": "この／その／あの＋N",
+  "meaning": "N này / N đó / N kia",
+  "form": "この・その・あの ＋ N",
+  "explain": "Khác với これ/それ/あれ, この/その/あの luôn phải đi kèm danh từ ngay sau. Phạm vi khoảng cách giống hệt: この gần người nói, その gần người nghe, あの xa cả hai.",
+  "examples": [
+   {
+    "jp": "この 本は おもしろいです。",
+    "vi": "Quyển sách này thú vị."
+   },
+   {
+    "jp": "その かばんは いくらですか。",
+    "vi": "Cái cặp đó giá bao nhiêu?"
+   },
+   {
+    "jp": "あの 人は だれですか。",
+    "vi": "Người kia là ai?"
+   }
+  ],
+  "quiz": {
+   "q": "（　）くつは 高いです。（自分の くつを 見て）",
+   "options": [
+    "これ",
+    "ここ",
+    "こちら",
+    "この"
+   ],
+   "answer": 3,
+   "vi": "Đôi giày này đắt. (nhìn đôi giày của mình)"
+  }
+ },
+ {
+  "id": "n5-008",
+  "pattern": "ここ／そこ／あそこ",
+  "meaning": "chỗ này / chỗ đó / chỗ kia",
+  "form": "ここ・そこ・あそこ は N です／N は ここ・そこ・あそこ です",
+  "explain": "Dùng để chỉ địa điểm theo cùng nguyên tắc khoảng cách như これ/それ/あれ. Hỏi địa điểm dùng どこ. Có thể đảo vị trí: トイレは あそこです.",
+  "examples": [
+   {
+    "jp": "ここは 教室です。",
+    "vi": "Đây là lớp học."
+   },
+   {
+    "jp": "トイレは あそこです。",
+    "vi": "Nhà vệ sinh ở đằng kia."
+   },
+   {
+    "jp": "A：電話は どこですか。B：そこです。",
+    "vi": "A: Điện thoại ở đâu? B: Ở chỗ đó."
+   }
+  ],
+  "quiz": {
+   "q": "すみません、ゆうびんきょくは （　）ですか。",
+   "options": [
+    "だれ",
+    "なに",
+    "どこ",
+    "ここ"
+   ],
+   "answer": 2,
+   "vi": "Xin lỗi, bưu điện ở đâu ạ?"
+  }
+ },
+ {
+  "id": "n5-009",
+  "pattern": "こちら／そちら／あちら",
+  "meaning": "phía này / phía đó / phía kia (lịch sự)",
+  "form": "こちら・そちら・あちら（・どちら）",
+  "explain": "Là cách nói lịch sự của ここ/そこ/あそこ, cũng dùng chỉ phương hướng. こちら còn dùng để giới thiệu người một cách lịch sự (こちらは 山田さんです). どちら là dạng hỏi lịch sự của どこ.",
+  "examples": [
+   {
+    "jp": "こちらは 田中先生です。",
+    "vi": "Đây là thầy Tanaka."
+   },
+   {
+    "jp": "エレベーターは あちらです。",
+    "vi": "Thang máy ở phía kia ạ."
+   },
+   {
+    "jp": "お国は どちらですか。",
+    "vi": "Anh/chị đến từ nước nào ạ?"
+   }
+  ],
+  "quiz": {
+   "q": "（店で）いらっしゃいませ。エレベーターは （　）で ございます。",
+   "options": [
+    "あまり",
+    "あちら",
+    "あれ",
+    "あの"
+   ],
+   "answer": 1,
+   "vi": "(Ở cửa hàng) Xin mời quý khách. Thang máy ở phía kia ạ."
+  }
+ },
+ {
+  "id": "n5-010",
+  "pattern": "どれ／どの＋N",
+  "meaning": "cái nào / N nào",
+  "form": "どれ ですか／どの N ですか",
+  "explain": "Từ để hỏi khi chọn một trong số nhiều (từ ba trở lên). どれ đứng một mình, どの phải đi kèm danh từ. Khi どれ hoặc どの N làm chủ ngữ trong câu hỏi thì dùng が chứ không dùng は.",
+  "examples": [
+   {
+    "jp": "あなたの かさは どれですか。",
+    "vi": "Ô của bạn là cái nào?"
+   },
+   {
+    "jp": "どの 人が 田中さんですか。",
+    "vi": "Người nào là anh Tanaka?"
+   }
+  ],
+  "quiz": {
+   "q": "（　）かばんが あなたのですか。",
+   "options": [
+    "どの",
+    "どれ",
+    "どこ",
+    "どう"
+   ],
+   "answer": 0,
+   "vi": "Cái cặp nào là của bạn?"
+  }
+ },
+ {
+  "id": "n5-011",
+  "pattern": "何（なに／なん）",
+  "meaning": "cái gì",
+  "form": "N は 何 ですか／何を V ますか",
+  "explain": "何 đọc là なん trước các âm d, t, n và trước từ chỉ đơn vị (何ですか, 何時, 何人); các trường hợp khác thường đọc là なに (何を, 何が). Dùng để hỏi về sự vật, nội dung.",
+  "examples": [
+   {
+    "jp": "これは 何ですか。",
+    "vi": "Đây là cái gì?"
+   },
+   {
+    "jp": "あした 何を しますか。",
+    "vi": "Ngày mai bạn làm gì?"
+   },
+   {
+    "jp": "今 何時ですか。",
+    "vi": "Bây giờ là mấy giờ?"
+   }
+  ],
+  "quiz": {
+   "q": "A：きのう （　）を 食べましたか。B：すしを 食べました。",
+   "options": [
+    "だれ",
+    "どこ",
+    "いつ",
+    "何"
+   ],
+   "answer": 3,
+   "vi": "A: Hôm qua bạn đã ăn gì? B: Tôi đã ăn sushi."
+  }
+ },
+ {
+  "id": "n5-012",
+  "pattern": "だれ／どなた",
+  "meaning": "ai / vị nào",
+  "form": "N は だれ ですか",
+  "explain": "Từ để hỏi người. どなた là cách nói lịch sự hơn của だれ. Khi だれ làm chủ ngữ phải dùng が: だれが 来ましたか.",
+  "examples": [
+   {
+    "jp": "あの 人は だれですか。",
+    "vi": "Người kia là ai?"
+   },
+   {
+    "jp": "これは だれの 本ですか。",
+    "vi": "Đây là sách của ai?"
+   },
+   {
+    "jp": "だれが 来ましたか。",
+    "vi": "Ai đã đến vậy?"
+   }
+  ],
+  "quiz": {
+   "q": "A：（　）と 行きましたか。B：友だちと 行きました。",
+   "options": [
+    "どこ",
+    "どれ",
+    "だれ",
+    "何"
+   ],
+   "answer": 2,
+   "vi": "A: Bạn đã đi với ai? B: Tôi đã đi với bạn."
+  }
+ },
+ {
+  "id": "n5-013",
+  "pattern": "Vます",
+  "meaning": "động từ thể lịch sự (hiện tại / tương lai)",
+  "form": "V（ます形）",
+  "explain": "Thể ます là dạng lịch sự của động từ, dùng cho hành động thói quen ở hiện tại hoặc hành động sẽ xảy ra trong tương lai. Tiếng Nhật không phân biệt hiện tại và tương lai bằng hình thái; ngữ cảnh và từ chỉ thời gian quyết định.",
+  "examples": [
+   {
+    "jp": "毎日 日本語を べんきょうします。",
+    "vi": "Hằng ngày tôi học tiếng Nhật."
+   },
+   {
+    "jp": "あした 東京へ 行きます。",
+    "vi": "Ngày mai tôi sẽ đi Tokyo."
+   },
+   {
+    "jp": "わたしは 六時に おきます。",
+    "vi": "Tôi thức dậy lúc 6 giờ."
+   }
+  ],
+  "quiz": {
+   "q": "わたしは 毎ばん 十一時に （　）。",
+   "options": [
+    "ねましょうか",
+    "ねます",
+    "ねました",
+    "ねませんでした"
+   ],
+   "answer": 1,
+   "vi": "Tôi đi ngủ lúc 11 giờ mỗi tối."
+  }
+ },
+ {
+  "id": "n5-014",
+  "pattern": "Vません",
+  "meaning": "không (làm) — phủ định lịch sự",
+  "form": "V ます → V ません",
+  "explain": "Đổi ます thành ません để phủ định hành động ở hiện tại hoặc tương lai. Thường đi với các trạng từ như あまり, ぜんぜん để nói mức độ.",
+  "examples": [
+   {
+    "jp": "わたしは おさけを 飲みません。",
+    "vi": "Tôi không uống rượu."
+   },
+   {
+    "jp": "あしたは 学校へ 行きません。",
+    "vi": "Ngày mai tôi không đến trường."
+   },
+   {
+    "jp": "日よう日は はたらきません。",
+    "vi": "Chủ nhật tôi không làm việc."
+   }
+  ],
+  "quiz": {
+   "q": "わたしは にくを 食べますが、さかなは （　）。",
+   "options": [
+    "食べません",
+    "食べました",
+    "食べます",
+    "食べましょう"
+   ],
+   "answer": 0,
+   "vi": "Tôi ăn thịt nhưng không ăn cá."
+  }
+ },
+ {
+  "id": "n5-015",
+  "pattern": "Vました",
+  "meaning": "đã (làm) — quá khứ lịch sự",
+  "form": "V ます → V ました",
+  "explain": "Đổi ます thành ました để diễn tả hành động đã xảy ra hoặc đã hoàn thành trong quá khứ. Thường đi với từ chỉ thời gian quá khứ như きのう, 先週, きょねん.",
+  "examples": [
+   {
+    "jp": "きのう えいがを 見ました。",
+    "vi": "Hôm qua tôi đã xem phim."
+   },
+   {
+    "jp": "先週 京都へ 行きました。",
+    "vi": "Tuần trước tôi đã đi Kyoto."
+   },
+   {
+    "jp": "けさ パンを 食べました。",
+    "vi": "Sáng nay tôi đã ăn bánh mì."
+   }
+  ],
+  "quiz": {
+   "q": "きのう 友だちに てがみを （　）。",
+   "options": [
+    "書きます",
+    "書きません",
+    "書きましょう",
+    "書きました"
+   ],
+   "answer": 3,
+   "vi": "Hôm qua tôi đã viết thư cho bạn."
+  }
+ },
+ {
+  "id": "n5-016",
+  "pattern": "Vませんでした",
+  "meaning": "đã không (làm) — quá khứ phủ định",
+  "form": "V ます → V ませんでした",
+  "explain": "Dạng phủ định quá khứ lịch sự của động từ, nói rằng một hành động đã không xảy ra. Chú ý không nhầm với ません (phủ định hiện tại).",
+  "examples": [
+   {
+    "jp": "きのうは どこも 行きませんでした。",
+    "vi": "Hôm qua tôi đã không đi đâu cả."
+   },
+   {
+    "jp": "けさ あさごはんを 食べませんでした。",
+    "vi": "Sáng nay tôi đã không ăn sáng."
+   }
+  ],
+  "quiz": {
+   "q": "先週の 土よう日、テレビを （　）。",
+   "options": [
+    "見ます",
+    "見ましょう",
+    "見ませんでした",
+    "見ません"
+   ],
+   "answer": 2,
+   "vi": "Thứ Bảy tuần trước tôi đã không xem tivi."
+  }
+ },
+ {
+  "id": "n5-017",
+  "pattern": "〜に（時間）",
+  "meaning": "vào lúc (thời điểm)",
+  "form": "時間 に V",
+  "explain": "に đặt sau thời điểm cụ thể có con số như giờ, ngày, tháng, năm, thứ trong tuần: 七時に, 三月に, 月よう日に. Các từ thời gian tương đối như 今日, あした, 毎日, 今 thì không dùng に.",
+  "examples": [
+   {
+    "jp": "わたしは 七時に おきます。",
+    "vi": "Tôi dậy lúc 7 giờ."
+   },
+   {
+    "jp": "五月に 日本へ 行きます。",
+    "vi": "Tôi sẽ đi Nhật vào tháng 5."
+   },
+   {
+    "jp": "日よう日に 友だちに 会います。",
+    "vi": "Chủ nhật tôi gặp bạn."
+   }
+  ],
+  "quiz": {
+   "q": "じゅぎょうは 九時（　）はじまります。",
+   "options": [
+    "へ",
+    "に",
+    "で",
+    "を"
+   ],
+   "answer": 1,
+   "vi": "Giờ học bắt đầu lúc 9 giờ."
+  }
+ },
+ {
+  "id": "n5-018",
+  "pattern": "〜へ／〜に（方向）",
+  "meaning": "đi / đến / về (nơi nào)",
+  "form": "場所 へ（に） 行きます／来ます／帰ります",
+  "explain": "へ (đọc là \"e\") chỉ hướng di chuyển, đi với các động từ 行きます, 来ます, 帰ります. Có thể thay bằng に với nghĩa gần như nhau; に nhấn mạnh điểm đến hơn.",
+  "examples": [
+   {
+    "jp": "あした 学校へ 行きます。",
+    "vi": "Ngày mai tôi đi học."
+   },
+   {
+    "jp": "らいねん 国へ 帰ります。",
+    "vi": "Năm sau tôi về nước."
+   },
+   {
+    "jp": "友だちが うちに 来ました。",
+    "vi": "Bạn tôi đã đến nhà tôi."
+   }
+  ],
+  "quiz": {
+   "q": "なつやすみに ベトナム（　）帰ります。",
+   "options": [
+    "へ",
+    "を",
+    "で",
+    "が"
+   ],
+   "answer": 0,
+   "vi": "Nghỉ hè tôi sẽ về Việt Nam."
+  }
+ },
+ {
+  "id": "n5-019",
+  "pattern": "〜で（手段）",
+  "meaning": "bằng (phương tiện, công cụ)",
+  "form": "N で V",
+  "explain": "で chỉ phương tiện, công cụ, cách thức thực hiện hành động: bằng xe buýt, bằng đũa, bằng tiếng Nhật. Đi bộ thì nói あるいて, không dùng で.",
+  "examples": [
+   {
+    "jp": "バスで 学校へ 行きます。",
+    "vi": "Tôi đi học bằng xe buýt."
+   },
+   {
+    "jp": "はしで ごはんを 食べます。",
+    "vi": "Tôi ăn cơm bằng đũa."
+   },
+   {
+    "jp": "日本語で てがみを 書きました。",
+    "vi": "Tôi đã viết thư bằng tiếng Nhật."
+   }
+  ],
+  "quiz": {
+   "q": "毎日 電車（　）会社へ 行きます。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 3,
+   "vi": "Hằng ngày tôi đi làm bằng tàu điện."
+  }
+ },
+ {
+  "id": "n5-020",
+  "pattern": "〜と（いっしょに）",
+  "meaning": "cùng với (ai)",
+  "form": "人 と（いっしょに） V",
+  "explain": "と sau danh từ chỉ người diễn tả người cùng thực hiện hành động. Thêm いっしょに để nhấn mạnh \"cùng nhau\". Nếu làm một mình thì nói ひとりで.",
+  "examples": [
+   {
+    "jp": "友だちと えいがを 見ました。",
+    "vi": "Tôi đã xem phim với bạn."
+   },
+   {
+    "jp": "かぞくと いっしょに りょこうします。",
+    "vi": "Tôi đi du lịch cùng gia đình."
+   }
+  ],
+  "quiz": {
+   "q": "きのう 母（　）デパートへ 行きました。",
+   "options": [
+    "で",
+    "の",
+    "と",
+    "を"
+   ],
+   "answer": 2,
+   "vi": "Hôm qua tôi đã đi bách hóa với mẹ."
+  }
+ },
+ {
+  "id": "n5-021",
+  "pattern": "〜を（目的語）",
+  "meaning": "trợ từ chỉ tân ngữ",
+  "form": "N を V（他動詞）",
+  "explain": "を (đọc là \"o\") đánh dấu tân ngữ trực tiếp — đối tượng chịu tác động của hành động như ăn, uống, xem, mua. を còn dùng chỉ nơi đi qua hoặc rời khỏi (こうえんを さんぽします), nhưng ở N5 chủ yếu học nghĩa tân ngữ.",
+  "examples": [
+   {
+    "jp": "コーヒーを 飲みます。",
+    "vi": "Tôi uống cà phê."
+   },
+   {
+    "jp": "本屋で ざっしを 買いました。",
+    "vi": "Tôi đã mua tạp chí ở hiệu sách."
+   },
+   {
+    "jp": "まいばん 音楽を 聞きます。",
+    "vi": "Mỗi tối tôi nghe nhạc."
+   }
+  ],
+  "quiz": {
+   "q": "わたしは 毎あさ しんぶん（　）読みます。",
+   "options": [
+    "に",
+    "を",
+    "が",
+    "へ"
+   ],
+   "answer": 1,
+   "vi": "Mỗi sáng tôi đọc báo."
+  }
+ },
+ {
+  "id": "n5-022",
+  "pattern": "〜で（場所）",
+  "meaning": "ở / tại (nơi diễn ra hành động)",
+  "form": "場所 で V",
+  "explain": "で chỉ địa điểm nơi một hành động diễn ra (ăn, học, làm việc, mua...). Phân biệt với に: に chỉ nơi tồn tại của người/vật (あります/います), còn で chỉ nơi xảy ra hành động.",
+  "examples": [
+   {
+    "jp": "としょかんで べんきょうします。",
+    "vi": "Tôi học ở thư viện."
+   },
+   {
+    "jp": "レストランで ばんごはんを 食べました。",
+    "vi": "Tôi đã ăn tối ở nhà hàng."
+   },
+   {
+    "jp": "どこで その シャツを 買いましたか。",
+    "vi": "Bạn đã mua cái áo đó ở đâu?"
+   }
+  ],
+  "quiz": {
+   "q": "きのう こうえん（　）サッカーを しました。",
+   "options": [
+    "で",
+    "に",
+    "へ",
+    "を"
+   ],
+   "answer": 0,
+   "vi": "Hôm qua tôi đã chơi bóng đá ở công viên."
+  }
+ },
+ {
+  "id": "n5-023",
+  "pattern": "〜に あげます",
+  "meaning": "cho, tặng (ai)",
+  "form": "人 に N を あげます",
+  "explain": "あげます dùng khi người nói (hoặc người khác) cho/tặng một ai đó. Người nhận được đánh dấu bằng に. Không dùng あげます khi người khác cho chính mình — trường hợp đó dùng くれます (N4).",
+  "examples": [
+   {
+    "jp": "わたしは 友だちに 花を あげました。",
+    "vi": "Tôi đã tặng hoa cho bạn."
+   },
+   {
+    "jp": "母の 日に 母に プレゼントを あげます。",
+    "vi": "Vào Ngày của Mẹ tôi tặng quà cho mẹ."
+   }
+  ],
+  "quiz": {
+   "q": "わたしは 妹（　）本を あげました。",
+   "options": [
+    "を",
+    "で",
+    "が",
+    "に"
+   ],
+   "answer": 3,
+   "vi": "Tôi đã cho em gái quyển sách."
+  }
+ },
+ {
+  "id": "n5-024",
+  "pattern": "〜に／から もらいます",
+  "meaning": "nhận (từ ai)",
+  "form": "人 に（から） N を もらいます",
+  "explain": "もらいます diễn tả việc nhận được thứ gì từ ai, chủ ngữ là người nhận. Người cho được đánh dấu bằng に hoặc から; khi người cho là tổ chức (công ty, trường học) thì thường dùng から.",
+  "examples": [
+   {
+    "jp": "わたしは 父に 時計を もらいました。",
+    "vi": "Tôi đã nhận được đồng hồ từ bố."
+   },
+   {
+    "jp": "友だちから てがみを もらいました。",
+    "vi": "Tôi đã nhận được thư từ bạn."
+   }
+  ],
+  "quiz": {
+   "q": "たんじょう日に 田中さん（　）ケーキを もらいました。",
+   "options": [
+    "へ",
+    "で",
+    "に",
+    "を"
+   ],
+   "answer": 2,
+   "vi": "Vào ngày sinh nhật tôi đã nhận được bánh kem từ anh Tanaka."
+  }
+ },
+ {
+  "id": "n5-025",
+  "pattern": "〜から〜まで",
+  "meaning": "từ ... đến ...",
+  "form": "N1 から N2 まで",
+  "explain": "から chỉ điểm bắt đầu, まで chỉ điểm kết thúc, dùng cho cả thời gian lẫn địa điểm. Có thể dùng riêng từng cái: 九時から です, 五時まで はたらきます.",
+  "examples": [
+   {
+    "jp": "ぎんこうは 九時から 三時までです。",
+    "vi": "Ngân hàng mở cửa từ 9 giờ đến 3 giờ."
+   },
+   {
+    "jp": "うちから 駅まで あるいて 十分です。",
+    "vi": "Từ nhà đến ga đi bộ mất 10 phút."
+   },
+   {
+    "jp": "月よう日から 金よう日まで はたらきます。",
+    "vi": "Tôi làm việc từ thứ Hai đến thứ Sáu."
+   }
+  ],
+  "quiz": {
+   "q": "テストは 一時（　）三時までです。",
+   "options": [
+    "で",
+    "から",
+    "まで",
+    "に"
+   ],
+   "answer": 1,
+   "vi": "Bài kiểm tra từ 1 giờ đến 3 giờ."
+  }
+ },
+ {
+  "id": "n5-026",
+  "pattern": "〜と（並列）",
+  "meaning": "và (liệt kê đầy đủ)",
+  "form": "N1 と N2",
+  "explain": "と nối các danh từ để liệt kê đầy đủ, tất cả các thứ được nhắc đến. Chỉ nối danh từ, không dùng để nối động từ hay tính từ. Phân biệt với や là liệt kê không đầy đủ.",
+  "examples": [
+   {
+    "jp": "パンと たまごを 食べました。",
+    "vi": "Tôi đã ăn bánh mì và trứng."
+   },
+   {
+    "jp": "つくえの 上に 本と ペンが あります。",
+    "vi": "Trên bàn có sách và bút."
+   }
+  ],
+  "quiz": {
+   "q": "かばんの 中に さいふ（　）かぎが あります。それだけです。",
+   "options": [
+    "と",
+    "や",
+    "も",
+    "か"
+   ],
+   "answer": 0,
+   "vi": "Trong cặp có ví và chìa khóa. Chỉ có vậy thôi."
+  }
+ },
+ {
+  "id": "n5-027",
+  "pattern": "〜や〜（など）",
+  "meaning": "nào là ... nào là ... (v.v.)",
+  "form": "N1 や N2（など）",
+  "explain": "や dùng để liệt kê một vài ví dụ tiêu biểu, ngụ ý còn những thứ khác nữa. Thường kết hợp với など ở cuối để nhấn mạnh \"vân vân\".",
+  "examples": [
+   {
+    "jp": "へやに つくえや いすなどが あります。",
+    "vi": "Trong phòng có bàn, ghế, v.v."
+   },
+   {
+    "jp": "やさいや くだものを 買いました。",
+    "vi": "Tôi đã mua rau, hoa quả các thứ."
+   }
+  ],
+  "quiz": {
+   "q": "れいぞうこに ぎゅうにゅう（　）ジュースなどが あります。",
+   "options": [
+    "と",
+    "を",
+    "か",
+    "や"
+   ],
+   "answer": 3,
+   "vi": "Trong tủ lạnh có sữa, nước ép, v.v."
+  }
+ },
+ {
+  "id": "n5-028",
+  "pattern": "〜か〜",
+  "meaning": "hoặc",
+  "form": "N1 か N2",
+  "explain": "か đặt giữa hai danh từ để diễn tả sự lựa chọn \"hoặc\". Cũng dùng trong câu hỏi lựa chọn: コーヒーか こうちゃ、どちらが いいですか.",
+  "examples": [
+   {
+    "jp": "ペンか えんぴつで 書いて ください。",
+    "vi": "Hãy viết bằng bút mực hoặc bút chì."
+   },
+   {
+    "jp": "土よう日か 日よう日に 行きます。",
+    "vi": "Tôi sẽ đi vào thứ Bảy hoặc Chủ nhật."
+   }
+  ],
+  "quiz": {
+   "q": "おちゃ（　）コーヒーを 飲みませんか。",
+   "options": [
+    "も",
+    "の",
+    "か",
+    "と"
+   ],
+   "answer": 2,
+   "vi": "Anh có uống trà hoặc cà phê không?"
+  }
+ },
+ {
+  "id": "n5-029",
+  "pattern": "〜ね",
+  "meaning": "nhỉ / nhé (tìm đồng tình)",
+  "form": "文 ＋ ね",
+  "explain": "ね đặt cuối câu khi người nói mong người nghe đồng tình, hoặc xác nhận điều cả hai đều biết. Giọng điệu mềm mại, thân thiện.",
+  "examples": [
+   {
+    "jp": "今日は さむいですね。",
+    "vi": "Hôm nay lạnh nhỉ."
+   },
+   {
+    "jp": "この ケーキ、おいしいですね。",
+    "vi": "Bánh này ngon nhỉ."
+   },
+   {
+    "jp": "あしたの パーティー、七時ですね。",
+    "vi": "Bữa tiệc ngày mai lúc 7 giờ nhỉ."
+   }
+  ],
+  "quiz": {
+   "q": "A：いい 天気です（　）。B：ええ、そうですね。",
+   "options": [
+    "が",
+    "ね",
+    "か",
+    "を"
+   ],
+   "answer": 1,
+   "vi": "A: Thời tiết đẹp nhỉ. B: Vâng, đúng thế."
+  }
+ },
+ {
+  "id": "n5-030",
+  "pattern": "〜よ",
+  "meaning": "đấy / mà (thông báo thông tin mới)",
+  "form": "文 ＋ よ",
+  "explain": "よ đặt cuối câu để truyền đạt thông tin mà người nói cho là người nghe chưa biết, hoặc để nhấn mạnh ý kiến. Dùng quá nhiều với người trên có thể nghe hơi áp đặt.",
+  "examples": [
+   {
+    "jp": "あの レストランは とても おいしいですよ。",
+    "vi": "Nhà hàng kia ngon lắm đấy."
+   },
+   {
+    "jp": "もう 九時ですよ。",
+    "vi": "Đã 9 giờ rồi đấy."
+   },
+   {
+    "jp": "あしたは 休みですよ。",
+    "vi": "Ngày mai được nghỉ đấy."
+   }
+  ],
+  "quiz": {
+   "q": "A：この 電車は 東京へ 行きますか。B：いいえ、行きません（　）。",
+   "options": [
+    "よ",
+    "か",
+    "の",
+    "を"
+   ],
+   "answer": 0,
+   "vi": "A: Tàu này có đi Tokyo không? B: Không, không đi đâu."
+  }
+ },
+ {
+  "id": "n5-031",
+  "pattern": "い形容詞（〜いです）",
+  "meaning": "tính từ đuôi い (khẳng định hiện tại)",
+  "form": "N は い-Adj です",
+  "explain": "Tính từ đuôi い kết thúc bằng い (高い, 大きい, おいしい). Khi làm vị ngữ chỉ cần thêm です để lịch sự; dạng thân mật bỏ です. Lưu ý きれい, ゆうめい tuy kết thúc bằng い nhưng là tính từ đuôi な.",
+  "examples": [
+   {
+    "jp": "この りんごは 大きいです。",
+    "vi": "Quả táo này to."
+   },
+   {
+    "jp": "日本の 夏は あついです。",
+    "vi": "Mùa hè ở Nhật nóng."
+   },
+   {
+    "jp": "この 本は おもしろいです。",
+    "vi": "Quyển sách này hay."
+   }
+  ],
+  "quiz": {
+   "q": "この カメラは とても （　）。",
+   "options": [
+    "高いだです",
+    "高かです",
+    "高いなです",
+    "高いです"
+   ],
+   "answer": 3,
+   "vi": "Cái máy ảnh này rất đắt."
+  }
+ },
+ {
+  "id": "n5-032",
+  "pattern": "い形容詞の否定（〜くないです）",
+  "meaning": "không ... (phủ định tính từ い)",
+  "form": "い-Adj（bỏ い）＋ くないです",
+  "explain": "Bỏ い cuối, thêm くないです (hoặc くありません — trang trọng hơn). Ngoại lệ quan trọng: いい → よくないです.",
+  "examples": [
+   {
+    "jp": "この へやは 広くないです。",
+    "vi": "Căn phòng này không rộng."
+   },
+   {
+    "jp": "今日は さむくないです。",
+    "vi": "Hôm nay không lạnh."
+   },
+   {
+    "jp": "この えいがは あまり よくないです。",
+    "vi": "Bộ phim này không hay lắm."
+   }
+  ],
+  "quiz": {
+   "q": "この ラーメンは あまり （　）。",
+   "options": [
+    "からじゃありません",
+    "からくです",
+    "からくないです",
+    "からいくないです"
+   ],
+   "answer": 2,
+   "vi": "Món ramen này không cay lắm."
+  }
+ },
+ {
+  "id": "n5-033",
+  "pattern": "い形容詞の過去（〜かったです）",
+  "meaning": "đã ... (quá khứ tính từ い)",
+  "form": "い-Adj（bỏ い）＋ かったです",
+  "explain": "Bỏ い cuối, thêm かったです để nói trạng thái trong quá khứ. Không nói 高いでした. Ngoại lệ: いい → よかったです.",
+  "examples": [
+   {
+    "jp": "きのうは とても あつかったです。",
+    "vi": "Hôm qua rất nóng."
+   },
+   {
+    "jp": "りょこうは たのしかったです。",
+    "vi": "Chuyến du lịch đã rất vui."
+   },
+   {
+    "jp": "テストは よかったです。",
+    "vi": "Bài kiểm tra (kết quả) tốt."
+   }
+  ],
+  "quiz": {
+   "q": "きのうの パーティーは とても （　）。",
+   "options": [
+    "たのしでした",
+    "たのしかったです",
+    "たのしいでした",
+    "たのしかったでした"
+   ],
+   "answer": 1,
+   "vi": "Bữa tiệc hôm qua rất vui."
+  }
+ },
+ {
+  "id": "n5-034",
+  "pattern": "い形容詞の過去否定（〜くなかったです）",
+  "meaning": "đã không ... (quá khứ phủ định tính từ い)",
+  "form": "い-Adj（bỏ い）＋ くなかったです",
+  "explain": "Bỏ い, thêm くなかったです (hoặc くありませんでした). Dùng để nói trạng thái trong quá khứ đã không như vậy. Ngoại lệ: いい → よくなかったです.",
+  "examples": [
+   {
+    "jp": "きのうは さむくなかったです。",
+    "vi": "Hôm qua không lạnh."
+   },
+   {
+    "jp": "その ホテルは あまり 高くなかったです。",
+    "vi": "Khách sạn đó không đắt lắm."
+   }
+  ],
+  "quiz": {
+   "q": "先週の テストは むずかしかったですか。―いいえ、（　）。",
+   "options": [
+    "むずかしくなかったです",
+    "むずかしくないでした",
+    "むずかしいじゃありませんでした",
+    "むずかしかったです"
+   ],
+   "answer": 0,
+   "vi": "Bài kiểm tra tuần trước có khó không? — Không, không khó."
+  }
+ },
+ {
+  "id": "n5-035",
+  "pattern": "な形容詞（〜です／〜じゃありません）",
+  "meaning": "tính từ đuôi な (hiện tại)",
+  "form": "N は な-Adj です／じゃありません",
+  "explain": "Tính từ đuôi な (しずか, きれい, げんき, ゆうめい...) chia giống danh từ khi làm vị ngữ: thêm です, phủ định là じゃありません (ではありません). Chữ な chỉ xuất hiện khi đứng trước danh từ.",
+  "examples": [
+   {
+    "jp": "この まちは しずかです。",
+    "vi": "Thị trấn này yên tĩnh."
+   },
+   {
+    "jp": "わたしの へやは きれいじゃありません。",
+    "vi": "Phòng của tôi không sạch."
+   },
+   {
+    "jp": "あの 人は ゆうめいです。",
+    "vi": "Người kia nổi tiếng."
+   }
+  ],
+  "quiz": {
+   "q": "この こうえんは あまり （　）。",
+   "options": [
+    "しずかくないです",
+    "しずかないです",
+    "しずかなです",
+    "しずかじゃありません"
+   ],
+   "answer": 3,
+   "vi": "Công viên này không yên tĩnh lắm."
+  }
+ },
+ {
+  "id": "n5-036",
+  "pattern": "な形容詞の過去（〜でした／〜じゃありませんでした）",
+  "meaning": "đã ... / đã không ... (quá khứ tính từ な)",
+  "form": "な-Adj でした／じゃありませんでした",
+  "explain": "Quá khứ của tính từ đuôi な chia như danh từ: でした (khẳng định), じゃありませんでした (phủ định). Không chia theo kiểu かった như tính từ い.",
+  "examples": [
+   {
+    "jp": "むかし この まちは にぎやかでした。",
+    "vi": "Ngày xưa thị trấn này nhộn nhịp."
+   },
+   {
+    "jp": "きのうは ひまじゃありませんでした。",
+    "vi": "Hôm qua tôi không rảnh."
+   }
+  ],
+  "quiz": {
+   "q": "子どもの とき、やさいが （　）。",
+   "options": [
+    "きらくなかったです",
+    "きらいだでした",
+    "きらいでした",
+    "きらいかったです"
+   ],
+   "answer": 2,
+   "vi": "Hồi nhỏ tôi ghét rau."
+  }
+ },
+ {
+  "id": "n5-037",
+  "pattern": "形容詞＋名詞",
+  "meaning": "tính từ bổ nghĩa cho danh từ",
+  "form": "い-Adj ＋ N／な-Adj な ＋ N",
+  "explain": "Tính từ đứng trước danh từ để bổ nghĩa. Tính từ い giữ nguyên (高い くるま), tính từ な phải thêm な (しずかな へや). Đây là cách phân biệt rõ nhất hai loại tính từ.",
+  "examples": [
+   {
+    "jp": "東京は にぎやかな まちです。",
+    "vi": "Tokyo là thành phố nhộn nhịp."
+   },
+   {
+    "jp": "あたらしい くつを 買いました。",
+    "vi": "Tôi đã mua đôi giày mới."
+   },
+   {
+    "jp": "きれいな 花ですね。",
+    "vi": "Hoa đẹp nhỉ."
+   }
+  ],
+  "quiz": {
+   "q": "ハノイは （　）まちです。",
+   "options": [
+    "ゆうめいい",
+    "ゆうめいな",
+    "ゆうめい",
+    "ゆうめいの"
+   ],
+   "answer": 1,
+   "vi": "Hà Nội là thành phố nổi tiếng."
+  }
+ },
+ {
+  "id": "n5-038",
+  "pattern": "〜が あります",
+  "meaning": "có (đồ vật, cây cối)",
+  "form": "N が あります",
+  "explain": "あります diễn tả sự tồn tại hoặc sở hữu của đồ vật, sự vật không chuyển động được như đồ đạc, cây cối, sự kiện. Đối tượng tồn tại đi với が. Phủ định là ありません.",
+  "examples": [
+   {
+    "jp": "わたしは じてんしゃが あります。",
+    "vi": "Tôi có xe đạp."
+   },
+   {
+    "jp": "あした テストが あります。",
+    "vi": "Ngày mai có bài kiểm tra."
+   },
+   {
+    "jp": "お金が ありません。",
+    "vi": "Tôi không có tiền."
+   }
+  ],
+  "quiz": {
+   "q": "すみません、えんぴつが （　）か。",
+   "options": [
+    "あります",
+    "います",
+    "します",
+    "きます"
+   ],
+   "answer": 0,
+   "vi": "Xin lỗi, có bút chì không ạ?"
+  }
+ },
+ {
+  "id": "n5-039",
+  "pattern": "〜が います",
+  "meaning": "có (người, động vật)",
+  "form": "N が います",
+  "explain": "います diễn tả sự tồn tại của người và động vật — những thứ có thể tự di chuyển. Cũng dùng để nói có anh chị em, bạn bè: あにが います. Phủ định là いません.",
+  "examples": [
+   {
+    "jp": "こうえんに 子どもが います。",
+    "vi": "Ở công viên có trẻ em."
+   },
+   {
+    "jp": "わたしは あにが 二人 います。",
+    "vi": "Tôi có hai anh trai."
+   },
+   {
+    "jp": "きょうしつに だれも いません。",
+    "vi": "Trong lớp không có ai."
+   }
+  ],
+  "quiz": {
+   "q": "にわに ねこが （　）。",
+   "options": [
+    "あります",
+    "です",
+    "します",
+    "います"
+   ],
+   "answer": 3,
+   "vi": "Ngoài vườn có con mèo."
+  }
+ },
+ {
+  "id": "n5-040",
+  "pattern": "場所に Nが あります／います",
+  "meaning": "ở (nơi) có N",
+  "form": "場所 に N が あります／います",
+  "explain": "Mẫu câu nói ở một địa điểm có cái gì/ai đó, trọng tâm là đối tượng mới được nhắc đến. Địa điểm đi với に, đối tượng đi với が. Hay dùng với từ chỉ vị trí: 上, 下, 中, 前, うしろ, となり.",
+  "examples": [
+   {
+    "jp": "つくえの 上に 本が あります。",
+    "vi": "Trên bàn có quyển sách."
+   },
+   {
+    "jp": "駅の 前に 本屋が あります。",
+    "vi": "Trước nhà ga có hiệu sách."
+   },
+   {
+    "jp": "木の 下に 犬が います。",
+    "vi": "Dưới gốc cây có con chó."
+   }
+  ],
+  "quiz": {
+   "q": "はこの 中（　）何が ありますか。",
+   "options": [
+    "を",
+    "へ",
+    "に",
+    "で"
+   ],
+   "answer": 2,
+   "vi": "Trong hộp có cái gì?"
+  }
+ },
+ {
+  "id": "n5-041",
+  "pattern": "Nは 場所に あります／います",
+  "meaning": "N ở (nơi)",
+  "form": "N は 場所 に あります／います",
+  "explain": "Ngược với mẫu trên, ở đây N là chủ đề đã biết và câu nói cho biết nó ở đâu. Có thể rút gọn thành N は 場所です: トイレは あそこです.",
+  "examples": [
+   {
+    "jp": "田中さんは 会議室に います。",
+    "vi": "Anh Tanaka đang ở phòng họp."
+   },
+   {
+    "jp": "わたしの かばんは いすの 上に あります。",
+    "vi": "Cặp của tôi ở trên ghế."
+   },
+   {
+    "jp": "ゆうびんきょくは ぎんこうの となりに あります。",
+    "vi": "Bưu điện ở cạnh ngân hàng."
+   }
+  ],
+  "quiz": {
+   "q": "A：山田さんは どこに （　）か。B：にわに います。",
+   "options": [
+    "いきます",
+    "います",
+    "あります",
+    "です"
+   ],
+   "answer": 1,
+   "vi": "A: Anh Yamada ở đâu? B: Ở ngoài vườn."
+  }
+ },
+ {
+  "id": "n5-042",
+  "pattern": "〜が すきです／きらいです",
+  "meaning": "thích / ghét",
+  "form": "N が すきです／きらいです",
+  "explain": "すき và きらい là tính từ đuôi な; đối tượng được thích/ghét đánh dấu bằng が, không phải を. Mức độ: だいすき (rất thích), だいきらい (rất ghét).",
+  "examples": [
+   {
+    "jp": "わたしは ねこが すきです。",
+    "vi": "Tôi thích mèo."
+   },
+   {
+    "jp": "弟は やさいが きらいです。",
+    "vi": "Em trai tôi ghét rau."
+   },
+   {
+    "jp": "どんな 音楽が すきですか。",
+    "vi": "Bạn thích loại nhạc nào?"
+   }
+  ],
+  "quiz": {
+   "q": "わたしは にほんの えいが（　）すきです。",
+   "options": [
+    "が",
+    "を",
+    "に",
+    "で"
+   ],
+   "answer": 0,
+   "vi": "Tôi thích phim Nhật."
+  }
+ },
+ {
+  "id": "n5-043",
+  "pattern": "〜が じょうずです／へたです",
+  "meaning": "giỏi / kém (về việc gì)",
+  "form": "N が じょうずです／へたです",
+  "explain": "Dùng để nói ai đó giỏi hoặc kém một kỹ năng; đối tượng đi với が. Không dùng じょうず để tự khen mình — khi nói về bản thân dùng とくい (N4) cho khiêm tốn.",
+  "examples": [
+   {
+    "jp": "マリアさんは りょうりが じょうずです。",
+    "vi": "Chị Maria nấu ăn giỏi."
+   },
+   {
+    "jp": "わたしは うたが へたです。",
+    "vi": "Tôi hát dở."
+   },
+   {
+    "jp": "田中さんは テニスが とても じょうずです。",
+    "vi": "Anh Tanaka chơi tennis rất giỏi."
+   }
+  ],
+  "quiz": {
+   "q": "リンさんは 日本語（　）じょうずですね。",
+   "options": [
+    "を",
+    "で",
+    "へ",
+    "が"
+   ],
+   "answer": 3,
+   "vi": "Linh giỏi tiếng Nhật nhỉ."
+  }
+ },
+ {
+  "id": "n5-044",
+  "pattern": "〜が わかります",
+  "meaning": "hiểu / biết",
+  "form": "N が わかります",
+  "explain": "わかります là động từ chỉ năng lực nhận thức; đối tượng được hiểu đánh dấu bằng が. Hay đi với các trạng từ mức độ: よく, だいたい, すこし, あまり〜ません, ぜんぜん〜ません.",
+  "examples": [
+   {
+    "jp": "わたしは 日本語が すこし わかります。",
+    "vi": "Tôi hiểu một chút tiếng Nhật."
+   },
+   {
+    "jp": "この ことばの いみが わかりません。",
+    "vi": "Tôi không hiểu nghĩa của từ này."
+   }
+  ],
+  "quiz": {
+   "q": "すみません、英語（　）わかりますか。",
+   "options": [
+    "に",
+    "で",
+    "が",
+    "を"
+   ],
+   "answer": 2,
+   "vi": "Xin lỗi, anh có hiểu tiếng Anh không?"
+  }
+ },
+ {
+  "id": "n5-045",
+  "pattern": "〜が ほしいです",
+  "meaning": "muốn có (vật gì)",
+  "form": "N が ほしいです",
+  "explain": "ほしい là tính từ đuôi い, diễn tả mong muốn có một đồ vật hay thứ gì đó. Đối tượng đi với が. Chỉ dùng cho mong muốn của người nói (hoặc hỏi người nghe), không dùng trực tiếp cho người thứ ba.",
+  "examples": [
+   {
+    "jp": "わたしは あたらしい パソコンが ほしいです。",
+    "vi": "Tôi muốn có cái máy tính mới."
+   },
+   {
+    "jp": "今 何が いちばん ほしいですか。",
+    "vi": "Bây giờ bạn muốn có gì nhất?"
+   },
+   {
+    "jp": "くるまは ほしくないです。",
+    "vi": "Tôi không muốn có ô tô."
+   }
+  ],
+  "quiz": {
+   "q": "たんじょう日に 何（　）ほしいですか。",
+   "options": [
+    "へ",
+    "が",
+    "を",
+    "で"
+   ],
+   "answer": 1,
+   "vi": "Sinh nhật bạn muốn có gì?"
+  }
+ },
+ {
+  "id": "n5-046",
+  "pattern": "Vたいです",
+  "meaning": "muốn (làm gì)",
+  "form": "V（ます bỏ ます）＋ たいです",
+  "explain": "Bỏ ます, thêm たい để diễn tả mong muốn thực hiện hành động của người nói. たい chia như tính từ い: たくないです, たかったです. Tân ngữ có thể đi với を hoặc が.",
+  "examples": [
+   {
+    "jp": "日本へ 行きたいです。",
+    "vi": "Tôi muốn đi Nhật."
+   },
+   {
+    "jp": "つめたい 水が 飲みたいです。",
+    "vi": "Tôi muốn uống nước lạnh."
+   },
+   {
+    "jp": "今日は どこも 行きたくないです。",
+    "vi": "Hôm nay tôi không muốn đi đâu cả."
+   }
+  ],
+  "quiz": {
+   "q": "おなかが すきました。何か （　）です。",
+   "options": [
+    "食べたい",
+    "食べます",
+    "食べて",
+    "食べない"
+   ],
+   "answer": 0,
+   "vi": "Tôi đói rồi. Tôi muốn ăn gì đó."
+  }
+ },
+ {
+  "id": "n5-047",
+  "pattern": "Vましょう",
+  "meaning": "chúng ta hãy cùng (làm)",
+  "form": "V（ます bỏ ます）＋ ましょう",
+  "explain": "Dùng để rủ rê hoặc đề nghị cùng làm một việc một cách tích cực, hoặc để đáp lại lời mời. Mang tính chủ động hơn ませんか.",
+  "examples": [
+   {
+    "jp": "いっしょに 帰りましょう。",
+    "vi": "Chúng ta cùng về nhé."
+   },
+   {
+    "jp": "ちょっと 休みましょう。",
+    "vi": "Chúng ta nghỉ một chút đi."
+   },
+   {
+    "jp": "A：昼ごはんを 食べませんか。B：ええ、食べましょう。",
+    "vi": "A: Ăn trưa không? B: Ừ, ăn thôi."
+   }
+  ],
+  "quiz": {
+   "q": "もう 時間です。はじめ（　）。",
+   "options": [
+    "ません",
+    "ました",
+    "ませんでした",
+    "ましょう"
+   ],
+   "answer": 3,
+   "vi": "Đến giờ rồi. Chúng ta bắt đầu thôi."
+  }
+ },
+ {
+  "id": "n5-048",
+  "pattern": "Vませんか",
+  "meaning": "... không? (mời, rủ)",
+  "form": "V（ます bỏ ます）＋ ませんか",
+  "explain": "Dùng để mời hoặc rủ người nghe cùng làm gì một cách lịch sự, tôn trọng quyết định của họ. Hình thức là phủ định nhưng ý nghĩa là lời mời, không phải câu hỏi phủ định.",
+  "examples": [
+   {
+    "jp": "いっしょに えいがを 見ませんか。",
+    "vi": "Bạn có muốn cùng xem phim không?"
+   },
+   {
+    "jp": "こんど うちへ 来ませんか。",
+    "vi": "Lần tới bạn đến nhà tôi chơi không?"
+   }
+  ],
+  "quiz": {
+   "q": "日よう日、いっしょに テニスを し（　）。",
+   "options": [
+    "ませんでした",
+    "たいです",
+    "ませんか",
+    "ましたか"
+   ],
+   "answer": 2,
+   "vi": "Chủ nhật cùng chơi tennis không?"
+  }
+ },
+ {
+  "id": "n5-049",
+  "pattern": "Vましょうか",
+  "meaning": "để tôi (làm) nhé? / chúng ta (làm) nhé?",
+  "form": "V（ます bỏ ます）＋ ましょうか",
+  "explain": "Có hai cách dùng: đề nghị giúp đỡ người nghe (để tôi làm cho nhé?) và đề xuất cùng làm, hỏi ý kiến người nghe. Trả lời: ええ、おねがいします hoặc いいえ、けっこうです.",
+  "examples": [
+   {
+    "jp": "にもつを もちましょうか。",
+    "vi": "Để tôi xách hành lý giúp nhé?"
+   },
+   {
+    "jp": "まどを あけましょうか。",
+    "vi": "Tôi mở cửa sổ nhé?"
+   },
+   {
+    "jp": "どこで 会いましょうか。",
+    "vi": "Chúng ta gặp nhau ở đâu nhỉ?"
+   }
+  ],
+  "quiz": {
+   "q": "さむいですね。まどを しめ（　）。",
+   "options": [
+    "たいですか",
+    "ましょうか",
+    "ませんでした",
+    "ましたか"
+   ],
+   "answer": 1,
+   "vi": "Lạnh nhỉ. Tôi đóng cửa sổ nhé?"
+  }
+ },
+ {
+  "id": "n5-050",
+  "pattern": "Vに 行きます／来ます",
+  "meaning": "đi / đến để (làm gì)",
+  "form": "V（ます bỏ ます）／N ＋ に 行きます",
+  "explain": "Chỉ mục đích của việc di chuyển. Thân động từ (bỏ ます) hoặc danh từ chỉ hành động (かいもの, しょくじ) + に + động từ di chuyển. Nơi đến đánh dấu bằng へ hoặc に.",
+  "examples": [
+   {
+    "jp": "デパートへ くつを 買いに 行きます。",
+    "vi": "Tôi đi bách hóa để mua giày."
+   },
+   {
+    "jp": "日本へ 日本語を べんきょうしに 来ました。",
+    "vi": "Tôi đã đến Nhật để học tiếng Nhật."
+   },
+   {
+    "jp": "あした かいものに 行きます。",
+    "vi": "Ngày mai tôi đi mua sắm."
+   }
+  ],
+  "quiz": {
+   "q": "こうえんへ しゃしんを とり（　）行きます。",
+   "options": [
+    "に",
+    "で",
+    "へ",
+    "を"
+   ],
+   "answer": 0,
+   "vi": "Tôi đi công viên để chụp ảnh."
+  }
+ },
+ {
+  "id": "n5-051",
+  "pattern": "〜から（理由）",
+  "meaning": "vì ... nên",
+  "form": "文1 から、文2",
+  "explain": "から đặt sau mệnh đề nêu lý do, mệnh đề sau là kết quả hoặc ý muốn. Trả lời câu hỏi どうして thì có thể kết thúc bằng 〜からです. Mang sắc thái chủ quan, có thể dùng với mệnh lệnh, lời mời.",
+  "examples": [
+   {
+    "jp": "時間が ありませんから、タクシーで 行きます。",
+    "vi": "Vì không có thời gian nên tôi đi taxi."
+   },
+   {
+    "jp": "さむいですから、まどを しめて ください。",
+    "vi": "Vì lạnh nên hãy đóng cửa sổ."
+   },
+   {
+    "jp": "A：どうして 休みましたか。B：あたまが いたかったからです。",
+    "vi": "A: Sao bạn nghỉ? B: Vì tôi bị đau đầu."
+   }
+  ],
+  "quiz": {
+   "q": "あしたは 休み（　）、どこかへ 行きましょう。",
+   "options": [
+    "ですか",
+    "でした",
+    "ますから",
+    "ですから"
+   ],
+   "answer": 3,
+   "vi": "Vì mai được nghỉ nên chúng ta đi đâu đó đi."
+  }
+ },
+ {
+  "id": "n5-052",
+  "pattern": "〜が（逆接）",
+  "meaning": "nhưng",
+  "form": "文1 が、文2",
+  "explain": "が nối hai mệnh đề có ý trái ngược nhau. Lịch sự hơn でも hay けど. Ngoài ra が còn dùng mở đầu câu nhẹ nhàng: すみませんが、….",
+  "examples": [
+   {
+    "jp": "この へやは せまいですが、きれいです。",
+    "vi": "Phòng này chật nhưng sạch."
+   },
+   {
+    "jp": "日本語は むずかしいですが、おもしろいです。",
+    "vi": "Tiếng Nhật khó nhưng thú vị."
+   },
+   {
+    "jp": "すみませんが、ちょっと まって ください。",
+    "vi": "Xin lỗi, nhưng xin chờ một chút."
+   }
+  ],
+  "quiz": {
+   "q": "この レストランは おいしいです（　）、高いです。",
+   "options": [
+    "を",
+    "の",
+    "が",
+    "か"
+   ],
+   "answer": 2,
+   "vi": "Nhà hàng này ngon nhưng đắt."
+  }
+ },
+ {
+  "id": "n5-053",
+  "pattern": "Vて ください",
+  "meaning": "hãy (làm) / xin (làm)",
+  "form": "V（て形）＋ ください",
+  "explain": "Dùng để nhờ, yêu cầu hoặc chỉ dẫn người nghe làm gì một cách lịch sự. Lịch sự hơn nữa: Vて くださいませんか. Không dùng với người trên khi muốn ra lệnh.",
+  "examples": [
+   {
+    "jp": "ここに なまえを 書いて ください。",
+    "vi": "Hãy viết tên vào đây."
+   },
+   {
+    "jp": "もう いちど 言って ください。",
+    "vi": "Xin hãy nói lại một lần nữa."
+   },
+   {
+    "jp": "ちょっと まって ください。",
+    "vi": "Xin chờ một chút."
+   }
+  ],
+  "quiz": {
+   "q": "すみません、しおを （　）ください。",
+   "options": [
+    "とった",
+    "とって",
+    "とり",
+    "とる"
+   ],
+   "answer": 1,
+   "vi": "Xin lỗi, lấy giúp tôi lọ muối."
+  }
+ },
+ {
+  "id": "n5-054",
+  "pattern": "Vないで ください",
+  "meaning": "xin đừng (làm)",
+  "form": "V（ない形）＋ で ください",
+  "explain": "Dạng phủ định của てください, dùng để yêu cầu người nghe đừng làm gì. Thể ない của động từ là kiến thức cần nắm ở N5.",
+  "examples": [
+   {
+    "jp": "ここで しゃしんを とらないで ください。",
+    "vi": "Xin đừng chụp ảnh ở đây."
+   },
+   {
+    "jp": "しんぱいしないで ください。",
+    "vi": "Xin đừng lo lắng."
+   },
+   {
+    "jp": "この へやに 入らないで ください。",
+    "vi": "Xin đừng vào phòng này."
+   }
+  ],
+  "quiz": {
+   "q": "としょかんで 大きい こえで （　）ください。",
+   "options": [
+    "話さないで",
+    "話して",
+    "話さなくて",
+    "話しないで"
+   ],
+   "answer": 0,
+   "vi": "Xin đừng nói to trong thư viện."
+  }
+ },
+ {
+  "id": "n5-055",
+  "pattern": "Vて います（進行）",
+  "meaning": "đang (làm)",
+  "form": "V（て形）＋ います",
+  "explain": "Diễn tả hành động đang diễn ra tại thời điểm nói. Trong văn nói thân mật い thường bị lược: 見てる. Phủ định: Vて いません.",
+  "examples": [
+   {
+    "jp": "今 あめが ふって います。",
+    "vi": "Bây giờ trời đang mưa."
+   },
+   {
+    "jp": "母は だいどころで りょうりを して います。",
+    "vi": "Mẹ đang nấu ăn trong bếp."
+   },
+   {
+    "jp": "A：何を して いますか。B：本を 読んで います。",
+    "vi": "A: Bạn đang làm gì vậy? B: Tôi đang đọc sách."
+   }
+  ],
+  "quiz": {
+   "q": "いもうとは 今 へやで しゅくだいを （　）。",
+   "options": [
+    "します",
+    "しました",
+    "しません",
+    "して います"
+   ],
+   "answer": 3,
+   "vi": "Em gái tôi bây giờ đang làm bài tập trong phòng."
+  }
+ },
+ {
+  "id": "n5-056",
+  "pattern": "Vて います（状態・習慣）",
+  "meaning": "đang ở trạng thái / thường xuyên",
+  "form": "V（て形）＋ います",
+  "explain": "Ngoài nghĩa đang làm, ています còn diễn tả trạng thái là kết quả của hành động vẫn đang tiếp diễn (住んでいます, けっこんしています, しっています) hoặc thói quen, nghề nghiệp lâu dài. Chú ý: phủ định của しっています là しりません.",
+  "examples": [
+   {
+    "jp": "わたしは 大阪に すんで います。",
+    "vi": "Tôi sống ở Osaka."
+   },
+   {
+    "jp": "あには けっこんして います。",
+    "vi": "Anh trai tôi đã lập gia đình."
+   },
+   {
+    "jp": "A：山田さんの でんわばんごうを しって いますか。B：いいえ、しりません。",
+    "vi": "A: Bạn có biết số điện thoại anh Yamada không? B: Không, tôi không biết."
+   }
+  ],
+  "quiz": {
+   "q": "姉は ぎんこうで （　）。",
+   "options": [
+    "はたらきますか",
+    "はたらいて ください",
+    "はたらいて います",
+    "はたらきたいです"
+   ],
+   "answer": 2,
+   "vi": "Chị gái tôi làm việc ở ngân hàng."
+  }
+ },
+ {
+  "id": "n5-057",
+  "pattern": "Vても いいです",
+  "meaning": "được phép (làm)",
+  "form": "V（て形）＋ も いいです",
+  "explain": "Diễn tả sự cho phép. Dạng câu hỏi Vても いいですか dùng để xin phép. Trả lời đồng ý: ええ、どうぞ; từ chối nhẹ nhàng: すみません、ちょっと….",
+  "examples": [
+   {
+    "jp": "ここに すわっても いいですか。",
+    "vi": "Tôi ngồi đây có được không?"
+   },
+   {
+    "jp": "この ペンを つかっても いいですよ。",
+    "vi": "Bạn có thể dùng cây bút này."
+   },
+   {
+    "jp": "まどを あけても いいですか。",
+    "vi": "Tôi mở cửa sổ được không?"
+   }
+  ],
+  "quiz": {
+   "q": "すみません、トイレを （　）も いいですか。",
+   "options": [
+    "つかわない",
+    "つかって",
+    "つかい",
+    "つかう"
+   ],
+   "answer": 1,
+   "vi": "Xin lỗi, tôi dùng nhà vệ sinh có được không?"
+  }
+ },
+ {
+  "id": "n5-058",
+  "pattern": "Vては いけません",
+  "meaning": "không được (làm)",
+  "form": "V（て形）＋ は いけません",
+  "explain": "Diễn tả sự cấm đoán, thường dùng cho quy định, luật lệ hoặc người trên nói với người dưới. Nghe khá mạnh nên ít dùng trực tiếp với người trên. Văn nói: 〜ちゃ だめ.",
+  "examples": [
+   {
+    "jp": "ここで たばこを すっては いけません。",
+    "vi": "Không được hút thuốc ở đây."
+   },
+   {
+    "jp": "テストの とき、じしょを 見ては いけません。",
+    "vi": "Khi làm bài kiểm tra không được xem từ điển."
+   },
+   {
+    "jp": "この 川で およいでは いけません。",
+    "vi": "Không được bơi ở con sông này."
+   }
+  ],
+  "quiz": {
+   "q": "びじゅつかんの 中で しゃしんを （　）は いけません。",
+   "options": [
+    "とって",
+    "とり",
+    "とる",
+    "とった"
+   ],
+   "answer": 0,
+   "vi": "Không được chụp ảnh trong bảo tàng mỹ thuật."
+  }
+ },
+ {
+  "id": "n5-059",
+  "pattern": "Vて、Vて、〜",
+  "meaning": "làm ... rồi làm ... (liệt kê hành động)",
+  "form": "V1（て形）、V2（て形）、V3",
+  "explain": "Dùng thể て để nối nhiều hành động theo trình tự thời gian xảy ra. Thì của cả câu do động từ cuối quyết định. Thể て của tính từ: い→くて, な→で dùng để nối tính chất.",
+  "examples": [
+   {
+    "jp": "あさ おきて、かおを あらって、ごはんを 食べます。",
+    "vi": "Sáng tôi dậy, rửa mặt rồi ăn cơm."
+   },
+   {
+    "jp": "きのう デパートへ 行って、くつを 買いました。",
+    "vi": "Hôm qua tôi đi bách hóa rồi mua giày."
+   },
+   {
+    "jp": "この へやは ひろくて、あかるいです。",
+    "vi": "Phòng này rộng và sáng sủa."
+   }
+  ],
+  "quiz": {
+   "q": "うちへ 帰って、シャワーを （　）、ねました。",
+   "options": [
+    "あびます",
+    "あびた",
+    "あびない",
+    "あびて"
+   ],
+   "answer": 3,
+   "vi": "Tôi về nhà, tắm vòi sen rồi đi ngủ."
+  }
+ },
+ {
+  "id": "n5-060",
+  "pattern": "Vてから",
+  "meaning": "sau khi (làm) thì ...",
+  "form": "V1（て形）＋ から、V2",
+  "explain": "Nhấn mạnh hành động V2 xảy ra sau khi V1 đã hoàn thành, thường mang ý V1 là điều kiện tiên quyết. Thì của câu do V2 quyết định.",
+  "examples": [
+   {
+    "jp": "しゅくだいを してから、あそびます。",
+    "vi": "Làm bài tập xong rồi mới chơi."
+   },
+   {
+    "jp": "手を あらってから、ごはんを 食べましょう。",
+    "vi": "Rửa tay rồi hãy ăn cơm nhé."
+   },
+   {
+    "jp": "大学を 出てから、すぐ はたらきました。",
+    "vi": "Sau khi tốt nghiệp đại học, tôi đi làm ngay."
+   }
+  ],
+  "quiz": {
+   "q": "おふろに （　）から、ねます。",
+   "options": [
+    "入る",
+    "入った",
+    "入って",
+    "入り"
+   ],
+   "answer": 2,
+   "vi": "Tắm xong rồi tôi đi ngủ."
+  }
+ },
+ {
+  "id": "n5-061",
+  "pattern": "Vる前に／Nの前に",
+  "meaning": "trước khi",
+  "form": "V（辞書形）＋ 前に／N の 前に",
+  "explain": "Diễn tả V2 xảy ra trước V1. Động từ trước 前に luôn ở thể từ điển dù câu ở quá khứ. Với danh từ dùng N の 前に; với khoảng thời gian thì không có の: 三年前に.",
+  "examples": [
+   {
+    "jp": "ねる 前に はを みがきます。",
+    "vi": "Tôi đánh răng trước khi ngủ."
+   },
+   {
+    "jp": "ごはんの 前に 手を あらいます。",
+    "vi": "Tôi rửa tay trước bữa ăn."
+   },
+   {
+    "jp": "日本へ 来る 前に 日本語を べんきょうしました。",
+    "vi": "Tôi đã học tiếng Nhật trước khi đến Nhật."
+   }
+  ],
+  "quiz": {
+   "q": "友だちの うちへ （　）前に、でんわを かけます。",
+   "options": [
+    "行き",
+    "行く",
+    "行った",
+    "行って"
+   ],
+   "answer": 1,
+   "vi": "Trước khi đến nhà bạn, tôi gọi điện."
+  }
+ },
+ {
+  "id": "n5-062",
+  "pattern": "Vた後で／Nの後で",
+  "meaning": "sau khi",
+  "form": "V（た形）＋ 後で／N の 後で",
+  "explain": "Diễn tả V2 xảy ra sau V1. Động từ trước 後で ở thể た. So với てから, 後で chỉ đơn thuần nói trình tự thời gian, không nhấn mạnh điều kiện tiên quyết.",
+  "examples": [
+   {
+    "jp": "じゅぎょうの 後で、としょかんへ 行きます。",
+    "vi": "Sau giờ học, tôi đến thư viện."
+   },
+   {
+    "jp": "ばんごはんを 食べた 後で、さんぽします。",
+    "vi": "Sau khi ăn tối, tôi đi dạo."
+   }
+  ],
+  "quiz": {
+   "q": "しごとが （　）後で、のみに 行きませんか。",
+   "options": [
+    "おわった",
+    "おわる",
+    "おわって",
+    "おわり"
+   ],
+   "answer": 0,
+   "vi": "Sau khi xong việc, đi uống chút không?"
+  }
+ },
+ {
+  "id": "n5-063",
+  "pattern": "Vながら",
+  "meaning": "vừa ... vừa ...",
+  "form": "V1（ます bỏ ます）＋ ながら V2",
+  "explain": "Diễn tả một người cùng lúc làm hai hành động. Hành động chính đặt ở V2, V1 là hành động phụ đi kèm. Chủ ngữ hai hành động phải là một.",
+  "examples": [
+   {
+    "jp": "音楽を 聞きながら べんきょうします。",
+    "vi": "Tôi vừa nghe nhạc vừa học."
+   },
+   {
+    "jp": "テレビを 見ながら ごはんを 食べます。",
+    "vi": "Tôi vừa xem tivi vừa ăn cơm."
+   },
+   {
+    "jp": "あるきながら 話しましょう。",
+    "vi": "Chúng ta vừa đi vừa nói chuyện nhé."
+   }
+  ],
+  "quiz": {
+   "q": "コーヒーを （　）ながら、しんぶんを 読みます。",
+   "options": [
+    "飲んで",
+    "飲む",
+    "飲んだ",
+    "飲み"
+   ],
+   "answer": 3,
+   "vi": "Tôi vừa uống cà phê vừa đọc báo."
+  }
+ },
+ {
+  "id": "n5-064",
+  "pattern": "Vたり Vたり します",
+  "meaning": "lúc thì ... lúc thì ... / nào là ... nào là ...",
+  "form": "V1（た形）＋ り、V2（た形）＋ り します",
+  "explain": "Liệt kê một vài hành động tiêu biểu trong số nhiều hành động, không theo trình tự thời gian. Câu luôn kết thúc bằng します (thì do します quyết định).",
+  "examples": [
+   {
+    "jp": "日よう日は そうじしたり、せんたくしたり します。",
+    "vi": "Chủ nhật tôi dọn dẹp, giặt giũ, v.v."
+   },
+   {
+    "jp": "きのうは 本を 読んだり、えいがを 見たり しました。",
+    "vi": "Hôm qua tôi đọc sách, xem phim, v.v."
+   }
+  ],
+  "quiz": {
+   "q": "やすみの 日は 友だちと あそんだり、かいものを （　）します。",
+   "options": [
+    "します",
+    "しない",
+    "したり",
+    "して"
+   ],
+   "answer": 2,
+   "vi": "Ngày nghỉ tôi chơi với bạn, đi mua sắm, v.v."
+  }
+ },
+ {
+  "id": "n5-065",
+  "pattern": "〜とき",
+  "meaning": "khi ...",
+  "form": "V普通形／い-Adj／な-Adj な／N の ＋ とき",
+  "explain": "Diễn tả thời điểm xảy ra sự việc ở mệnh đề sau. Trước とき: động từ và tính từ い ở thể thông thường, tính từ な thêm な, danh từ thêm の.",
+  "examples": [
+   {
+    "jp": "子どもの とき、よく 川で およぎました。",
+    "vi": "Hồi nhỏ, tôi thường bơi ở sông."
+   },
+   {
+    "jp": "ひまな とき、何を しますか。",
+    "vi": "Khi rảnh bạn làm gì?"
+   },
+   {
+    "jp": "でかける とき、かぎを かけます。",
+    "vi": "Khi ra ngoài, tôi khóa cửa."
+   }
+  ],
+  "quiz": {
+   "q": "（　）とき、コーヒーを 飲みます。",
+   "options": [
+    "ねむくて",
+    "ねむい",
+    "ねむいな",
+    "ねむいの"
+   ],
+   "answer": 1,
+   "vi": "Khi buồn ngủ, tôi uống cà phê."
+  }
+ },
+ {
+  "id": "n5-066",
+  "pattern": "N1は N2より〜",
+  "meaning": "N1 ... hơn N2",
+  "form": "N1 は N2 より Adj です",
+  "explain": "Mẫu so sánh hơn. N2 là đối tượng làm chuẩn để so sánh, đi với より. Tính từ giữ nguyên dạng, không biến đổi như tiếng Anh.",
+  "examples": [
+   {
+    "jp": "ハノイは ホーチミンより さむいです。",
+    "vi": "Hà Nội lạnh hơn TP. Hồ Chí Minh."
+   },
+   {
+    "jp": "でんしゃは バスより はやいです。",
+    "vi": "Tàu điện nhanh hơn xe buýt."
+   },
+   {
+    "jp": "わたしは 兄より せが 高いです。",
+    "vi": "Tôi cao hơn anh trai."
+   }
+  ],
+  "quiz": {
+   "q": "ひこうきは しんかんせん（　）はやいです。",
+   "options": [
+    "より",
+    "から",
+    "まで",
+    "ほう"
+   ],
+   "answer": 0,
+   "vi": "Máy bay nhanh hơn tàu Shinkansen."
+  }
+ },
+ {
+  "id": "n5-067",
+  "pattern": "N1と N2と どちらが〜",
+  "meaning": "giữa N1 và N2 cái nào ... hơn?",
+  "form": "N1 と N2 と どちらが Adj ですか／N の ほうが Adj です",
+  "explain": "Câu hỏi so sánh giữa hai đối tượng dùng どちら (kể cả người, nơi chốn). Trả lời bằng N の ほうが Adj です; nếu ngang nhau: どちらも Adj です.",
+  "examples": [
+   {
+    "jp": "A：コーヒーと こうちゃと どちらが すきですか。B：コーヒーの ほうが すきです。",
+    "vi": "A: Cà phê và trà, bạn thích cái nào hơn? B: Tôi thích cà phê hơn."
+   },
+   {
+    "jp": "A：やまと うみと どちらが いいですか。B：どちらも いいです。",
+    "vi": "A: Núi và biển, chỗ nào thích hơn? B: Chỗ nào cũng thích."
+   }
+  ],
+  "quiz": {
+   "q": "A：いぬと ねこと （　）が すきですか。B：ねこの ほうが すきです。",
+   "options": [
+    "どれ",
+    "どこ",
+    "だれ",
+    "どちら"
+   ],
+   "answer": 3,
+   "vi": "A: Chó và mèo, bạn thích con nào hơn? B: Tôi thích mèo hơn."
+  }
+ },
+ {
+  "id": "n5-068",
+  "pattern": "〜の中で 〜が いちばん〜",
+  "meaning": "trong số ... thì ... nhất",
+  "form": "N（範囲）の 中で 何／だれ／どこ が いちばん Adj ですか",
+  "explain": "Mẫu so sánh nhất trong một phạm vi từ ba đối tượng trở lên. Từ để hỏi tùy theo đối tượng: 何 (vật), だれ (người), どこ (nơi), いつ (thời gian).",
+  "examples": [
+   {
+    "jp": "くだものの 中で 何が いちばん すきですか。",
+    "vi": "Trong các loại hoa quả, bạn thích loại nào nhất?"
+   },
+   {
+    "jp": "クラスの 中で キムさんが いちばん せが 高いです。",
+    "vi": "Trong lớp, Kim cao nhất."
+   },
+   {
+    "jp": "一年で いつが いちばん さむいですか。",
+    "vi": "Trong một năm, lúc nào lạnh nhất?"
+   }
+  ],
+  "quiz": {
+   "q": "かぞくの 中で （　）が いちばん はやく おきますか。",
+   "options": [
+    "どちら",
+    "どこ",
+    "だれ",
+    "何"
+   ],
+   "answer": 2,
+   "vi": "Trong gia đình, ai dậy sớm nhất?"
+  }
+ },
+ {
+  "id": "n5-069",
+  "pattern": "あまり〜ません／ぜんぜん〜ません",
+  "meaning": "không ... lắm / hoàn toàn không",
+  "form": "あまり／ぜんぜん ＋ V ません／Adj 否定",
+  "explain": "Các trạng từ này luôn đi với dạng phủ định. あまり: không ... lắm (mức độ thấp); ぜんぜん: hoàn toàn không. Đối lập với よく, とても dùng với câu khẳng định.",
+  "examples": [
+   {
+    "jp": "わたしは あまり テレビを 見ません。",
+    "vi": "Tôi không xem tivi nhiều lắm."
+   },
+   {
+    "jp": "きょうは あまり さむくないです。",
+    "vi": "Hôm nay không lạnh lắm."
+   },
+   {
+    "jp": "フランス語は ぜんぜん わかりません。",
+    "vi": "Tôi hoàn toàn không hiểu tiếng Pháp."
+   }
+  ],
+  "quiz": {
+   "q": "さかなは （　）すきじゃありません。",
+   "options": [
+    "たくさん",
+    "あまり",
+    "とても",
+    "よく"
+   ],
+   "answer": 1,
+   "vi": "Tôi không thích cá lắm."
+  }
+ },
+ {
+  "id": "n5-070",
+  "pattern": "もう〜ました／まだ〜ていません",
+  "meaning": "đã ... rồi / vẫn chưa ...",
+  "form": "もう V ました／まだ V て いません",
+  "explain": "もう đi với ました để nói việc đã xong. Khi việc chưa xong, dùng まだ V て いません chứ không dùng まだ V ませんでした (vì ませんでした chỉ việc đã không xảy ra trong quá khứ). Câu trả lời ngắn: いいえ、まだです.",
+  "examples": [
+   {
+    "jp": "A：もう ひるごはんを 食べましたか。B：はい、もう 食べました。",
+    "vi": "A: Bạn ăn trưa chưa? B: Rồi, tôi ăn rồi."
+   },
+   {
+    "jp": "しゅくだいは まだ して いません。",
+    "vi": "Tôi vẫn chưa làm bài tập."
+   },
+   {
+    "jp": "A：もう レポートを 出しましたか。B：いいえ、まだです。",
+    "vi": "A: Đã nộp báo cáo chưa? B: Chưa ạ."
+   }
+  ],
+  "quiz": {
+   "q": "A：もう 新しい えいがを 見ましたか。B：いいえ、まだ （　）。",
+   "options": [
+    "見て いません",
+    "見ませんでした",
+    "見ました",
+    "見ます"
+   ],
+   "answer": 0,
+   "vi": "A: Bạn đã xem bộ phim mới chưa? B: Chưa, tôi vẫn chưa xem."
+  }
+ },
+ {
+  "id": "n5-071",
+  "pattern": "〜く／〜に なります",
+  "meaning": "trở nên ...",
+  "form": "い-Adj（bỏ い）く／な-Adj に／N に ＋ なります",
+  "explain": "Diễn tả sự thay đổi trạng thái. Tính từ い đổi い thành く, tính từ な và danh từ thêm に. Thường dùng ở quá khứ なりました để nói sự thay đổi đã xảy ra.",
+  "examples": [
+   {
+    "jp": "だんだん さむく なりました。",
+    "vi": "Trời dần dần trở lạnh."
+   },
+   {
+    "jp": "へやが きれいに なりました。",
+    "vi": "Căn phòng đã trở nên sạch sẽ."
+   },
+   {
+    "jp": "らいねん 二十さいに なります。",
+    "vi": "Năm sau tôi sẽ 20 tuổi."
+   }
+  ],
+  "quiz": {
+   "q": "くすりを 飲みましたから、げんき（　）なりました。",
+   "options": [
+    "く",
+    "な",
+    "で",
+    "に"
+   ],
+   "answer": 3,
+   "vi": "Vì đã uống thuốc nên tôi khỏe lại rồi."
+  }
+ },
+ {
+  "id": "n5-072",
+  "pattern": "Adj く／Adj に ＋ V（副詞的用法）",
+  "meaning": "một cách ... (tính từ làm trạng từ)",
+  "form": "い-Adj（bỏ い）く ＋ V／な-Adj に ＋ V",
+  "explain": "Tính từ có thể chuyển thành trạng từ để bổ nghĩa cho động từ: い → く (はやく), な → に (しずかに). Rất hay dùng với てください: はやく 来て ください.",
+  "examples": [
+   {
+    "jp": "あした はやく おきます。",
+    "vi": "Ngày mai tôi dậy sớm."
+   },
+   {
+    "jp": "としょかんでは しずかに して ください。",
+    "vi": "Hãy giữ yên lặng trong thư viện."
+   },
+   {
+    "jp": "じを 大きく 書いて ください。",
+    "vi": "Hãy viết chữ to lên."
+   }
+  ],
+  "quiz": {
+   "q": "もう すこし （　）話して ください。",
+   "options": [
+    "大きな",
+    "大きいに",
+    "大きく",
+    "大きい"
+   ],
+   "answer": 2,
+   "vi": "Xin hãy nói to hơn một chút."
+  }
+ },
+ {
+  "id": "n5-073",
+  "pattern": "じょすうし（助数詞）",
+  "meaning": "từ chỉ đơn vị đếm",
+  "form": "N を 数量 V（りんごを 三つ 買います）",
+  "explain": "Khi đếm, tiếng Nhật dùng từ chỉ đơn vị tùy loại vật: 〜つ (đồ vật chung, đến 10), 〜人 (người: ひとり, ふたり), 〜まい (vật mỏng), 〜本 (vật dài), 〜さつ (sách), 〜ひき (con vật nhỏ), 〜台 (máy móc, xe). Số lượng thường đứng ngay trước động từ, sau trợ từ.",
+  "examples": [
+   {
+    "jp": "りんごを 三つ 買いました。",
+    "vi": "Tôi đã mua ba quả táo."
+   },
+   {
+    "jp": "きょうしつに 学生が 五人 います。",
+    "vi": "Trong lớp có năm học sinh."
+   },
+   {
+    "jp": "きってを 二まい ください。",
+    "vi": "Cho tôi hai con tem."
+   }
+  ],
+  "quiz": {
+   "q": "ビールを （　）ください。",
+   "options": [
+    "二ひき",
+    "二本",
+    "二人",
+    "二さつ"
+   ],
+   "answer": 1,
+   "vi": "Cho tôi hai chai bia."
+  }
+ },
+ {
+  "id": "n5-074",
+  "pattern": "〜ぐらい／〜ごろ",
+  "meaning": "khoảng (lượng) / khoảng (thời điểm)",
+  "form": "数量 ＋ ぐらい（くらい）／時間 ＋ ごろ",
+  "explain": "ぐらい (くらい) chỉ lượng hoặc khoảng thời gian ước chừng: 一時間ぐらい. ごろ chỉ thời điểm ước chừng: 七時ごろ. Không dùng に sau ごろ cũng được (七時ごろ おきます).",
+  "examples": [
+   {
+    "jp": "うちから 学校まで 三十分ぐらい かかります。",
+    "vi": "Từ nhà đến trường mất khoảng 30 phút."
+   },
+   {
+    "jp": "まいばん 十一時ごろ ねます。",
+    "vi": "Mỗi tối tôi đi ngủ khoảng 11 giờ."
+   },
+   {
+    "jp": "日本に 一年ぐらい いました。",
+    "vi": "Tôi đã ở Nhật khoảng một năm."
+   }
+  ],
+  "quiz": {
+   "q": "毎日 二時間（　）日本語を べんきょうします。",
+   "options": [
+    "ぐらい",
+    "ごろ",
+    "まで",
+    "から"
+   ],
+   "answer": 0,
+   "vi": "Hằng ngày tôi học tiếng Nhật khoảng 2 tiếng."
+  }
+ },
+ {
+  "id": "n5-075",
+  "pattern": "〜だけ",
+  "meaning": "chỉ",
+  "form": "N／数量 ＋ だけ",
+  "explain": "だけ giới hạn phạm vi, nghĩa là \"chỉ, mỗi\". Đứng sau danh từ hoặc số lượng. Khi đi với を hoặc が, các trợ từ này thường được lược bỏ hoặc đặt sau だけ.",
+  "examples": [
+   {
+    "jp": "ひらがなだけ 書けます。",
+    "vi": "Tôi chỉ viết được hiragana."
+   },
+   {
+    "jp": "きょうしつに 学生が 一人だけ います。",
+    "vi": "Trong lớp chỉ có một học sinh."
+   },
+   {
+    "jp": "すこしだけ 食べました。",
+    "vi": "Tôi chỉ ăn một chút."
+   }
+  ],
+  "quiz": {
+   "q": "さいふに 百円（　）あります。",
+   "options": [
+    "ごろ",
+    "より",
+    "まで",
+    "だけ"
+   ],
+   "answer": 3,
+   "vi": "Trong ví chỉ có 100 yên."
+  }
+ },
+ {
+  "id": "n5-076",
+  "pattern": "〜だ（普通形）",
+  "meaning": "là (thể thông thường của です)",
+  "form": "N／な-Adj ＋ だ",
+  "explain": "だ là dạng thông thường (thân mật) của です, dùng khi nói với bạn bè, gia đình hoặc trong văn viết. Quá khứ: だった, phủ định: じゃない, quá khứ phủ định: じゃなかった. Tính từ い không thêm だ.",
+  "examples": [
+   {
+    "jp": "きょうは 日よう日だ。",
+    "vi": "Hôm nay là Chủ nhật."
+   },
+   {
+    "jp": "あの 人は 先生じゃない。",
+    "vi": "Người kia không phải giáo viên."
+   },
+   {
+    "jp": "きのうは ひまだった。",
+    "vi": "Hôm qua (tôi) rảnh."
+   }
+  ],
+  "quiz": {
+   "q": "（友だちに）あしたは やすみ（　）。いっしょに あそぼう。",
+   "options": [
+    "な",
+    "く",
+    "だ",
+    "い"
+   ],
+   "answer": 2,
+   "vi": "(Nói với bạn) Mai được nghỉ. Cùng đi chơi nào."
+  }
+ },
+ {
+  "id": "n5-077",
+  "pattern": "〜でしょう",
+  "meaning": "có lẽ / chắc là",
+  "form": "普通形（N・な-Adj bỏ だ）＋ でしょう",
+  "explain": "Diễn tả phỏng đoán của người nói, không chắc chắn hoàn toàn; rất hay gặp trong dự báo thời tiết. Khi lên giọng cuối câu, でしょう? dùng để xác nhận với người nghe.",
+  "examples": [
+   {
+    "jp": "あしたは 雨でしょう。",
+    "vi": "Ngày mai có lẽ trời mưa."
+   },
+   {
+    "jp": "山田さんは もう 来るでしょう。",
+    "vi": "Chắc anh Yamada sắp đến rồi."
+   },
+   {
+    "jp": "この テストは むずかしくないでしょう。",
+    "vi": "Bài kiểm tra này chắc không khó."
+   }
+  ],
+  "quiz": {
+   "q": "あしたは はれる（　）。",
+   "options": [
+    "ません",
+    "でしょう",
+    "ましょう",
+    "ください"
+   ],
+   "answer": 1,
+   "vi": "Ngày mai chắc trời sẽ nắng."
+  }
+ },
+ {
+  "id": "n5-078",
+  "pattern": "Nを ください",
+  "meaning": "cho tôi N",
+  "form": "N を（数量）ください",
+  "explain": "Dùng khi muốn yêu cầu, mua hoặc gọi món. Số lượng đặt trước ください. Trong cửa hàng, nhà hàng đây là cách nói cơ bản và tự nhiên.",
+  "examples": [
+   {
+    "jp": "この シャツを ください。",
+    "vi": "Cho tôi cái áo sơ mi này."
+   },
+   {
+    "jp": "みずを ください。",
+    "vi": "Cho tôi nước."
+   },
+   {
+    "jp": "コーヒーを 二つ ください。",
+    "vi": "Cho tôi hai cà phê."
+   }
+  ],
+  "quiz": {
+   "q": "（店で）すみません、この りんご（　）三つ ください。",
+   "options": [
+    "を",
+    "が",
+    "に",
+    "で"
+   ],
+   "answer": 0,
+   "vi": "(Ở cửa hàng) Xin lỗi, cho tôi ba quả táo này."
+  }
+ },
+ {
+  "id": "n5-079",
+  "pattern": "N1は N2が Adj",
+  "meaning": "N1 thì N2 ... (đặc điểm)",
+  "form": "N1 は N2 が Adj です",
+  "explain": "Mẫu câu miêu tả đặc điểm một bộ phận hoặc khía cạnh (N2) của chủ đề (N1). は nêu chủ đề lớn, が nêu đối tượng cụ thể mang tính chất.",
+  "examples": [
+   {
+    "jp": "ぞうは はなが ながいです。",
+    "vi": "Voi có cái vòi dài."
+   },
+   {
+    "jp": "この まちは 人が おおいです。",
+    "vi": "Thành phố này đông người."
+   },
+   {
+    "jp": "わたしは あたまが いたいです。",
+    "vi": "Tôi bị đau đầu."
+   }
+  ],
+  "quiz": {
+   "q": "マリさんは め（　）大きいです。",
+   "options": [
+    "を",
+    "で",
+    "へ",
+    "が"
+   ],
+   "answer": 3,
+   "vi": "Mari có đôi mắt to."
+  }
+ },
+ {
+  "id": "n5-080",
+  "pattern": "どうして〜か",
+  "meaning": "tại sao ...?",
+  "form": "どうして 〜 か／〜から です",
+  "explain": "どうして dùng để hỏi lý do. Câu trả lời thường kết thúc bằng 〜から です. なぜ cùng nghĩa nhưng trang trọng hơn.",
+  "examples": [
+   {
+    "jp": "A：どうして きのう 来ませんでしたか。B：かぜを ひきましたから。",
+    "vi": "A: Tại sao hôm qua bạn không đến? B: Vì tôi bị cảm."
+   },
+   {
+    "jp": "どうして 日本語を べんきょうして いますか。",
+    "vi": "Tại sao bạn học tiếng Nhật?"
+   }
+  ],
+  "quiz": {
+   "q": "A：（　）おそく なりましたか。B：でんしゃが おくれたからです。",
+   "options": [
+    "どこで",
+    "いつ",
+    "どうして",
+    "どう"
+   ],
+   "answer": 2,
+   "vi": "A: Tại sao bạn đến muộn? B: Vì tàu điện bị trễ."
+  }
+ },
+ {
+  "id": "n5-081",
+  "pattern": "いつ／いくら／いくつ",
+  "meaning": "khi nào / bao nhiêu tiền / bao nhiêu (cái, tuổi)",
+  "form": "いつ V ますか／N は いくらですか／いくつ ありますか",
+  "explain": "Các từ để hỏi thường gặp: いつ hỏi thời gian (không dùng に sau いつ), いくら hỏi giá tiền, いくつ hỏi số lượng đồ vật hoặc tuổi (lịch sự: おいくつ).",
+  "examples": [
+   {
+    "jp": "たんじょう日は いつですか。",
+    "vi": "Sinh nhật bạn là khi nào?"
+   },
+   {
+    "jp": "この かばんは いくらですか。",
+    "vi": "Cái cặp này bao nhiêu tiền?"
+   },
+   {
+    "jp": "おとうとさんは いくつですか。",
+    "vi": "Em trai bạn bao nhiêu tuổi?"
+   }
+  ],
+  "quiz": {
+   "q": "A：この とけいは （　）ですか。B：三千円です。",
+   "options": [
+    "どれ",
+    "いくら",
+    "いくつ",
+    "いつ"
+   ],
+   "answer": 1,
+   "vi": "A: Cái đồng hồ này giá bao nhiêu? B: 3000 yên."
+  }
+ },
+ {
+  "id": "n5-082",
+  "pattern": "〜で（範囲・合計）",
+  "meaning": "tổng cộng / trong (phạm vi)",
+  "form": "全部で／数量 で",
+  "explain": "で sau từ chỉ số lượng hoặc phạm vi để nói tổng cộng hoặc giới hạn: ぜんぶで (tất cả là), 三つで (ba cái là). Cũng gặp trong so sánh nhất: 日本で いちばん.",
+  "examples": [
+   {
+    "jp": "ぜんぶで 千円です。",
+    "vi": "Tổng cộng 1000 yên."
+   },
+   {
+    "jp": "この りんごは 三つで 五百円です。",
+    "vi": "Táo này ba quả 500 yên."
+   },
+   {
+    "jp": "ふじさんは 日本で いちばん 高い 山です。",
+    "vi": "Núi Phú Sĩ là ngọn núi cao nhất Nhật Bản."
+   }
+  ],
+  "quiz": {
+   "q": "ノートと ペンと、ぜんぶ（　）いくらですか。",
+   "options": [
+    "で",
+    "に",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "vi": "Vở và bút, tất cả bao nhiêu tiền?"
+  }
+ },
+ {
+  "id": "n5-083",
+  "pattern": "〜に（目的地・着点）",
+  "meaning": "vào / lên / tới (điểm đến của hành động)",
+  "form": "N に 入ります／のります／つきます",
+  "explain": "に đánh dấu điểm đến hoặc nơi hành động hướng tới với các động từ như 入ります (vào), のります (lên xe), つきます (tới nơi), すわります (ngồi). Người học hay nhầm thành を.",
+  "examples": [
+   {
+    "jp": "でんしゃに のります。",
+    "vi": "Tôi lên tàu điện."
+   },
+   {
+    "jp": "へやに 入って ください。",
+    "vi": "Mời vào phòng."
+   },
+   {
+    "jp": "いすに すわります。",
+    "vi": "Tôi ngồi lên ghế."
+   }
+  ],
+  "quiz": {
+   "q": "駅で バス（　）のります。",
+   "options": [
+    "を",
+    "で",
+    "が",
+    "に"
+   ],
+   "answer": 3,
+   "vi": "Tôi lên xe buýt ở nhà ga."
+  }
+ },
+ {
+  "id": "n5-084",
+  "pattern": "〜を（起点）",
+  "meaning": "ra khỏi / xuống (điểm rời đi)",
+  "form": "N を 出ます／おります",
+  "explain": "を còn dùng chỉ nơi rời khỏi với các động từ như 出ます (ra khỏi), おります (xuống xe). Đối lập với に ở các động từ 入ります, のります.",
+  "examples": [
+   {
+    "jp": "七時に うちを 出ます。",
+    "vi": "Tôi rời nhà lúc 7 giờ."
+   },
+   {
+    "jp": "つぎの 駅で でんしゃを おります。",
+    "vi": "Tôi xuống tàu ở ga tiếp theo."
+   },
+   {
+    "jp": "きょねん 大学を 出ました。",
+    "vi": "Năm ngoái tôi đã tốt nghiệp đại học."
+   }
+  ],
+  "quiz": {
+   "q": "八時に へや（　）出ました。",
+   "options": [
+    "で",
+    "が",
+    "を",
+    "に"
+   ],
+   "answer": 2,
+   "vi": "Tôi đã ra khỏi phòng lúc 8 giờ."
+  }
+ },
+ {
+  "id": "n5-085",
+  "pattern": "〜を（通過点）",
+  "meaning": "đi qua / dạo (nơi)",
+  "form": "場所 を あるきます／さんぽします／わたります",
+  "explain": "を chỉ không gian mà hành động di chuyển đi qua hoặc đi dọc theo: あるきます, さんぽします, わたります (băng qua), まがります (rẽ).",
+  "examples": [
+   {
+    "jp": "こうえんを さんぽします。",
+    "vi": "Tôi đi dạo trong công viên."
+   },
+   {
+    "jp": "この みちを まっすぐ あるいて ください。",
+    "vi": "Hãy đi thẳng con đường này."
+   },
+   {
+    "jp": "はしを わたります。",
+    "vi": "Tôi đi qua cầu."
+   }
+  ],
+  "quiz": {
+   "q": "まいあさ こうえん（　）さんぽします。",
+   "options": [
+    "が",
+    "を",
+    "に",
+    "へ"
+   ],
+   "answer": 1,
+   "vi": "Hãy rẽ phải ở góc tiếp theo."
+  }
+ },
+ {
+  "id": "n5-086",
+  "pattern": "〜に（頻度）",
+  "meaning": "... lần trong (khoảng thời gian)",
+  "form": "期間 に 回数",
+  "explain": "に đặt giữa khoảng thời gian và số lần để nói tần suất: một tuần hai lần, một ngày ba lần. Cấu trúc: 一週間に 二回.",
+  "examples": [
+   {
+    "jp": "一週間に 三回 プールへ 行きます。",
+    "vi": "Một tuần tôi đi bể bơi ba lần."
+   },
+   {
+    "jp": "一日に 二回 くすりを 飲みます。",
+    "vi": "Một ngày tôi uống thuốc hai lần."
+   },
+   {
+    "jp": "一か月に 一回 かぞくに でんわします。",
+    "vi": "Một tháng tôi gọi điện cho gia đình một lần."
+   }
+  ],
+  "quiz": {
+   "q": "一年（　）一回 くにへ かえります。",
+   "options": [
+    "に",
+    "で",
+    "を",
+    "が"
+   ],
+   "answer": 0,
+   "vi": "Một năm tôi về nước một lần."
+  }
+ },
+ {
+  "id": "n5-087",
+  "pattern": "Vない（ない形）",
+  "meaning": "không (làm) — thể thông thường phủ định",
+  "form": "V（ない形）",
+  "explain": "Thể ない là dạng phủ định thông thường của động từ. Nhóm I: đổi âm cuối hàng う sang hàng あ + ない (かく→かかない, かう→かわない); nhóm II: bỏ る + ない (たべる→たべない); bất quy tắc: する→しない, くる→こない. Dùng trong hội thoại thân mật và làm nền cho nhiều mẫu ngữ pháp.",
+  "examples": [
+   {
+    "jp": "あしたは 学校へ 行かない。",
+    "vi": "Ngày mai tôi không đi học."
+   },
+   {
+    "jp": "わたしは にくを 食べない。",
+    "vi": "Tôi không ăn thịt."
+   },
+   {
+    "jp": "かれは きょう こない。",
+    "vi": "Hôm nay anh ấy không đến."
+   }
+  ],
+  "quiz": {
+   "q": "（友だちに）きょうは パーティーに （　）。いそがしいから。",
+   "options": [
+    "行きない",
+    "行くない",
+    "行かなくて",
+    "行かない"
+   ],
+   "answer": 3,
+   "vi": "(Nói với bạn) Hôm nay tớ không đi tiệc đâu. Vì bận."
+  }
+ },
+ {
+  "id": "n5-088",
+  "pattern": "Vた（た形）",
+  "meaning": "đã (làm) — thể thông thường quá khứ",
+  "form": "V（た形）",
+  "explain": "Thể た là dạng quá khứ thông thường, tạo giống thể て nhưng thay て/で bằng た/だ (かいて→かいた, よんで→よんだ). Dùng trong hội thoại thân mật và trong các mẫu như 〜た後で, 〜たり.",
+  "examples": [
+   {
+    "jp": "きのう すしを 食べた。",
+    "vi": "Hôm qua tôi đã ăn sushi."
+   },
+   {
+    "jp": "もう しゅくだいを した？",
+    "vi": "Làm bài tập chưa?"
+   },
+   {
+    "jp": "こうえんで 友だちに あった。",
+    "vi": "Tôi đã gặp bạn ở công viên."
+   }
+  ],
+  "quiz": {
+   "q": "（友だちに）きのう どこへ （　）の？",
+   "options": [
+    "行きた",
+    "行って",
+    "行った",
+    "行いた"
+   ],
+   "answer": 2,
+   "vi": "(Nói với bạn) Hôm qua cậu đã đi đâu?"
+  }
+ }
+]

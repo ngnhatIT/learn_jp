@@ -1,0 +1,201 @@
+[
+  {
+    "id": "l-n1-01",
+    "level": 1,
+    "type": "task",
+    "title_vi": "Bài đặc san trước khi in",
+    "situation": "出版社で編集長と女の人が話しています。",
+    "q": "女の人はこのあとまず何をしなければなりませんか。",
+    "lines": [
+      {"s": "M", "jp": "例の特集記事だけど、取材先から、掲載前に原稿を確認させてほしいという申し入れがあってね。"},
+      {"s": "F", "jp": "そうなんですか。締め切りが迫っているので、今日中に印刷所に入稿するつもりだったんですが。"},
+      {"s": "M", "jp": "入稿は先方の了承を得てからにしてくれ。後で訂正となると、刷り直しの費用がかさむから。"},
+      {"s": "F", "jp": "承知しました。では、すぐに原稿を先方にお送りします。"},
+      {"s": "M", "jp": "いや、その前に、写真の掲載許可がきちんと取れているかどうか、念のため確かめておいてくれないか。"},
+      {"s": "F", "jp": "写真については、撮影したカメラマンからは許可をいただいていますが、店に来ていたお客さんが一人写っていて、そのかたにはまだ確認していませんでした。"},
+      {"s": "M", "jp": "じゃあ、それを最優先で頼むよ。"},
+      {"s": "F", "jp": "かしこまりました。"}
+    ],
+    "options": ["取材先に原稿を送る", "写真に写っている客に掲載の許可を取る", "印刷所に原稿を入稿する", "カメラマンに写真の使用料を確認する"],
+    "answer": 1,
+    "explain": "Tổng biên tập bảo \"trước đó\" phải xác nhận quyền đăng ảnh; cô chưa hỏi vị khách có mặt trong ảnh nên đó là việc ưu tiên nhất. Bẫy: gửi bản thảo cho bên được phỏng vấn là việc cô định làm nhưng bị lùi lại; nộp nhà in phải chờ đồng ý.",
+    "translation": "Nam: Về bài đặc san đó, phía được phỏng vấn đề nghị cho họ xem lại bản thảo trước khi đăng.\nNữ: Vậy ạ. Hạn chót sắp đến nên tôi định trong hôm nay gửi bản thảo cho nhà in.\nNam: Việc gửi nhà in hãy để sau khi bên đó đồng ý. Nếu sau này phải đính chính thì chi phí in lại sẽ đội lên.\nNữ: Tôi hiểu rồi. Vậy tôi gửi bản thảo cho bên đó ngay.\nNam: Không, trước đó, cô kiểm tra lại cho chắc xem đã xin được phép đăng ảnh đầy đủ chưa.\nNữ: Về ảnh thì tôi đã được nhiếp ảnh gia cho phép, nhưng trong ảnh có một vị khách của cửa hàng, tôi vẫn chưa hỏi người đó.\nNam: Vậy cô ưu tiên làm việc đó trước nhất nhé.\nNữ: Vâng ạ."
+  },
+  {
+    "id": "l-n1-02",
+    "level": 1,
+    "type": "task",
+    "title_vi": "Hội thảo vượt số lượng đăng ký",
+    "situation": "男の人と女の人がシンポジウムの準備について話しています。",
+    "q": "男の人はこのあと何をしますか。",
+    "lines": [
+      {"s": "F", "jp": "来月のシンポジウムですが、申し込みが予想を大幅に上回って、すでに定員の三百名に達してしまいました。"},
+      {"s": "M", "jp": "それはうれしい悲鳴ですね。会場を大きいところに変えることはできないんでしょうか。"},
+      {"s": "F", "jp": "私も検討したんですが、この時期はどこも埋まっていまして。"},
+      {"s": "M", "jp": "そうですか。では、申し込みを締め切るしかないですね。"},
+      {"s": "F", "jp": "ただ、せっかく関心を持ってくださっているかたをお断りするのも心苦しいので、オンラインでの同時配信を併用してはどうかと考えているんです。"},
+      {"s": "M", "jp": "なるほど、それはいいですね。配信の機材は、うちの部署にあるものでまかなえると思います。"},
+      {"s": "F", "jp": "助かります。では、私はホームページの告知を書き換えますので、機材が使えるかどうか、念のため確認していただけますか。"},
+      {"s": "M", "jp": "わかりました。さっそく確認してみます。"}
+    ],
+    "options": ["申し込みの受付を締め切る", "より大きな会場を探す", "配信の機材が使えるか確かめる", "ホームページの告知を書き換える"],
+    "answer": 2,
+    "explain": "Người nữ nhờ người nam kiểm tra thiết bị phát trực tuyến có dùng được không. Bẫy: đóng đăng ký là ý anh nêu ra nhưng bị thay bằng phương án phát online; hội trường lớn thì đã kín; sửa thông báo là việc của người nữ.",
+    "translation": "Nữ: Về hội thảo tháng sau, số đăng ký vượt xa dự kiến, đã đủ 300 người theo sức chứa rồi.\nNam: Đúng là \"khổ vì vui\" nhỉ. Không thể đổi sang hội trường lớn hơn sao?\nNữ: Tôi cũng đã cân nhắc, nhưng thời điểm này chỗ nào cũng kín cả.\nNam: Vậy à. Thế thì chỉ còn cách đóng đăng ký thôi.\nNữ: Có điều từ chối những người đã có lòng quan tâm thì tôi thấy áy náy, nên tôi đang nghĩ kết hợp phát trực tuyến song song.\nNam: Ra vậy, hay đấy. Thiết bị phát chắc bộ phận tôi có sẵn đủ dùng.\nNữ: Vậy thì đỡ quá. Tôi sẽ sửa lại thông báo trên trang web, anh kiểm tra giúp xem thiết bị có dùng được không nhé.\nNam: Được. Tôi kiểm tra ngay."
+  },
+  {
+    "id": "l-n1-03",
+    "level": 1,
+    "type": "point",
+    "title_vi": "Khu phố mua sắm hồi sinh",
+    "situation": "ラジオで男のアナウンサーと女の研究者が話しています。",
+    "q": "研究者は、商店街に人が戻ってきた最も大きな理由は何だと言っていますか。",
+    "lines": [
+      {"s": "M", "jp": "最近、一度はさびれてしまった地方の商店街に、再び人が集まり始めているそうですね。"},
+      {"s": "F", "jp": "ええ。行政の補助金の効果だとよく言われますが、それだけで人が戻るほど単純ではありません。補助金を受けても衰退が止まらなかった例は数多くあります。"},
+      {"s": "M", "jp": "では、観光客が増えたことが大きいのでしょうか。"},
+      {"s": "F", "jp": "観光客の増加も一因ではありますが、一時的なものに終わりがちです。私が注目しているのは、空き店舗を若い人たちが安く借りて、自分たちの手で店を始めている点です。"},
+      {"s": "M", "jp": "なるほど、担い手が変わったということですね。"},
+      {"s": "F", "jp": "そうです。彼らが地元の人と積極的に関わり、日常的に通いたくなる場をつくったことが、何よりも大きかったと考えています。"}
+    ],
+    "options": ["若い人たちが空き店舗で店を始めたこと", "行政が補助金を出したこと", "観光客が増えたこと", "大型店が撤退したこと"],
+    "answer": 0,
+    "explain": "Nhà nghiên cứu cho rằng điều lớn nhất là người trẻ thuê mặt bằng trống, tự mở tiệm và tạo nơi người dân muốn lui tới hằng ngày. Bẫy: trợ cấp \"thường được nói tới\" nhưng bị bác; khách du lịch chỉ là \"một nguyên nhân\", mang tính nhất thời.",
+    "translation": "Nam: Nghe nói gần đây, ở các khu phố mua sắm địa phương từng một thời tiêu điều, người ta lại bắt đầu tụ về.\nNữ: Vâng. Người ta hay bảo đó là nhờ trợ cấp của chính quyền, nhưng chuyện không đơn giản đến mức chỉ vậy mà người dân quay lại. Có rất nhiều trường hợp nhận trợ cấp mà vẫn không ngăn được suy thoái.\nNam: Vậy việc khách du lịch tăng có phải là yếu tố lớn không?\nNữ: Khách du lịch tăng cũng là một nguyên nhân, nhưng thường chỉ nhất thời. Điều tôi chú ý là những người trẻ thuê lại các mặt bằng bỏ trống với giá rẻ và tự tay mở cửa hàng.\nNam: Ra vậy, tức là người gánh vác đã thay đổi.\nNữ: Đúng thế. Tôi cho rằng việc họ chủ động gắn bó với người dân địa phương, tạo ra nơi khiến người ta muốn lui tới hằng ngày, là quan trọng hơn cả."
+  },
+  {
+    "id": "l-n1-04",
+    "level": 1,
+    "type": "point",
+    "title_vi": "Bất mãn với quyết định cuộc họp",
+    "situation": "会社で男の人と女の人が話しています。",
+    "q": "男の人は会議の決定について、何が不満なのですか。",
+    "lines": [
+      {"s": "F", "jp": "浮かない顔ですね。さっきの会議の件ですか。"},
+      {"s": "M", "jp": "ええ。新しいシステムを導入すること自体には、僕も賛成なんですよ。"},
+      {"s": "F", "jp": "費用がかかりすぎるという話も出ていましたけど。"},
+      {"s": "M", "jp": "長い目で見れば元は取れるでしょうから、そこは気にしていません。引っかかっているのは、実際にシステムを使う現場の意見を一度も聞かずに決めてしまったことなんです。"},
+      {"s": "F", "jp": "確かに、導入の時期も来月からと急ですしね。"},
+      {"s": "M", "jp": "時期はまあ、何とかなるでしょう。ただ、使う人の声を聞かないまま進めると、後で必ず不満が出てくるものですから。"}
+    ],
+    "options": ["新しいシステムを導入すること", "費用がかかりすぎること", "現場の意見を聞かずに決めたこと", "導入の時期が早すぎること"],
+    "answer": 2,
+    "explain": "Điều anh vướng mắc là quyết định mà không hỏi ý kiến người trực tiếp dùng hệ thống. Bẫy: anh tán thành việc đưa hệ thống vào; chi phí thì về lâu dài sẽ hoàn vốn; thời điểm thì \"cũng xoay xở được\".",
+    "translation": "Nữ: Trông anh không vui nhỉ. Chuyện cuộc họp lúc nãy à?\nNam: Vâng. Bản thân việc đưa hệ thống mới vào thì tôi cũng tán thành.\nNữ: Cũng có ý kiến cho rằng tốn kém quá.\nNam: Về lâu dài chắc sẽ hoàn vốn nên chuyện đó tôi không bận tâm. Điều tôi vướng mắc là họ đã quyết mà chưa một lần hỏi ý kiến những người trực tiếp dùng hệ thống.\nNữ: Đúng là thời điểm áp dụng từ tháng sau cũng gấp quá.\nNam: Thời điểm thì chắc cũng xoay xở được. Có điều cứ tiến hành mà không nghe tiếng nói của người dùng thì sau này kiểu gì cũng nảy sinh bất mãn."
+  },
+  {
+    "id": "l-n1-05",
+    "level": 1,
+    "type": "response",
+    "title_vi": "Nhờ cấp trên đi cùng xin lỗi",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "M", "jp": "先方へのおわびですが、課長にご同行いただくわけにはいかないでしょうか。"}
+    ],
+    "options": ["ああ、一緒に来てもらえて助かったよ。", "わかった。私も一緒に行こう。", "うん、わたしにあやまる必要はないよ。"],
+    "answer": 1,
+    "explain": "Cấp dưới nhờ trưởng nhóm đi cùng đến xin lỗi đối tác; nhận lời \"Được, tôi cũng đi cùng\". (1) sai thì và ngược vai; (3) hiểu nhầm thành lời xin lỗi gửi chính trưởng nhóm.",
+    "translation": "Nam: Về việc đến xin lỗi phía đối tác, liệu có thể nhờ trưởng nhóm đi cùng được không ạ?\n(1) À, cậu đi cùng giúp tôi đỡ quá.\n(2) Được. Tôi cũng đi cùng.\n(3) Ừ, cậu không cần xin lỗi tôi đâu."
+  },
+  {
+    "id": "l-n1-06",
+    "level": 1,
+    "type": "response",
+    "title_vi": "Đề xuất bị từ chối",
+    "situation": "",
+    "q": "",
+    "lines": [
+      {"s": "F", "jp": "今回のご提案ですが、社内で検討させていただいた結果、見送らせていただくことになりまして。"}
+    ],
+    "options": ["それは何よりでした。", "そうですか。では、契約書をお送りいたします。", "さようでございますか。またの機会にぜひお願いいたします。"],
+    "answer": 2,
+    "explain": "Đối tác báo đề xuất bị \"gác lại\" (cách từ chối lịch sự); đáp nhận và mong cơ hội sau. (1) \"vậy thì tốt quá\" dùng cho tin vui; (2) gửi hợp đồng là hiểu nhầm thành được chấp nhận.",
+    "translation": "Nữ: Về đề xuất lần này, sau khi chúng tôi xem xét trong công ty, kết quả là xin phép tạm gác lại.\n(1) Vậy thì tốt quá rồi.\n(2) Vậy ạ. Thế tôi xin gửi hợp đồng.\n(3) Vậy ạ. Mong chị cho chúng tôi cơ hội vào lần sau."
+  },
+  {
+    "id": "l-n1-07",
+    "level": 1,
+    "type": "gist",
+    "title_vi": "Bảo tồn công trình lịch sử",
+    "situation": "講演会で建築家が話しています。",
+    "q": "建築家の話の主な内容は何ですか。",
+    "lines": [
+      {"s": "M", "jp": "歴史的な建物というと、手を加えずにそのまま残すべきだと考える方が多いかもしれません。"},
+      {"s": "M", "jp": "もちろん、文化財としての価値を守ることは欠かせません。"},
+      {"s": "M", "jp": "しかし、誰も使わなくなった建物は、どれほど丁寧に保存しても、やがて地域から忘れ去られてしまいます。"},
+      {"s": "M", "jp": "実際、古い倉庫を図書館や飲食店として再生したことで、かえって建物への愛着が地域に広がった例は少なくありません。"},
+      {"s": "M", "jp": "建物の価値を次の世代に伝えるためには、守るだけでなく、今の暮らしの中で使い続けることこそが重要なのです。"}
+    ],
+    "options": ["歴史的な建物は手を加えずに残すべきだ", "古い倉庫は図書館に適している", "歴史的な建物は使い続けることで価値が受け継がれる", "文化財の保存には多額の費用がかかる"],
+    "answer": 2,
+    "explain": "Ý chính ở câu cuối: muốn truyền giá trị công trình cho thế hệ sau thì phải tiếp tục sử dụng nó trong đời sống. Bẫy: \"giữ nguyên không đụng tới\" là quan điểm phổ biến mà diễn giả phản bác; nhà kho thành thư viện chỉ là ví dụ; chi phí không được nhắc.",
+    "translation": "Nam: Nói đến công trình lịch sử, có lẽ nhiều người cho rằng nên giữ nguyên, không can thiệp gì.\nNam: Tất nhiên, bảo vệ giá trị di sản văn hóa là điều không thể thiếu.\nNam: Tuy nhiên, một công trình không còn ai sử dụng thì dù bảo tồn cẩn thận đến đâu, rồi cũng sẽ bị cộng đồng lãng quên.\nNam: Thực tế, không ít trường hợp nhờ tái sinh nhà kho cũ thành thư viện hay quán ăn mà tình cảm gắn bó với công trình lại lan rộng trong vùng.\nNam: Để truyền giá trị của công trình cho thế hệ sau, không chỉ gìn giữ mà chính việc tiếp tục sử dụng nó trong đời sống hôm nay mới là điều quan trọng."
+  },
+  {
+    "id": "l-n1-08",
+    "level": 1,
+    "type": "gist",
+    "title_vi": "Học ngoại ngữ thời dịch máy",
+    "situation": "ラジオで大学教授が話しています。",
+    "q": "教授が最も言いたいことは何ですか。",
+    "lines": [
+      {"s": "F", "jp": "機械翻訳の精度が飛躍的に向上し、外国語を学ぶ必要はもうないのではないかという声も聞かれるようになりました。"},
+      {"s": "F", "jp": "確かに、旅行先で道を尋ねたり、簡単な書類を読んだりする程度であれば、機械で十分に事足ります。"},
+      {"s": "F", "jp": "ですが、言葉を学ぶということは、単に単語を置き換える技術を身につけることではありません。"},
+      {"s": "F", "jp": "その言語を話す人々が物事をどのように捉え、何を大切にしているのか、その背後にある考え方に触れることでもあるのです。"},
+      {"s": "F", "jp": "機械に任せられる部分が増えた今だからこそ、外国語を学ぶことの本当の意味が問われているのではないでしょうか。"}
+    ],
+    "options": ["外国語を学ぶことには、相手の考え方を理解するという価値がある", "機械翻訳の精度は大きく向上した", "簡単な用事なら機械翻訳で十分だ", "外国語の学習には単語の暗記が欠かせない"],
+    "answer": 0,
+    "explain": "Giáo sư nhấn mạnh học ngoại ngữ là tiếp xúc với cách nghĩ của người nói ngôn ngữ đó, giá trị này vẫn còn nguyên. Bẫy: dịch máy tiến bộ và đủ dùng cho việc đơn giản đều là ý được thừa nhận nhưng chỉ là phần nhượng bộ; học thuộc từ thì trái với ý \"không chỉ thay từ\".",
+    "translation": "Nữ: Độ chính xác của dịch máy đã tiến bộ vượt bậc, và bắt đầu có ý kiến cho rằng có lẽ không cần học ngoại ngữ nữa.\nNữ: Quả thật, nếu chỉ ở mức hỏi đường khi đi du lịch hay đọc giấy tờ đơn giản, thì máy móc là đủ.\nNữ: Thế nhưng học một ngôn ngữ không đơn thuần là nắm kỹ thuật thay từ này bằng từ khác.\nNữ: Đó còn là tiếp xúc với cách nghĩ phía sau, rằng những người nói ngôn ngữ ấy nhìn nhận sự việc thế nào, coi trọng điều gì.\nNữ: Chính vì ngày nay ngày càng nhiều việc có thể giao cho máy, nên ý nghĩa thực sự của việc học ngoại ngữ mới đang được đặt ra."
+  },
+  {
+    "id": "l-n1-09",
+    "level": 1,
+    "type": "gist",
+    "title_vi": "Nhìn nhận thất bại",
+    "situation": "会社で女の部長と男の人が話しています。",
+    "q": "部長は今回の失敗についてどう考えていますか。",
+    "lines": [
+      {"s": "F", "jp": "今回の新規事業からの撤退、残念だったわね。"},
+      {"s": "M", "jp": "はい。私の見通しが甘く、多大なご迷惑をおかけしました。"},
+      {"s": "F", "jp": "確かに、市場調査が十分だったとは言えない。そこは反省すべき点ね。"},
+      {"s": "M", "jp": "はい、承知しております。"},
+      {"s": "F", "jp": "ただ、失敗したからといって、挑戦そのものを否定するつもりはないの。むしろ、今回見えた課題をきちんと整理しておけば、次の企画では大きな武器になる。"},
+      {"s": "M", "jp": "ありがとうございます。"},
+      {"s": "F", "jp": "報告書には、何がうまくいかなかったのか、包み隠さず書いてちょうだい。それが今回の一番の成果になるはずだから。"}
+    ],
+    "options": ["市場調査をした担当者の責任が重い", "新しい事業への挑戦はしばらく控えるべきだ", "報告書は早く提出しなければならない", "失敗から得た教訓を次に生かすことが大切だ"],
+    "answer": 3,
+    "explain": "Trưởng phòng không phủ nhận việc thử thách, mà muốn chỉnh lý các vấn đề lộ ra để làm vũ khí cho dự án sau. Bẫy: điều tra thị trường chưa đủ là điểm cần rút kinh nghiệm, không phải trọng tâm; bà nói rõ không muốn ngừng thử thách; báo cáo được nhấn vào sự trung thực chứ không phải tốc độ.",
+    "translation": "Nữ: Lần rút khỏi mảng kinh doanh mới này thật đáng tiếc nhỉ.\nNam: Vâng. Do dự đoán của tôi quá lạc quan nên đã gây phiền hà rất lớn.\nNữ: Đúng là không thể nói khảo sát thị trường đã đầy đủ. Đó là điểm cần kiểm điểm.\nNam: Vâng, tôi hiểu ạ.\nNữ: Có điều, tôi không định vì thất bại mà phủ nhận chính việc thử thách. Ngược lại, nếu chỉnh lý kỹ các vấn đề lần này lộ ra, chúng sẽ thành vũ khí lớn cho dự án sau.\nNam: Cảm ơn chị.\nNữ: Trong báo cáo, hãy viết thẳng thắn điều gì đã không suôn sẻ. Vì đó hẳn sẽ là thành quả lớn nhất của lần này."
+  },
+  {
+    "id": "l-n1-10",
+    "level": 1,
+    "type": "utter",
+    "title_vi": "Từ chối quà của đối tác",
+    "situation": "取引先から高価な贈り物をいただきましたが、会社の規則で受け取れません。何と言いますか。",
+    "q": "",
+    "lines": [],
+    "options": ["せっかくですので、遠慮なく頂戴いたします。", "大変ありがたいのですが、規則でお受けいたしかねますので、お気持ちだけ頂戴いたします。", "規則ですので、お受け取りになれません。"],
+    "answer": 1,
+    "explain": "Từ chối khéo: cảm ơn, viện quy định, và \"chỉ xin nhận tấm lòng\". Câu đầu lại nhận quà, trái quy định; câu cuối dùng tôn kính ngữ cho hành động của mình và nghe cộc lốc.",
+    "translation": "Đối tác tặng bạn món quà đắt tiền, nhưng theo quy định công ty bạn không được nhận. Bạn nói gì?\n(1) Đã có lòng như vậy, tôi xin không khách sáo mà nhận ạ.\n(2) Tôi rất cảm kích, nhưng theo quy định tôi không thể nhận, xin phép chỉ nhận tấm lòng của anh.\n(3) Vì là quy định nên ngài không nhận được. (sai kính ngữ)"
+  },
+  {
+    "id": "l-n1-11",
+    "level": 1,
+    "type": "utter",
+    "title_vi": "Phản biện người lớn tuổi",
+    "situation": "会議で、年上の人の意見に反対したいです。何と言いますか。",
+    "q": "",
+    "lines": [],
+    "options": ["そのお考えは間違っていると申し上げております。", "おっしゃることはもっともですので、異論はございません。", "おっしゃることもよくわかるのですが、別の見方もできるのではないかと存じます。"],
+    "answer": 2,
+    "explain": "Phản đối người trên cần ghi nhận ý kiến trước rồi nêu quan điểm khác một cách mềm mỏng. Câu đầu khẳng định thẳng \"sai\" là thất lễ; câu thứ hai lại đồng ý, trái ý muốn phản đối.",
+    "translation": "Trong cuộc họp, bạn muốn phản đối ý kiến của người lớn tuổi hơn. Bạn nói gì?\n(1) Tôi đang nói rằng suy nghĩ đó là sai.\n(2) Ngài nói rất phải, tôi không có ý kiến gì khác.\n(3) Tôi rất hiểu điều ngài nói, nhưng tôi nghĩ có lẽ cũng có thể nhìn theo cách khác."
+  }
+]

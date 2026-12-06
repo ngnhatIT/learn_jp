@@ -1,0 +1,3954 @@
+{
+  "n1-001": {
+    "drills": [
+      {
+        "q": "お客様（　）商売だということを、新入社員にもしっかり教えている。",
+        "options": [
+          "にひきかえ",
+          "あっての",
+          "ならではの",
+          "をおいての"
+        ],
+        "answer": 1,
+        "vi": "Chúng tôi dạy kỹ cho cả nhân viên mới rằng có khách hàng thì mới có việc kinh doanh."
+      },
+      {
+        "q": "選手たちは、ファンの応援（　）勝利だったと口をそろえた。",
+        "options": [
+          "あっての",
+          "までの",
+          "かぎりの",
+          "ずくめの"
+        ],
+        "answer": 0,
+        "vi": "Các cầu thủ đồng thanh nói rằng nhờ có sự cổ vũ của người hâm mộ mới có chiến thắng này."
+      }
+    ],
+    "order": {
+      "pre": "長年続いてきたこの祭りは、",
+      "parts": [
+        "地元の人々の",
+        "協力",
+        "あっての",
+        "ものだと"
+      ],
+      "star": 2,
+      "post": "言える。",
+      "vi": "Có thể nói lễ hội kéo dài nhiều năm này có được là nhờ sự hợp tác của người dân địa phương."
+    }
+  },
+  "n1-002": {
+    "drills": [
+      {
+        "q": "今後の売り上げ（　）、店舗の閉鎖も検討せざるを得ない。",
+        "options": [
+          "いかんによっては",
+          "をものともせず",
+          "にもまして",
+          "をよそに"
+        ],
+        "answer": 0,
+        "vi": "Tùy theo doanh thu sắp tới, chúng tôi buộc phải tính đến cả việc đóng cửa hàng."
+      },
+      {
+        "q": "製品が売れるかどうかは、宣伝の仕方（　）。",
+        "options": [
+          "ずくめだ",
+          "までもない",
+          "いかんだ",
+          "極まりない"
+        ],
+        "answer": 2,
+        "vi": "Sản phẩm có bán được hay không là tùy thuộc vào cách quảng cáo."
+      }
+    ],
+    "order": {
+      "pre": "株主の",
+      "parts": [
+        "反応の",
+        "いかんに",
+        "よっては",
+        "合併計画を"
+      ],
+      "star": 1,
+      "post": "白紙に戻す可能性もある。",
+      "vi": "Tùy theo phản ứng của cổ đông, cũng có khả năng kế hoạch sáp nhập sẽ bị hủy bỏ."
+    }
+  },
+  "n1-003": {
+    "drills": [
+      {
+        "q": "年齢の（　）、応募資格は全員に与えられる。",
+        "options": [
+          "いかんでは",
+          "いかんにかかわらず",
+          "いかんによっては",
+          "いかんだ"
+        ],
+        "answer": 1,
+        "vi": "Bất kể tuổi tác, tất cả mọi người đều có tư cách ứng tuyển."
+      },
+      {
+        "q": "事情の（　）、無断欠勤は処分の対象となる。",
+        "options": [
+          "かたわら",
+          "ごとき",
+          "あまり",
+          "いかんを問わず"
+        ],
+        "answer": 3,
+        "vi": "Bất kể hoàn cảnh thế nào, nghỉ làm không phép đều sẽ bị xử lý kỷ luật."
+      }
+    ],
+    "order": {
+      "pre": "当社では、",
+      "parts": [
+        "学歴の",
+        "いかんに",
+        "かかわらず",
+        "実力で"
+      ],
+      "star": 3,
+      "post": "社員を評価している。",
+      "vi": "Ở công ty chúng tôi, nhân viên được đánh giá theo năng lực thực tế bất kể học vấn."
+    }
+  },
+  "n1-004": {
+    "drills": [
+      {
+        "q": "退院のご報告（　）、お世話になった先生のお宅へ伺った。",
+        "options": [
+          "かたわら",
+          "そばから",
+          "ながらも",
+          "かたがた"
+        ],
+        "answer": 3,
+        "vi": "Nhân tiện báo tin xuất viện, tôi đã đến thăm nhà vị bác sĩ đã chăm sóc mình."
+      },
+      {
+        "q": "暑中見舞い（　）、近況をお知らせいたします。",
+        "options": [
+          "かたがた",
+          "なりとも",
+          "ずくめ",
+          "ごとき"
+        ],
+        "answer": 0,
+        "vi": "Nhân dịp hỏi thăm mùa hè, tôi xin báo tin về tình hình gần đây."
+      }
+    ],
+    "order": {
+      "pre": "先日のお礼",
+      "parts": [
+        "かたがた",
+        "社長の",
+        "ご自宅へ",
+        "伺う"
+      ],
+      "star": 0,
+      "post": "つもりだ。",
+      "vi": "Tôi định đến nhà riêng của giám đốc, nhân tiện cảm ơn chuyện hôm trước."
+    }
+  },
+  "n1-005": {
+    "drills": [
+      {
+        "q": "母は家事の（　）、近所の子どもたちに書道を教えている。",
+        "options": [
+          "がてら",
+          "かたわら",
+          "かたがた",
+          "そばから"
+        ],
+        "answer": 1,
+        "vi": "Mẹ tôi bên cạnh việc nội trợ còn dạy thư pháp cho trẻ con hàng xóm."
+      },
+      {
+        "q": "その作家は医師として働く（　）、数多くの小説を発表した。",
+        "options": [
+          "そばから",
+          "が早いか",
+          "かたわら",
+          "や否や"
+        ],
+        "answer": 2,
+        "vi": "Nhà văn đó vừa làm bác sĩ vừa cho ra đời rất nhiều tiểu thuyết."
+      }
+    ],
+    "order": {
+      "pre": "彼女は会社員として",
+      "parts": [
+        "働く",
+        "かたわら",
+        "趣味の",
+        "陶芸を"
+      ],
+      "star": 2,
+      "post": "続けている。",
+      "vi": "Cô ấy vừa làm nhân viên công ty vừa tiếp tục sở thích làm gốm."
+    }
+  },
+  "n1-006": {
+    "drills": [
+      {
+        "q": "花見（　）、近くの美術館にも寄ってみた。",
+        "options": [
+          "がてら",
+          "かたわら",
+          "ずくめ",
+          "ながらに"
+        ],
+        "answer": 0,
+        "vi": "Nhân tiện đi ngắm hoa, tôi ghé thử bảo tàng mỹ thuật gần đó."
+      },
+      {
+        "q": "友人を空港まで見送り（　）、免税店で土産を買った。",
+        "options": [
+          "かたわら",
+          "次第",
+          "がてら",
+          "そばから"
+        ],
+        "answer": 2,
+        "vi": "Nhân tiện tiễn bạn ra sân bay, tôi mua quà ở cửa hàng miễn thuế."
+      }
+    ],
+    "order": {
+      "pre": "天気がいいので、",
+      "parts": [
+        "運動",
+        "がてら",
+        "隣町の",
+        "図書館まで"
+      ],
+      "star": 1,
+      "post": "歩いていった。",
+      "vi": "Vì trời đẹp nên tôi đi bộ đến thư viện ở thị trấn bên cạnh, nhân tiện vận động."
+    }
+  },
+  "n1-007": {
+    "drills": [
+      {
+        "q": "息子は家に帰ってくる（　）、ゲームを始めた。",
+        "options": [
+          "が早いか",
+          "かたわら",
+          "そばから",
+          "とあって"
+        ],
+        "answer": 0,
+        "vi": "Con trai tôi vừa về đến nhà là bắt đầu chơi game ngay."
+      },
+      {
+        "q": "その新商品は発売される（　）売り切れてしまった。",
+        "options": [
+          "ともなると",
+          "までもなく",
+          "にあって",
+          "が早いか"
+        ],
+        "answer": 3,
+        "vi": "Sản phẩm mới đó vừa được tung ra là đã bán hết sạch."
+      }
+    ],
+    "order": {
+      "pre": "部長は会議が",
+      "parts": [
+        "終わる",
+        "が早いか",
+        "部屋を",
+        "飛び出して"
+      ],
+      "star": 3,
+      "post": "いった。",
+      "vi": "Cuộc họp vừa kết thúc là trưởng phòng lao ngay ra khỏi phòng."
+    }
+  },
+  "n1-008": {
+    "drills": [
+      {
+        "q": "日本人は自分の意見をはっきり言わない（　）と言われる。",
+        "options": [
+          "までもない",
+          "に足る",
+          "きらいがある",
+          "にかたくない"
+        ],
+        "answer": 2,
+        "vi": "Người ta nói người Nhật có khuynh hướng không nói rõ ý kiến của mình."
+      },
+      {
+        "q": "彼は何事も悲観的に考える（　）。",
+        "options": [
+          "てやまない",
+          "きらいがある",
+          "べからず",
+          "ずくめだ"
+        ],
+        "answer": 1,
+        "vi": "Anh ấy có khuynh hướng nghĩ bi quan về mọi chuyện."
+      }
+    ],
+    "order": {
+      "pre": "彼は自分の",
+      "parts": [
+        "失敗を",
+        "他人の",
+        "せいにする",
+        "きらいが"
+      ],
+      "star": 0,
+      "post": "ある。",
+      "vi": "Anh ta có thói đổ thất bại của mình cho người khác."
+    }
+  },
+  "n1-009": {
+    "drills": [
+      {
+        "q": "高速道路を逆走するなんて、危険（　）行為だ。",
+        "options": [
+          "めいた",
+          "極まりない",
+          "ずくめの",
+          "ならではの"
+        ],
+        "answer": 1,
+        "vi": "Chạy ngược chiều trên đường cao tốc là hành vi vô cùng nguy hiểm."
+      },
+      {
+        "q": "その政治家の発言は無責任（　）、多くの国民の怒りを買った。",
+        "options": [
+          "すら",
+          "ごとく",
+          "ならでは",
+          "極まりなく"
+        ],
+        "answer": 3,
+        "vi": "Phát ngôn của chính trị gia đó cực kỳ vô trách nhiệm, khiến nhiều người dân phẫn nộ."
+      }
+    ],
+    "order": {
+      "pre": "連絡もなく約束を",
+      "parts": [
+        "すっぽかす",
+        "とは",
+        "失礼",
+        "極まりない"
+      ],
+      "star": 2,
+      "post": "話だ。",
+      "vi": "Bỏ hẹn mà không hề liên lạc thì thật là vô cùng thất lễ."
+    }
+  },
+  "n1-010": {
+    "drills": [
+      {
+        "q": "前回の会議で述べた（　）、来年度の予算は大幅に削減される。",
+        "options": [
+          "ずくめ",
+          "まみれ",
+          "ごとく",
+          "ならでは"
+        ],
+        "answer": 2,
+        "vi": "Như đã trình bày trong cuộc họp lần trước, ngân sách năm tới sẽ bị cắt giảm mạnh."
+      },
+      {
+        "q": "君（　）若造に、この仕事の難しさが分かるものか。",
+        "options": [
+          "たる",
+          "ずくめの",
+          "ならではの",
+          "ごとき"
+        ],
+        "answer": 3,
+        "vi": "Hạng thanh niên non nớt như cậu thì làm sao hiểu được cái khó của công việc này."
+      }
+    ],
+    "order": {
+      "pre": "加害者である彼は、まるで",
+      "parts": [
+        "自分が",
+        "被害者で",
+        "あるかの",
+        "ごとく"
+      ],
+      "star": 1,
+      "post": "振る舞っている。",
+      "vi": "Dù là kẻ gây hại, anh ta lại cư xử cứ như thể mình là nạn nhân."
+    }
+  },
+  "n1-011": {
+    "drills": [
+      {
+        "q": "何しろ初めての（　）、手順がよく分からず時間がかかってしまった。",
+        "options": [
+          "ものを",
+          "こととて",
+          "からには",
+          "ところを"
+        ],
+        "answer": 1,
+        "vi": "Vì dù sao cũng là lần đầu nên tôi không rõ quy trình và đã mất nhiều thời gian."
+      },
+      {
+        "q": "年末の忙しい時期の（　）、返事が遅れて申し訳ありません。",
+        "options": [
+          "かたがた",
+          "なりに",
+          "ばかりに",
+          "こととて"
+        ],
+        "answer": 3,
+        "vi": "Vì là thời điểm bận rộn cuối năm nên tôi trả lời chậm, thành thật xin lỗi."
+      }
+    ],
+    "order": {
+      "pre": "何分",
+      "parts": [
+        "不慣れな",
+        "土地の",
+        "こととて",
+        "道に"
+      ],
+      "star": 2,
+      "post": "迷ってしまいました。",
+      "vi": "Vì dù sao cũng là vùng đất chưa quen nên tôi đã bị lạc đường."
+    }
+  },
+  "n1-012": {
+    "drills": [
+      {
+        "q": "ごちそう（　）の結婚披露宴に招待された。",
+        "options": [
+          "まみれ",
+          "ずくめ",
+          "めく",
+          "ぐるみ"
+        ],
+        "answer": 1,
+        "vi": "Tôi được mời dự tiệc cưới toàn là món ngon."
+      },
+      {
+        "q": "白（　）の衣装を着た花嫁が登場した。",
+        "options": [
+          "だらけ",
+          "まみれ",
+          "ずくめ",
+          "がち"
+        ],
+        "answer": 2,
+        "vi": "Cô dâu mặc bộ trang phục toàn màu trắng xuất hiện."
+      }
+    ],
+    "order": {
+      "pre": "今年は昇進に",
+      "parts": [
+        "結婚と",
+        "おめでたい",
+        "ことずくめの",
+        "一年"
+      ],
+      "star": 2,
+      "post": "だった。",
+      "vi": "Năm nay là một năm toàn chuyện vui: nào là thăng chức, nào là kết hôn."
+    }
+  },
+  "n1-013": {
+    "drills": [
+      {
+        "q": "この映画は観る者の心を揺さぶら（　）。",
+        "options": [
+          "ずじまいだ",
+          "ずにはおかない",
+          "んばかりだ",
+          "ないではすまない"
+        ],
+        "answer": 1,
+        "vi": "Bộ phim này nhất định sẽ lay động trái tim người xem."
+      },
+      {
+        "q": "今回の不祥事は、会社の信用に傷をつけ（　）だろう。",
+        "options": [
+          "ないではいられない",
+          "ずじまい",
+          "ばかりだ",
+          "ずにはおかない"
+        ],
+        "answer": 3,
+        "vi": "Vụ bê bối lần này chắc chắn sẽ làm tổn hại uy tín của công ty."
+      }
+    ],
+    "order": {
+      "pre": "犯人を",
+      "parts": [
+        "必ず",
+        "見つけ",
+        "出さずには",
+        "おかない"
+      ],
+      "star": 0,
+      "post": "と刑事は誓った。",
+      "vi": "Viên cảnh sát thề nhất định sẽ tìm ra thủ phạm."
+    }
+  },
+  "n1-014": {
+    "drills": [
+      {
+        "q": "会社の金を私的に使ったのだから、処分され（　）。",
+        "options": [
+          "ずにはおかない",
+          "ずじまいだ",
+          "ずにはすまない",
+          "てやまない"
+        ],
+        "answer": 2,
+        "vi": "Vì đã dùng tiền công ty vào việc riêng nên không thể không bị kỷ luật."
+      },
+      {
+        "q": "大切な取引先に迷惑をかけた以上、直接お詫びに行か（　）。",
+        "options": [
+          "ずにはすまない",
+          "んばかりだ",
+          "ずじまいだ",
+          "ずくめだ"
+        ],
+        "answer": 0,
+        "vi": "Một khi đã gây phiền hà cho đối tác quan trọng thì không thể không trực tiếp đến xin lỗi."
+      }
+    ],
+    "order": {
+      "pre": "これほどの損失を",
+      "parts": [
+        "出した",
+        "以上",
+        "責任を",
+        "取らずにはすまない"
+      ],
+      "star": 3,
+      "post": "だろう。",
+      "vi": "Một khi đã gây ra tổn thất lớn đến mức này thì chắc chắn không thể không chịu trách nhiệm."
+    }
+  },
+  "n1-015": {
+    "drills": [
+      {
+        "q": "その子はまだ五歳なのに、難しい漢字（　）読める。",
+        "options": [
+          "ずくめ",
+          "すら",
+          "ごとき",
+          "まみれ"
+        ],
+        "answer": 1,
+        "vi": "Đứa bé đó mới năm tuổi mà đến cả chữ Hán khó cũng đọc được."
+      },
+      {
+        "q": "あの頃は生活が苦しく、毎日の食事に（　）困っていた。",
+        "options": [
+          "すら",
+          "たりとも",
+          "ごとき",
+          "かたがた"
+        ],
+        "answer": 0,
+        "vi": "Thời đó cuộc sống khó khăn, đến cả bữa ăn hằng ngày cũng chật vật."
+      }
+    ],
+    "order": {
+      "pre": "あまりのショックに、",
+      "parts": [
+        "彼女は",
+        "声を",
+        "出すこと",
+        "すら"
+      ],
+      "star": 3,
+      "post": "できなかった。",
+      "vi": "Vì quá sốc, cô ấy thậm chí không thể cất tiếng."
+    }
+  },
+  "n1-016": {
+    "drills": [
+      {
+        "q": "注意された（　）、同じミスを繰り返している。",
+        "options": [
+          "かたわら",
+          "がてら",
+          "あっての",
+          "そばから"
+        ],
+        "answer": 3,
+        "vi": "Vừa bị nhắc nhở xong là lại lặp lại đúng lỗi đó."
+      },
+      {
+        "q": "給料をもらう（　）使ってしまうので、貯金がちっとも増えない。",
+        "options": [
+          "かたがた",
+          "そばから",
+          "なりに",
+          "ずくめ"
+        ],
+        "answer": 1,
+        "vi": "Vừa nhận lương là tiêu hết ngay nên tiền tiết kiệm chẳng tăng chút nào."
+      }
+    ],
+    "order": {
+      "pre": "私が部屋を",
+      "parts": [
+        "片付けた",
+        "そばから",
+        "子どもが",
+        "おもちゃを"
+      ],
+      "star": 0,
+      "post": "散らかす。",
+      "vi": "Tôi vừa dọn phòng xong là bọn trẻ lại bày đồ chơi bừa bãi."
+    }
+  },
+  "n1-017": {
+    "drills": [
+      {
+        "q": "あの人にお金を貸し（　）、二度と返ってこないと思ったほうがいい。",
+        "options": [
+          "たそばから",
+          "がてら",
+          "たが最後",
+          "たかたわら"
+        ],
+        "answer": 2,
+        "vi": "Một khi đã cho người đó vay tiền thì nên nghĩ là sẽ không bao giờ lấy lại được."
+      },
+      {
+        "q": "この森は一度迷い込ん（　）、出られないと言われている。",
+        "options": [
+          "だが最後",
+          "だところで",
+          "だあげく",
+          "だそばから"
+        ],
+        "answer": 0,
+        "vi": "Người ta nói khu rừng này một khi đã lạc vào thì không ra được nữa."
+      }
+    ],
+    "order": {
+      "pre": "彼は一度",
+      "parts": [
+        "酒を",
+        "飲み",
+        "始めたが",
+        "最後"
+      ],
+      "star": 1,
+      "post": "朝まで帰ってこない。",
+      "vi": "Anh ta một khi đã bắt đầu uống rượu thì đến sáng mới về."
+    }
+  },
+  "n1-018": {
+    "drills": [
+      {
+        "q": "百年前の人々は、人間が月へ行くなど想像（　）しなかっただろう。",
+        "options": [
+          "かたがた",
+          "ずくめ",
+          "だに",
+          "なりに"
+        ],
+        "answer": 2,
+        "vi": "Người của một trăm năm trước có lẽ thậm chí chưa từng tưởng tượng con người sẽ lên mặt trăng."
+      },
+      {
+        "q": "あの事故のことは、思い出す（　）身震いがする。",
+        "options": [
+          "だに",
+          "がてら",
+          "ずくめ",
+          "かたわら"
+        ],
+        "answer": 0,
+        "vi": "Chuyện tai nạn đó, chỉ cần nhớ lại thôi tôi cũng rùng mình."
+      }
+    ],
+    "order": {
+      "pre": "家族を失うなんて、",
+      "parts": [
+        "考える",
+        "だに",
+        "恐ろしい",
+        "ことだ"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Mất đi gia đình ư, chỉ nghĩ đến thôi cũng thấy khủng khiếp."
+    }
+  },
+  "n1-019": {
+    "drills": [
+      {
+        "q": "この契約書の内容は、一字（　）変更することは許されない。",
+        "options": [
+          "ずくめ",
+          "たりとも",
+          "ごとき",
+          "がてら"
+        ],
+        "answer": 1,
+        "vi": "Nội dung bản hợp đồng này không được phép thay đổi dù chỉ một chữ."
+      },
+      {
+        "q": "選手たちは決勝戦で、一点（　）相手に与えなかった。",
+        "options": [
+          "たりとも",
+          "かたわら",
+          "ならでは",
+          "めく"
+        ],
+        "answer": 0,
+        "vi": "Trong trận chung kết, các cầu thủ không để đối phương ghi dù chỉ một điểm."
+      }
+    ],
+    "order": {
+      "pre": "この工場では機械を",
+      "parts": [
+        "一秒",
+        "たりとも",
+        "止める",
+        "わけには"
+      ],
+      "star": 2,
+      "post": "いかない。",
+      "vi": "Ở nhà máy này không thể dừng máy dù chỉ một giây."
+    }
+  },
+  "n1-020": {
+    "drills": [
+      {
+        "q": "国の代表（　）者は、言動に責任を持たなければならない。",
+        "options": [
+          "なりの",
+          "めいた",
+          "ずくめの",
+          "たる"
+        ],
+        "answer": 3,
+        "vi": "Đã là người đại diện cho quốc gia thì phải chịu trách nhiệm về lời nói và hành động."
+      },
+      {
+        "q": "裁判官（　）者が、私情で判断を下してはならない。",
+        "options": [
+          "あっての",
+          "たる",
+          "なりの",
+          "まみれの"
+        ],
+        "answer": 1,
+        "vi": "Đã là thẩm phán thì không được phán xử theo tình cảm cá nhân."
+      }
+    ],
+    "order": {
+      "pre": "組織の",
+      "parts": [
+        "指導者",
+        "たる",
+        "もの",
+        "常に"
+      ],
+      "star": 0,
+      "post": "冷静でなければならない。",
+      "vi": "Đã là người lãnh đạo tổ chức thì luôn phải bình tĩnh."
+    }
+  },
+  "n1-021": {
+    "drills": [
+      {
+        "q": "満員電車の中で、乗客たちは押し（　）押されつしながら耐えていた。",
+        "options": [
+          "ては",
+          "たり",
+          "がてら",
+          "つ"
+        ],
+        "answer": 3,
+        "vi": "Trong chuyến tàu chật cứng, hành khách vừa chen vừa bị chen, cố chịu đựng."
+      },
+      {
+        "q": "霧の中、遠くの山頂が見え（　）隠れつしていた。",
+        "options": [
+          "ては",
+          "つ",
+          "たり",
+          "ながら"
+        ],
+        "answer": 1,
+        "vi": "Trong sương mù, đỉnh núi xa lúc ẩn lúc hiện."
+      }
+    ],
+    "order": {
+      "pre": "細い山道を",
+      "parts": [
+        "二台の",
+        "車が",
+        "抜きつ",
+        "抜かれつ"
+      ],
+      "star": 1,
+      "post": "走っていた。",
+      "vi": "Trên con đường núi hẹp, hai chiếc xe chạy lúc vượt lúc bị vượt."
+    }
+  },
+  "n1-022": {
+    "drills": [
+      {
+        "q": "水道の水を出し（　）にして出かけてしまった。",
+        "options": [
+          "まみれ",
+          "ずくめ",
+          "っぱなし",
+          "がち"
+        ],
+        "answer": 2,
+        "vi": "Tôi lỡ để nước máy chảy nguyên như thế rồi đi ra ngoài."
+      },
+      {
+        "q": "今日のフライトは揺れがひどく、着陸までずっと座り（　）だった。",
+        "options": [
+          "かけ",
+          "っぱなし",
+          "ぎみ",
+          "ずくめ"
+        ],
+        "answer": 1,
+        "vi": "Chuyến bay hôm nay rung lắc dữ dội nên tôi phải ngồi suốt đến lúc hạ cánh."
+      }
+    ],
+    "order": {
+      "pre": "彼には",
+      "parts": [
+        "人から",
+        "借りた",
+        "物を",
+        "借りっぱなしに"
+      ],
+      "star": 3,
+      "post": "する癖がある。",
+      "vi": "Anh ta có tật mượn đồ của người khác rồi cứ thế không trả."
+    }
+  },
+  "n1-023": {
+    "drills": [
+      {
+        "q": "相手が社長（　）新入社員であれ、態度を変えるべきではない。",
+        "options": [
+          "とあれ",
+          "すら",
+          "であれ",
+          "なりと"
+        ],
+        "answer": 2,
+        "vi": "Dù đối phương là giám đốc hay nhân viên mới, cũng không nên thay đổi thái độ."
+      },
+      {
+        "q": "理由が何（　）、締め切りに遅れたことは事実だ。",
+        "options": [
+          "たりとも",
+          "であれ",
+          "ごとき",
+          "とて"
+        ],
+        "answer": 1,
+        "vi": "Dù lý do là gì đi nữa, việc trễ hạn vẫn là sự thật."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "どんな",
+        "仕事で",
+        "あれ",
+        "手を"
+      ],
+      "star": 2,
+      "post": "抜くべきではない。",
+      "vi": "Dù là công việc gì đi nữa cũng không nên làm qua loa."
+    }
+  },
+  "n1-024": {
+    "drills": [
+      {
+        "q": "皆様のますますのご発展を祈念して（　）。",
+        "options": [
+          "たまりません",
+          "やみません",
+          "なりません",
+          "かないません"
+        ],
+        "answer": 1,
+        "vi": "Tôi luôn cầu chúc quý vị ngày càng phát triển."
+      },
+      {
+        "q": "彼女は幼いころから憧れて（　）舞台に、ついに立つことができた。",
+        "options": [
+          "すまない",
+          "いられない",
+          "おかない",
+          "やまない"
+        ],
+        "answer": 3,
+        "vi": "Cuối cùng cô ấy đã được đứng trên sân khấu mà mình luôn khao khát từ nhỏ."
+      }
+    ],
+    "order": {
+      "pre": "この会場には、平和な世界が",
+      "parts": [
+        "訪れる",
+        "ことを",
+        "願って",
+        "やまない"
+      ],
+      "star": 0,
+      "post": "人々が集まった。",
+      "vi": "Hội trường này đã quy tụ những người luôn cầu mong một thế giới hòa bình."
+    }
+  },
+  "n1-025": {
+    "drills": [
+      {
+        "q": "好天（　）、週末の行楽地は大勢の人出となった。",
+        "options": [
+          "にひきかえ",
+          "をよそに",
+          "と相まって",
+          "にもまして"
+        ],
+        "answer": 2,
+        "vi": "Cộng thêm thời tiết đẹp, các điểm vui chơi cuối tuần đông nghịt người."
+      },
+      {
+        "q": "新しい監督の采配が選手の成長（　）、チームは快進撃を続けている。",
+        "options": [
+          "と相まって",
+          "とあって",
+          "ときたら",
+          "といえども"
+        ],
+        "answer": 0,
+        "vi": "Sự chỉ đạo của huấn luyện viên mới kết hợp với sự trưởng thành của cầu thủ, đội bóng liên tục thắng như chẻ tre."
+      }
+    ],
+    "order": {
+      "pre": "低金利",
+      "parts": [
+        "政策と",
+        "円安が",
+        "相まって",
+        "不動産価格が"
+      ],
+      "star": 1,
+      "post": "急騰した。",
+      "vi": "Chính sách lãi suất thấp cộng hưởng với đồng yên yếu khiến giá bất động sản tăng vọt."
+    }
+  },
+  "n1-026": {
+    "drills": [
+      {
+        "q": "人気アイドルが出演する（　）、チケットは発売と同時に完売した。",
+        "options": [
+          "といえども",
+          "ときたら",
+          "とあれば",
+          "とあって"
+        ],
+        "answer": 3,
+        "vi": "Vì có thần tượng nổi tiếng biểu diễn nên vé bán hết ngay khi mở bán."
+      },
+      {
+        "q": "初めての海外旅行（　）、娘は前の晩からはしゃいでいた。",
+        "options": [
+          "とあって",
+          "ならでは",
+          "たりとも",
+          "ごとき"
+        ],
+        "answer": 0,
+        "vi": "Vì là chuyến du lịch nước ngoài đầu tiên nên con gái tôi háo hức từ tối hôm trước."
+      }
+    ],
+    "order": {
+      "pre": "今日は",
+      "parts": [
+        "給料日",
+        "とあって",
+        "駅前の",
+        "居酒屋は"
+      ],
+      "star": 2,
+      "post": "どこも満員だ。",
+      "vi": "Hôm nay là ngày lĩnh lương nên quán nhậu trước ga đâu đâu cũng kín chỗ."
+    }
+  },
+  "n1-027": {
+    "drills": [
+      {
+        "q": "大臣（　）、法律に違反すれば処罰される。",
+        "options": [
+          "とあって",
+          "といえども",
+          "ときたら",
+          "ともなると"
+        ],
+        "answer": 1,
+        "vi": "Dù là bộ trưởng đi nữa, vi phạm pháp luật thì cũng bị xử phạt."
+      },
+      {
+        "q": "冬（　）、この地方では雪が降ることはめったにない。",
+        "options": [
+          "ならでは",
+          "たる",
+          "ずくめ",
+          "といえども"
+        ],
+        "answer": 3,
+        "vi": "Dù là mùa đông, ở vùng này hiếm khi có tuyết rơi."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "親しい",
+        "友人",
+        "といえども",
+        "守るべき"
+      ],
+      "star": 3,
+      "post": "礼儀はある。",
+      "vi": "Dù là bạn thân đi nữa thì vẫn có những phép lịch sự cần giữ."
+    }
+  },
+  "n1-028": {
+    "drills": [
+      {
+        "q": "うちの部長（　）、会議の時間を守ったためしがない。",
+        "options": [
+          "ときたら",
+          "たるもの",
+          "なりに",
+          "とあって"
+        ],
+        "answer": 0,
+        "vi": "Nói đến trưởng phòng của chúng tôi thì chưa bao giờ đúng giờ họp cả."
+      },
+      {
+        "q": "最近の電車（　）、遅れてばかりで本当に困る。",
+        "options": [
+          "ならでは",
+          "はおろか",
+          "ときたら",
+          "ごとき"
+        ],
+        "answer": 2,
+        "vi": "Nói đến tàu điện dạo này thì toàn bị trễ, thật là khổ."
+      }
+    ],
+    "order": {
+      "pre": "弟の部屋",
+      "parts": [
+        "ときたら",
+        "服や",
+        "雑誌が",
+        "散らかり"
+      ],
+      "star": 0,
+      "post": "放題だ。",
+      "vi": "Nói đến phòng của em trai tôi thì quần áo, tạp chí vứt bừa bãi khắp nơi."
+    }
+  },
+  "n1-029": {
+    "drills": [
+      {
+        "q": "お疲れの（　）恐縮ですが、こちらの書類にご署名をお願いします。",
+        "options": [
+          "ものを",
+          "あまり",
+          "ところを",
+          "かたがた"
+        ],
+        "answer": 2,
+        "vi": "Thật ngại khi làm phiền lúc anh đang mệt, nhưng xin anh ký vào giấy tờ này."
+      },
+      {
+        "q": "居眠りをしている（　）、先生に見つかってしまった。",
+        "options": [
+          "ところを",
+          "がてら",
+          "なり",
+          "そばから"
+        ],
+        "answer": 0,
+        "vi": "Đang lúc ngủ gật thì tôi bị thầy giáo bắt gặp."
+      }
+    ],
+    "order": {
+      "pre": "本日は",
+      "parts": [
+        "お足元の",
+        "悪い",
+        "ところを",
+        "お集まり"
+      ],
+      "star": 1,
+      "post": "いただき、ありがとうございます。",
+      "vi": "Hôm nay, cảm ơn quý vị đã đến dự trong lúc thời tiết xấu, đường đi khó khăn."
+    }
+  },
+  "n1-030": {
+    "drills": [
+      {
+        "q": "あの老舗旅館が倒産する（　）、地元の人々は驚きを隠せなかった。",
+        "options": [
+          "ところを",
+          "とは",
+          "ばかりに",
+          "ときたら"
+        ],
+        "answer": 1,
+        "vi": "Không ngờ lữ quán lâu đời đó lại phá sản, người dân địa phương không giấu được sự ngạc nhiên."
+      },
+      {
+        "q": "一人でこれだけの料理を作った（　）、本当に驚いた。",
+        "options": [
+          "ものを",
+          "がてら",
+          "とは",
+          "なり"
+        ],
+        "answer": 2,
+        "vi": "Không ngờ một mình anh ấy nấu được nhiều món như thế này, tôi thật sự ngạc nhiên."
+      }
+    ],
+    "order": {
+      "pre": "こんな",
+      "parts": [
+        "簡単な",
+        "問題を",
+        "間違える",
+        "とは"
+      ],
+      "star": 3,
+      "post": "情けない。",
+      "vi": "Không ngờ lại làm sai một bài dễ như thế này, thật đáng hổ thẹn."
+    }
+  },
+  "n1-031": {
+    "drills": [
+      {
+        "q": "満点は取れ（　）、平均点以上は取りたい。",
+        "options": [
+          "ずにはおかない",
+          "ずじまいで",
+          "ないではすまない",
+          "ないまでも"
+        ],
+        "answer": 3,
+        "vi": "Dù không được điểm tối đa thì ít nhất tôi cũng muốn đạt trên điểm trung bình."
+      },
+      {
+        "q": "専門家ほどでは（　）、彼もかなりの知識を持っている。",
+        "options": [
+          "ないまでも",
+          "ないばかりか",
+          "ないことには",
+          "なくして"
+        ],
+        "answer": 0,
+        "vi": "Dù không đến mức chuyên gia, anh ấy cũng có kiến thức khá sâu."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "海外旅行とは",
+        "言わない",
+        "までも",
+        "たまには"
+      ],
+      "star": 2,
+      "post": "温泉にでも行きたい。",
+      "vi": "Không dám nói đến du lịch nước ngoài, nhưng thỉnh thoảng tôi cũng muốn đi suối nước nóng chẳng hạn."
+    }
+  },
+  "n1-032": {
+    "drills": [
+      {
+        "q": "彼は生まれ（　）にして、優れた音楽の才能に恵まれていた。",
+        "options": [
+          "ずくめ",
+          "ながら",
+          "がてら",
+          "まみれ"
+        ],
+        "answer": 1,
+        "vi": "Anh ấy ngay từ khi sinh ra đã được trời phú tài năng âm nhạc xuất sắc."
+      },
+      {
+        "q": "オンライン会議なら、自宅に居（　）にして海外の会議に参加できる。",
+        "options": [
+          "がてら",
+          "つつ",
+          "かたわら",
+          "ながら"
+        ],
+        "answer": 3,
+        "vi": "Nếu là họp trực tuyến thì vẫn ở nhà mà có thể tham gia hội nghị ở nước ngoài."
+      }
+    ],
+    "order": {
+      "pre": "その老人は涙",
+      "parts": [
+        "ながらに",
+        "戦争の",
+        "悲惨さを",
+        "語り"
+      ],
+      "star": 0,
+      "post": "始めた。",
+      "vi": "Ông lão vừa rơi nước mắt vừa bắt đầu kể về sự thảm khốc của chiến tranh."
+    }
+  },
+  "n1-033": {
+    "drills": [
+      {
+        "q": "経営陣の決断（　）、この改革は実現しなかった。",
+        "options": [
+          "あっての",
+          "なくして",
+          "いかんで",
+          "ずくめで"
+        ],
+        "answer": 1,
+        "vi": "Nếu không có quyết định của ban lãnh đạo thì cuộc cải cách này đã không thành hiện thực."
+      },
+      {
+        "q": "社員一人一人の意識改革（　）、会社の再建はあり得ない。",
+        "options": [
+          "にひきかえ",
+          "ならでは",
+          "とあって",
+          "なくしては"
+        ],
+        "answer": 3,
+        "vi": "Nếu không có sự thay đổi nhận thức của từng nhân viên thì không thể tái thiết công ty."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "地域の",
+        "理解",
+        "なくして",
+        "新しい"
+      ],
+      "star": 3,
+      "post": "施設の建設は進められない。",
+      "vi": "Không có sự thấu hiểu của địa phương thì không thể tiến hành xây dựng cơ sở mới."
+    }
+  },
+  "n1-034": {
+    "drills": [
+      {
+        "q": "その男は警官の姿を見る（　）、走って逃げ出した。",
+        "options": [
+          "なりに",
+          "かたわら",
+          "なり",
+          "がてら"
+        ],
+        "answer": 2,
+        "vi": "Gã đàn ông vừa thấy bóng cảnh sát là liền bỏ chạy."
+      },
+      {
+        "q": "父は受話器を置く（　）、黙って部屋を出ていった。",
+        "options": [
+          "そばから",
+          "かたがた",
+          "ずくめ",
+          "なり"
+        ],
+        "answer": 3,
+        "vi": "Bố tôi vừa đặt ống nghe xuống là lặng lẽ rời khỏi phòng."
+      }
+    ],
+    "order": {
+      "pre": "娘は",
+      "parts": [
+        "学校から",
+        "帰ってくる",
+        "なり",
+        "自分の"
+      ],
+      "star": 1,
+      "post": "部屋に閉じこもった。",
+      "vi": "Con gái tôi vừa đi học về là liền nhốt mình trong phòng."
+    }
+  },
+  "n1-035": {
+    "drills": [
+      {
+        "q": "新人は新人（　）、精一杯努力している。",
+        "options": [
+          "なりに",
+          "ながらに",
+          "ごとく",
+          "ずくめで"
+        ],
+        "answer": 0,
+        "vi": "Người mới thì cũng đang nỗ lực hết sức theo cách của người mới."
+      },
+      {
+        "q": "彼は彼（　）考えがあって、あの決断をしたのだろう。",
+        "options": [
+          "まみれの",
+          "めいた",
+          "なりの",
+          "ずくめの"
+        ],
+        "answer": 2,
+        "vi": "Chắc anh ấy có suy nghĩ riêng của mình nên mới đưa ra quyết định đó."
+      }
+    ],
+    "order": {
+      "pre": "高い給料は払えないが、",
+      "parts": [
+        "小さな",
+        "会社には",
+        "会社なりの",
+        "良さが"
+      ],
+      "star": 2,
+      "post": "ある。",
+      "vi": "Không trả được lương cao, nhưng công ty nhỏ cũng có cái hay riêng của công ty nhỏ."
+    }
+  },
+  "n1-036": {
+    "drills": [
+      {
+        "q": "現場の実態（　）、マニュアルを全面的に見直した。",
+        "options": [
+          "にひきかえ",
+          "に即して",
+          "をよそに",
+          "はおろか"
+        ],
+        "answer": 1,
+        "vi": "Dựa theo thực trạng ở hiện trường, chúng tôi đã xem lại toàn bộ sổ tay hướng dẫn."
+      },
+      {
+        "q": "時代の変化（　）制度を作らなければ、若者の支持は得られない。",
+        "options": [
+          "にたえない",
+          "に足る",
+          "に即した",
+          "と相まった"
+        ],
+        "answer": 2,
+        "vi": "Nếu không xây dựng chế độ phù hợp với sự thay đổi của thời đại thì sẽ không nhận được sự ủng hộ của giới trẻ."
+      }
+    ],
+    "order": {
+      "pre": "企業は",
+      "parts": [
+        "消費者の",
+        "ニーズに",
+        "即した",
+        "商品を"
+      ],
+      "star": 0,
+      "post": "開発すべきだ。",
+      "vi": "Doanh nghiệp nên phát triển sản phẩm phù hợp với nhu cầu của người tiêu dùng."
+    }
+  },
+  "n1-037": {
+    "drills": [
+      {
+        "q": "彼の演説は差別的な表現が多く、聞く（　）ものだった。",
+        "options": [
+          "ならではの",
+          "に足る",
+          "めいた",
+          "にたえない"
+        ],
+        "answer": 3,
+        "vi": "Bài diễn thuyết của ông ta đầy những cách diễn đạt phân biệt đối xử, nghe không nổi."
+      },
+      {
+        "q": "このような賞をいただけるとは、喜び（　）。",
+        "options": [
+          "にたえません",
+          "に足りません",
+          "までもありません",
+          "極まりません"
+        ],
+        "answer": 0,
+        "vi": "Được nhận giải thưởng như thế này, tôi vô cùng vui mừng."
+      }
+    ],
+    "order": {
+      "pre": "事故現場は",
+      "parts": [
+        "正視",
+        "するに",
+        "たえない",
+        "ほど"
+      ],
+      "star": 1,
+      "post": "悲惨な状況だった。",
+      "vi": "Hiện trường vụ tai nạn thảm khốc đến mức không thể nhìn thẳng."
+    }
+  },
+  "n1-038": {
+    "drills": [
+      {
+        "q": "彼の主張には、信じる（　）根拠がない。",
+        "options": [
+          "にたえない",
+          "に足る",
+          "までもない",
+          "極まる"
+        ],
+        "answer": 1,
+        "vi": "Lập luận của anh ta không có căn cứ đủ để tin."
+      },
+      {
+        "q": "この作品は、世界に誇る（　）日本映画の傑作だ。",
+        "options": [
+          "にたえない",
+          "ずくめの",
+          "に足る",
+          "まじき"
+        ],
+        "answer": 2,
+        "vi": "Tác phẩm này là kiệt tác của điện ảnh Nhật Bản, đáng để tự hào với thế giới."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "彼は",
+        "部下の",
+        "尊敬に",
+        "足る"
+      ],
+      "star": 3,
+      "post": "上司だ。",
+      "vi": "Anh ấy là người cấp trên đáng được cấp dưới kính trọng."
+    }
+  },
+  "n1-039": {
+    "drills": [
+      {
+        "q": "去年の大盛況（　）、今年のイベントは客足が伸びなかった。",
+        "options": [
+          "と相まって",
+          "に即して",
+          "とあって",
+          "にひきかえ"
+        ],
+        "answer": 3,
+        "vi": "Trái ngược với sự thành công rực rỡ năm ngoái, sự kiện năm nay không thu hút được nhiều khách."
+      },
+      {
+        "q": "前の担当者が丁寧だったの（　）、今度の担当者はどうも対応が雑だ。",
+        "options": [
+          "にひきかえ",
+          "をよそに",
+          "はおろか",
+          "をおいて"
+        ],
+        "answer": 0,
+        "vi": "Trái với người phụ trách trước rất chu đáo, người phụ trách lần này xử lý có vẻ cẩu thả."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "何でも",
+        "すぐ捨てる",
+        "私に",
+        "ひきかえ"
+      ],
+      "star": 0,
+      "post": "母は物を大切に使う。",
+      "vi": "Trái ngược với tôi cái gì cũng vứt ngay, mẹ tôi dùng đồ rất cẩn thận."
+    }
+  },
+  "n1-040": {
+    "drills": [
+      {
+        "q": "この村には、コンビニ（　）スーパーすらない。",
+        "options": [
+          "にひきかえ",
+          "と相まって",
+          "はおろか",
+          "をよそに"
+        ],
+        "answer": 2,
+        "vi": "Ngôi làng này đến siêu thị còn không có, nói gì đến cửa hàng tiện lợi."
+      },
+      {
+        "q": "彼は英語（　）、日本語の敬語もまともに使えない。",
+        "options": [
+          "はおろか",
+          "ともなると",
+          "をものともせず",
+          "とあって"
+        ],
+        "answer": 0,
+        "vi": "Anh ta đến kính ngữ tiếng Nhật còn dùng không ra hồn, nói gì đến tiếng Anh."
+      }
+    ],
+    "order": {
+      "pre": "新入社員の頃は、",
+      "parts": [
+        "休日",
+        "はおろか",
+        "睡眠時間",
+        "さえ"
+      ],
+      "star": 2,
+      "post": "十分に取れなかった。",
+      "vi": "Hồi mới vào công ty, đến thời gian ngủ còn không đủ, nói gì đến ngày nghỉ."
+    }
+  },
+  "n1-041": {
+    "drills": [
+      {
+        "q": "患者の秘密を漏らすなど、医療従事者にある（　）ことだ。",
+        "options": [
+          "べき",
+          "まじき",
+          "ごとき",
+          "たる"
+        ],
+        "answer": 1,
+        "vi": "Tiết lộ bí mật của bệnh nhân là điều không thể chấp nhận ở người làm nghề y."
+      },
+      {
+        "q": "弱い立場の人を利用するとは、許す（　）行為だ。",
+        "options": [
+          "ごとき",
+          "めいた",
+          "ならではの",
+          "まじき"
+        ],
+        "answer": 3,
+        "vi": "Lợi dụng người yếu thế là hành vi không thể tha thứ."
+      }
+    ],
+    "order": {
+      "pre": "公の場で差別的な発言をするのは、",
+      "parts": [
+        "政治家",
+        "として",
+        "ある",
+        "まじき"
+      ],
+      "star": 3,
+      "post": "行為だ。",
+      "vi": "Phát ngôn phân biệt đối xử nơi công cộng là hành vi không thể chấp nhận ở một chính trị gia."
+    }
+  },
+  "n1-042": {
+    "drills": [
+      {
+        "q": "結果は分かりきっているので、わざわざ確認する（　）。",
+        "options": [
+          "にかたくない",
+          "ずにはおかない",
+          "までもない",
+          "極まりない"
+        ],
+        "answer": 2,
+        "vi": "Kết quả đã quá rõ nên không cần phải mất công kiểm tra."
+      },
+      {
+        "q": "改めて説明する（　）、この計画の目的は利益の追求ではない。",
+        "options": [
+          "までもなく",
+          "かたわら",
+          "が早いか",
+          "そばから"
+        ],
+        "answer": 0,
+        "vi": "Không cần giải thích lại thì ai cũng biết, mục đích của kế hoạch này không phải là theo đuổi lợi nhuận."
+      }
+    ],
+    "order": {
+      "pre": "その程度のことなら、",
+      "parts": [
+        "部長の",
+        "判断を",
+        "仰ぐ",
+        "までもない"
+      ],
+      "star": 1,
+      "post": "だろう。",
+      "vi": "Chuyện cỡ đó thì chắc không cần phải xin ý kiến quyết định của trưởng phòng."
+    }
+  },
+  "n1-043": {
+    "drills": [
+      {
+        "q": "工事現場から帰ってきた夫は、汗と油（　）だった。",
+        "options": [
+          "ずくめ",
+          "めき",
+          "がてら",
+          "まみれ"
+        ],
+        "answer": 3,
+        "vi": "Chồng tôi đi công trường về người lấm lem mồ hôi và dầu mỡ."
+      },
+      {
+        "q": "その政治家は、金（　）の政治を変えると約束した。",
+        "options": [
+          "まみれ",
+          "ながら",
+          "めいた",
+          "ならでは"
+        ],
+        "answer": 0,
+        "vi": "Chính trị gia đó hứa sẽ thay đổi nền chính trị nhuốm đầy tiền bạc."
+      }
+    ],
+    "order": {
+      "pre": "雨の中の試合で、",
+      "parts": [
+        "選手たちの",
+        "ユニフォームは",
+        "汗と泥",
+        "まみれに"
+      ],
+      "star": 2,
+      "post": "なった。",
+      "vi": "Trong trận đấu dưới mưa, đồng phục của các cầu thủ lấm lem mồ hôi và bùn đất."
+    }
+  },
+  "n1-044": {
+    "drills": [
+      {
+        "q": "彼女は謎（　）微笑みを浮かべて、何も答えなかった。",
+        "options": [
+          "まみれの",
+          "めいた",
+          "ずくめの",
+          "がちな"
+        ],
+        "answer": 1,
+        "vi": "Cô ấy nở một nụ cười đầy bí ẩn và không trả lời gì."
+      },
+      {
+        "q": "上司の言葉には、どこか脅し（　）響きがあった。",
+        "options": [
+          "ずくめの",
+          "まみれの",
+          "ながらの",
+          "めいた"
+        ],
+        "answer": 3,
+        "vi": "Lời của cấp trên có phần nghe như mang giọng đe dọa."
+      }
+    ],
+    "order": {
+      "pre": "彼は",
+      "parts": [
+        "言い訳",
+        "めいた",
+        "ことばかり",
+        "言って"
+      ],
+      "star": 0,
+      "post": "反省する様子がない。",
+      "vi": "Anh ta toàn nói những điều nghe như biện minh, chẳng có vẻ gì hối lỗi."
+    }
+  },
+  "n1-045": {
+    "drills": [
+      {
+        "q": "この旅館は料理（　）、露天風呂からの眺めが素晴らしい。",
+        "options": [
+          "はおろか",
+          "にひきかえ",
+          "もさることながら",
+          "をものともせず"
+        ],
+        "answer": 2,
+        "vi": "Lữ quán này đồ ăn ngon đã đành, cảnh nhìn từ bồn tắm lộ thiên còn tuyệt vời hơn."
+      },
+      {
+        "q": "新製品は性能（　）、デザインの良さでも若者の人気を集めている。",
+        "options": [
+          "もさることながら",
+          "をよそに",
+          "を限りに",
+          "にひきかえ"
+        ],
+        "answer": 0,
+        "vi": "Sản phẩm mới tính năng tốt đã đành, thiết kế đẹp cũng thu hút giới trẻ."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "本人の",
+        "才能も",
+        "さることながら",
+        "周囲の"
+      ],
+      "star": 1,
+      "post": "支えが大きかった。",
+      "vi": "Tài năng của bản thân đã đành, sự hỗ trợ của những người xung quanh cũng đóng vai trò lớn."
+    }
+  },
+  "n1-046": {
+    "drills": [
+      {
+        "q": "あと五分早く家を出れば間に合った（　）、寝坊したせいで飛行機に乗り遅れた。",
+        "options": [
+          "がてら",
+          "ものを",
+          "ばかりか",
+          "なり"
+        ],
+        "answer": 1,
+        "vi": "Giá mà ra khỏi nhà sớm hơn năm phút thì đã kịp, vậy mà vì ngủ quên tôi đã lỡ chuyến bay."
+      },
+      {
+        "q": "言ってくれれば手伝った（　）、なぜ黙っていたのか。",
+        "options": [
+          "ものの",
+          "もので",
+          "ものなら",
+          "ものを"
+        ],
+        "answer": 3,
+        "vi": "Giá mà cậu nói thì tớ đã giúp rồi, sao lại im lặng?"
+      }
+    ],
+    "order": {
+      "pre": "保険に",
+      "parts": [
+        "入って",
+        "おけば",
+        "安心だった",
+        "ものを"
+      ],
+      "star": 0,
+      "post": "彼は加入していなかった。",
+      "vi": "Giá mà mua bảo hiểm thì đã yên tâm, vậy mà anh ấy lại không tham gia."
+    }
+  },
+  "n1-047": {
+    "drills": [
+      {
+        "q": "その歌手が舞台に現れる（　）、観客から大きな歓声が上がった。",
+        "options": [
+          "かたわら",
+          "とあって",
+          "ものを",
+          "や否や"
+        ],
+        "answer": 3,
+        "vi": "Ca sĩ đó vừa xuất hiện trên sân khấu là khán giả reo hò vang dội."
+      },
+      {
+        "q": "首相の辞任が報じられる（　）、株価が急落した。",
+        "options": [
+          "そばから",
+          "や否や",
+          "がてら",
+          "ながらに"
+        ],
+        "answer": 1,
+        "vi": "Tin thủ tướng từ chức vừa được đưa ra là giá cổ phiếu lao dốc."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "ドアが",
+        "開く",
+        "や否や",
+        "乗客が"
+      ],
+      "star": 2,
+      "post": "一斉に降りてきた。",
+      "vi": "Cửa vừa mở là hành khách đồng loạt bước xuống."
+    }
+  },
+  "n1-048": {
+    "drills": [
+      {
+        "q": "この難しい手術ができる医者は、彼（　）ほかにいない。",
+        "options": [
+          "を皮切りに",
+          "をおいて",
+          "はおろか",
+          "にひきかえ"
+        ],
+        "answer": 1,
+        "vi": "Ngoài anh ấy ra không có bác sĩ nào làm được ca phẫu thuật khó này."
+      },
+      {
+        "q": "日本で最も美しい山といえば、富士山（　）ほかにはないだろう。",
+        "options": [
+          "を限りに",
+          "を皮切りに",
+          "をものともせず",
+          "をおいて"
+        ],
+        "answer": 3,
+        "vi": "Nói đến ngọn núi đẹp nhất Nhật Bản thì ngoài núi Phú Sĩ ra chắc không có ngọn nào khác."
+      }
+    ],
+    "order": {
+      "pre": "この地域の再開発を",
+      "parts": [
+        "任せられる",
+        "企業は",
+        "あの会社を",
+        "おいて"
+      ],
+      "star": 3,
+      "post": "ほかにない。",
+      "vi": "Doanh nghiệp có thể giao phó việc tái phát triển khu vực này thì ngoài công ty đó ra không có ai khác."
+    }
+  },
+  "n1-049": {
+    "drills": [
+      {
+        "q": "本日（　）、当店のポイントカードの受付を終了いたします。",
+        "options": [
+          "を皮切りに",
+          "をおいて",
+          "を限りに",
+          "をもとに"
+        ],
+        "answer": 2,
+        "vi": "Kể từ hôm nay, cửa hàng chúng tôi sẽ ngừng nhận thẻ tích điểm."
+      },
+      {
+        "q": "遭難者は声（　）助けを求めて叫び続けた。",
+        "options": [
+          "を限りに",
+          "をおいて",
+          "を皮切りに",
+          "をよそに"
+        ],
+        "answer": 0,
+        "vi": "Người gặp nạn gào thét hết cỡ để cầu cứu."
+      }
+    ],
+    "order": {
+      "pre": "この路線は",
+      "parts": [
+        "来年三月",
+        "を限りに",
+        "廃止される",
+        "ことが"
+      ],
+      "star": 1,
+      "post": "決まった。",
+      "vi": "Đã có quyết định tuyến đường này sẽ bị bãi bỏ sau tháng ba năm sau."
+    }
+  },
+  "n1-050": {
+    "drills": [
+      {
+        "q": "社長のあいさつ（　）、記念式典が始まった。",
+        "options": [
+          "を限りに",
+          "をおいて",
+          "を禁じ得ず",
+          "を皮切りに"
+        ],
+        "answer": 3,
+        "vi": "Mở đầu bằng lời chào của giám đốc, buổi lễ kỷ niệm bắt đầu."
+      },
+      {
+        "q": "この映画は、来月の韓国公開（　）、アジア各国で上映される予定だ。",
+        "options": [
+          "を皮切りに",
+          "をものともせず",
+          "にひきかえ",
+          "はおろか"
+        ],
+        "answer": 0,
+        "vi": "Bộ phim này dự kiến bắt đầu công chiếu ở Hàn Quốc vào tháng sau rồi sẽ chiếu ở các nước châu Á."
+      }
+    ],
+    "order": {
+      "pre": "そのバンドは",
+      "parts": [
+        "札幌",
+        "公演を",
+        "皮切りに",
+        "全国"
+      ],
+      "star": 2,
+      "post": "二十都市を回る。",
+      "vi": "Ban nhạc đó sẽ mở màn bằng buổi diễn ở Sapporo rồi đi lưu diễn hai mươi thành phố trên cả nước."
+    }
+  },
+  "n1-051": {
+    "drills": [
+      {
+        "q": "長年の友人の裏切りに、私は怒り（　）。",
+        "options": [
+          "をおいてなかった",
+          "を禁じ得なかった",
+          "を限りにした",
+          "までもなかった"
+        ],
+        "answer": 1,
+        "vi": "Trước sự phản bội của người bạn lâu năm, tôi không kìm được cơn giận."
+      },
+      {
+        "q": "被災地の惨状を伝える映像に、同情（　）。",
+        "options": [
+          "極まりない",
+          "ずくめだ",
+          "までもない",
+          "を禁じ得ない"
+        ],
+        "answer": 3,
+        "vi": "Trước những hình ảnh về cảnh thảm khốc ở vùng thiên tai, tôi không khỏi xót thương."
+      }
+    ],
+    "order": {
+      "pre": "罪のない子どもたちが犠牲に",
+      "parts": [
+        "なった",
+        "ことに",
+        "涙を",
+        "禁じ得ない"
+      ],
+      "star": 0,
+      "post": "。",
+      "vi": "Tôi không cầm được nước mắt khi những đứa trẻ vô tội trở thành nạn nhân."
+    }
+  },
+  "n1-052": {
+    "drills": [
+      {
+        "q": "その登山家は、片足のハンディ（　）、エベレストに登頂した。",
+        "options": [
+          "を限りに",
+          "を禁じ得ず",
+          "をものともせず",
+          "にひきかえ"
+        ],
+        "answer": 2,
+        "vi": "Nhà leo núi đó bất chấp khuyết tật một chân, đã chinh phục đỉnh Everest."
+      },
+      {
+        "q": "選手たちは四十度近い暑さ（　）、最後までボールを追い続けた。",
+        "options": [
+          "をものともせず",
+          "をおいて",
+          "を皮切りに",
+          "はおろか"
+        ],
+        "answer": 0,
+        "vi": "Các cầu thủ bất chấp cái nóng gần bốn mươi độ, tiếp tục đuổi theo quả bóng đến phút cuối."
+      }
+    ],
+    "order": {
+      "pre": "救助隊は",
+      "parts": [
+        "激しい",
+        "余震を",
+        "ものとも",
+        "せず"
+      ],
+      "star": 3,
+      "post": "捜索を続けた。",
+      "vi": "Đội cứu hộ bất chấp những dư chấn dữ dội, vẫn tiếp tục tìm kiếm."
+    }
+  },
+  "n1-053": {
+    "drills": [
+      {
+        "q": "業績の悪化により、その工場は閉鎖（　）。",
+        "options": [
+          "を余儀なくされた",
+          "を禁じ得なかった",
+          "をものともしなかった",
+          "に越したことはなかった"
+        ],
+        "answer": 0,
+        "vi": "Do kết quả kinh doanh xấu đi, nhà máy đó buộc phải đóng cửa."
+      },
+      {
+        "q": "台風の接近で、選手団は帰国の延期（　）。",
+        "options": [
+          "を余儀なくさせた",
+          "を皮切りにした",
+          "を余儀なくされた",
+          "をおしてきた"
+        ],
+        "answer": 2,
+        "vi": "Do bão đến gần, đoàn vận động viên buộc phải hoãn ngày về nước."
+      }
+    ],
+    "order": {
+      "pre": "資金不足のため、",
+      "parts": [
+        "その研究は",
+        "計画の",
+        "大幅な見直しを",
+        "余儀なくされた"
+      ],
+      "star": 1,
+      "post": "。",
+      "vi": "Do thiếu vốn, nghiên cứu đó buộc phải xem xét lại kế hoạch một cách đáng kể."
+    }
+  },
+  "n1-054": {
+    "drills": [
+      {
+        "q": "急激な円高が、多くの輸出企業に事業の縮小を（　）。",
+        "options": [
+          "余儀なくされた",
+          "余儀なくさせた",
+          "禁じ得なかった",
+          "踏まえた"
+        ],
+        "answer": 1,
+        "vi": "Đồng yên tăng giá đột ngột đã buộc nhiều doanh nghiệp xuất khẩu phải thu hẹp hoạt động."
+      },
+      {
+        "q": "主力選手の故障が、チームに戦術の変更を（　）ことになった。",
+        "options": [
+          "余儀なくされる",
+          "ものともしない",
+          "皮切りにする",
+          "余儀なくさせる"
+        ],
+        "answer": 3,
+        "vi": "Chấn thương của cầu thủ chủ lực đã buộc đội phải thay đổi chiến thuật."
+      }
+    ],
+    "order": {
+      "pre": "長引く不況は、",
+      "parts": [
+        "多くの",
+        "中小企業に",
+        "廃業を",
+        "余儀なくさせた"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Suy thoái kéo dài đã buộc nhiều doanh nghiệp vừa và nhỏ phải đóng cửa."
+    }
+  },
+  "n1-055": {
+    "drills": [
+      {
+        "q": "新記録を出さ（　）、彼は毎日十時間の練習を自らに課した。",
+        "options": [
+          "んばかりに",
+          "ずじまいで",
+          "んがために",
+          "ないまでも"
+        ],
+        "answer": 2,
+        "vi": "Để lập kỷ lục mới, anh ấy tự đặt cho mình mỗi ngày tập luyện mười tiếng."
+      },
+      {
+        "q": "生き（　）、彼らは野草まで口にした。",
+        "options": [
+          "んがため",
+          "んばかりに",
+          "ずにはおかず",
+          "たが最後"
+        ],
+        "answer": 0,
+        "vi": "Để sống sót, họ đã ăn cả rau dại."
+      }
+    ],
+    "order": {
+      "pre": "彼は家族を",
+      "parts": [
+        "養わんが",
+        "ために",
+        "深夜まで",
+        "働き続けた"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Anh ấy làm việc đến tận khuya để nuôi gia đình."
+    }
+  },
+  "n1-056": {
+    "drills": [
+      {
+        "q": "優勝が決まった瞬間、選手たちは泣き出さ（　）の表情を浮かべた。",
+        "options": [
+          "んがため",
+          "ずじまい",
+          "ないまで",
+          "んばかり"
+        ],
+        "answer": 3,
+        "vi": "Khoảnh khắc chức vô địch được định đoạt, các cầu thủ có vẻ mặt như sắp bật khóc."
+      },
+      {
+        "q": "会場は、あふれ（　）の観客で埋め尽くされた。",
+        "options": [
+          "とばかり",
+          "んばかり",
+          "んがため",
+          "ずくめ"
+        ],
+        "answer": 1,
+        "vi": "Hội trường chật kín khán giả như muốn tràn ra ngoài."
+      }
+    ],
+    "order": {
+      "pre": "彼女は",
+      "parts": [
+        "今にも",
+        "泣き出さ",
+        "んばかりの",
+        "顔で"
+      ],
+      "star": 0,
+      "post": "立っていた。",
+      "vi": "Cô ấy đứng đó với gương mặt như sắp bật khóc đến nơi."
+    }
+  },
+  "n1-057": {
+    "drills": [
+      {
+        "q": "部長は「もう聞きたくない」（　）、席を立ってしまった。",
+        "options": [
+          "とばかりに",
+          "とあれば",
+          "ときたら",
+          "ともなると"
+        ],
+        "answer": 0,
+        "vi": "Trưởng phòng đứng dậy rời ghế như muốn nói \"tôi không muốn nghe nữa\"."
+      },
+      {
+        "q": "バーゲンが始まると、客は待ってました（　）売り場に殺到した。",
+        "options": [
+          "んばかりに",
+          "かと思いきや",
+          "とばかりに",
+          "とあって"
+        ],
+        "answer": 2,
+        "vi": "Khi đợt giảm giá bắt đầu, khách hàng ùa vào quầy như muốn nói \"chờ mãi rồi đây\"."
+      }
+    ],
+    "order": {
+      "pre": "子どもは",
+      "parts": [
+        "ここが",
+        "チャンスだ",
+        "とばかりに",
+        "おやつに"
+      ],
+      "star": 1,
+      "post": "手を伸ばした。",
+      "vi": "Đứa trẻ vươn tay lấy bánh như muốn nói \"cơ hội đây rồi\"."
+    }
+  },
+  "n1-058": {
+    "drills": [
+      {
+        "q": "簡単な試験だ（　）、意外に難しい問題ばかりだった。",
+        "options": [
+          "とばかりに",
+          "と思いきや",
+          "とあれば",
+          "ともなると"
+        ],
+        "answer": 1,
+        "vi": "Cứ tưởng là bài thi dễ, ai ngờ toàn câu khó bất ngờ."
+      },
+      {
+        "q": "雨がやんだ（　）、また激しく降り出した。",
+        "options": [
+          "とばかりに",
+          "からには",
+          "ものなら",
+          "かと思いきや"
+        ],
+        "answer": 3,
+        "vi": "Cứ tưởng mưa đã tạnh, ai ngờ lại đổ mưa nặng hạt."
+      }
+    ],
+    "order": {
+      "pre": "今年の夏は",
+      "parts": [
+        "涼しい",
+        "かと",
+        "思いきや",
+        "連日の"
+      ],
+      "star": 2,
+      "post": "猛暑となった。",
+      "vi": "Cứ tưởng mùa hè năm nay mát mẻ, ai ngờ ngày nào cũng nắng nóng gay gắt."
+    }
+  },
+  "n1-059": {
+    "drills": [
+      {
+        "q": "彼は百キロ（　）荷物を一人で運んでしまった。",
+        "options": [
+          "からする",
+          "きっての",
+          "からある",
+          "なりの"
+        ],
+        "answer": 2,
+        "vi": "Anh ấy một mình khiêng được kiện hàng nặng tới cả trăm ký."
+      },
+      {
+        "q": "彼女は一着五十万円（　）ドレスを、迷わず買った。",
+        "options": [
+          "からする",
+          "きっての",
+          "あっての",
+          "ずくめの"
+        ],
+        "answer": 0,
+        "vi": "Cô ấy không chút do dự mua chiếc váy giá tới năm mươi vạn yên."
+      }
+    ],
+    "order": {
+      "pre": "その寺には",
+      "parts": [
+        "高さ",
+        "十メートル",
+        "からある",
+        "大仏が"
+      ],
+      "star": 3,
+      "post": "安置されている。",
+      "vi": "Ngôi chùa đó có tượng Đại Phật cao tới mười mét."
+    }
+  },
+  "n1-060": {
+    "drills": [
+      {
+        "q": "彼は社内（　）営業マンとして知られている。",
+        "options": [
+          "あっての",
+          "からある",
+          "なりの",
+          "きっての"
+        ],
+        "answer": 3,
+        "vi": "Anh ấy được biết đến là nhân viên kinh doanh giỏi nhất công ty."
+      },
+      {
+        "q": "この旅館は、県内（　）名湯として多くの客を集めている。",
+        "options": [
+          "たりとも",
+          "きっての",
+          "なりとも",
+          "までの"
+        ],
+        "answer": 1,
+        "vi": "Lữ quán này thu hút nhiều khách nhờ là suối nước nóng nổi tiếng nhất tỉnh."
+      }
+    ],
+    "order": {
+      "pre": "彼女は",
+      "parts": [
+        "業界",
+        "きっての",
+        "やり手として",
+        "名が"
+      ],
+      "star": 0,
+      "post": "知られている。",
+      "vi": "Cô ấy nổi tiếng là người tài ba bậc nhất trong ngành."
+    }
+  },
+  "n1-061": {
+    "drills": [
+      {
+        "q": "あんな会社で働き続ける（　）、転職したほうがましだ。",
+        "options": [
+          "くらいなら",
+          "ものなら",
+          "ところで",
+          "ばかりに"
+        ],
+        "answer": 0,
+        "vi": "Nếu phải tiếp tục làm ở công ty như thế thì thà chuyển việc còn hơn."
+      },
+      {
+        "q": "途中でやめる（　）、最初から引き受けないでほしい。",
+        "options": [
+          "からには",
+          "とあれば",
+          "くらいなら",
+          "ことなしに"
+        ],
+        "answer": 2,
+        "vi": "Nếu định bỏ giữa chừng thì thà đừng nhận ngay từ đầu."
+      }
+    ],
+    "order": {
+      "pre": "人に",
+      "parts": [
+        "頭を",
+        "下げる",
+        "くらいなら",
+        "死んだほうが"
+      ],
+      "star": 1,
+      "post": "ましだ。",
+      "vi": "Phải cúi đầu trước người khác thì thà chết còn hơn."
+    }
+  },
+  "n1-062": {
+    "drills": [
+      {
+        "q": "努力を重ねる（　）、夢を実現することはできない。",
+        "options": [
+          "ことだから",
+          "ことなしに",
+          "ことには",
+          "こととて"
+        ],
+        "answer": 1,
+        "vi": "Không nỗ lực bền bỉ thì không thể thực hiện được ước mơ."
+      },
+      {
+        "q": "彼は誰にも相談する（　）、会社を辞めてしまった。",
+        "options": [
+          "ことか",
+          "ものの",
+          "ところを",
+          "ことなしに"
+        ],
+        "answer": 3,
+        "vi": "Anh ấy đã nghỉ việc mà không hỏi ý kiến bất kỳ ai."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "失敗を",
+        "経験する",
+        "ことなしに",
+        "成長は"
+      ],
+      "star": 2,
+      "post": "望めない。",
+      "vi": "Không trải qua thất bại thì khó mong trưởng thành."
+    }
+  },
+  "n1-063": {
+    "drills": [
+      {
+        "q": "彼は遅刻ばかりか、ついには無断欠勤する（　）。",
+        "options": [
+          "までもない",
+          "に足る",
+          "しまつだ",
+          "にかたくない"
+        ],
+        "answer": 2,
+        "vi": "Anh ta không những hay đi muộn mà rốt cuộc còn nghỉ làm không phép."
+      },
+      {
+        "q": "部下に任せたら、書類は間違いだらけで締め切りにも遅れた。まったく（　）だ。",
+        "options": [
+          "このしまつ",
+          "このかぎり",
+          "このあげく",
+          "このすえ"
+        ],
+        "answer": 0,
+        "vi": "Giao cho cấp dưới thì giấy tờ đầy lỗi, lại còn trễ hạn. Thật là ra nông nỗi này."
+      }
+    ],
+    "order": {
+      "pre": "彼は借金を重ね、ついには",
+      "parts": [
+        "親の家",
+        "まで",
+        "売り払う",
+        "しまつだ"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Anh ta nợ nần chồng chất, rốt cuộc còn bán cả nhà của bố mẹ."
+    }
+  },
+  "n1-064": {
+    "drills": [
+      {
+        "q": "旅行中、一度も富士山を見られ（　）だった。",
+        "options": [
+          "ずくめ",
+          "っぱなし",
+          "んばかり",
+          "ずじまい"
+        ],
+        "answer": 3,
+        "vi": "Trong suốt chuyến đi, rốt cuộc tôi chẳng được ngắm núi Phú Sĩ lần nào."
+      },
+      {
+        "q": "結局、彼女の本心は分から（　）に終わった。",
+        "options": [
+          "ないまでも",
+          "ずじまい",
+          "んがため",
+          "ずにはおかない"
+        ],
+        "answer": 1,
+        "vi": "Rốt cuộc tôi đã không hiểu được lòng thật của cô ấy."
+      }
+    ],
+    "order": {
+      "pre": "忙しさに追われ、恩師に",
+      "parts": [
+        "お礼の",
+        "手紙を",
+        "出せず",
+        "じまいだった"
+      ],
+      "star": 0,
+      "post": "。",
+      "vi": "Bận rộn quá, rốt cuộc tôi đã không gửi được thư cảm ơn thầy."
+    }
+  },
+  "n1-065": {
+    "drills": [
+      {
+        "q": "連絡先を知らないので、彼女に謝る（　）。",
+        "options": [
+          "すべがない",
+          "しまつだ",
+          "きらいがある",
+          "までもない"
+        ],
+        "answer": 0,
+        "vi": "Vì không biết thông tin liên lạc nên tôi không có cách nào xin lỗi cô ấy."
+      },
+      {
+        "q": "燃え広がる炎を前に、住民はなす（　）立ち尽くしていた。",
+        "options": [
+          "しまつもなく",
+          "ことなしに",
+          "すべもなく",
+          "までもなく"
+        ],
+        "answer": 2,
+        "vi": "Trước ngọn lửa lan rộng, người dân chỉ biết đứng chết lặng, không làm gì được."
+      }
+    ],
+    "order": {
+      "pre": "事故の原因を",
+      "parts": [
+        "今と",
+        "なっては",
+        "確かめる",
+        "すべがない"
+      ],
+      "star": 1,
+      "post": "。",
+      "vi": "Giờ đây không còn cách nào xác minh nguyên nhân vụ tai nạn."
+    }
+  },
+  "n1-066": {
+    "drills": [
+      {
+        "q": "今はただ、患者の回復を祈る（　）です。",
+        "options": [
+          "すら",
+          "のみ",
+          "なり",
+          "とて"
+        ],
+        "answer": 1,
+        "vi": "Giờ đây chỉ còn biết cầu mong bệnh nhân hồi phục."
+      },
+      {
+        "q": "合否を決めるのは、（　）本人の実力のみである。",
+        "options": [
+          "ただし",
+          "たとえ",
+          "たとい",
+          "ただ"
+        ],
+        "answer": 3,
+        "vi": "Thứ quyết định đỗ hay trượt chỉ là thực lực của bản thân."
+      }
+    ],
+    "order": {
+      "pre": "準備は整った。あとは",
+      "parts": [
+        "ただ",
+        "結果を",
+        "待つ",
+        "のみだ"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Mọi thứ đã sẵn sàng. Giờ chỉ còn đợi kết quả."
+    }
+  },
+  "n1-067": {
+    "drills": [
+      {
+        "q": "今から急いだ（　）、最終電車には間に合わないだろう。",
+        "options": [
+          "が最後",
+          "そばから",
+          "ところで",
+          "うえで"
+        ],
+        "answer": 2,
+        "vi": "Bây giờ có vội thì cũng không kịp chuyến tàu cuối đâu."
+      },
+      {
+        "q": "いくら説明し（　）、彼は聞く耳を持たないだろう。",
+        "options": [
+          "たところで",
+          "てからというもの",
+          "たが最後",
+          "てまで"
+        ],
+        "answer": 0,
+        "vi": "Dù giải thích bao nhiêu thì anh ta cũng chẳng chịu nghe."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "過ぎた",
+        "ことを",
+        "後悔した",
+        "ところで"
+      ],
+      "star": 3,
+      "post": "何も変わらない。",
+      "vi": "Có hối tiếc chuyện đã qua thì cũng chẳng thay đổi được gì."
+    }
+  },
+  "n1-068": {
+    "drills": [
+      {
+        "q": "彼は会議が長い（　）資料が多すぎるだの、文句ばかり言う。",
+        "options": [
+          "なり",
+          "であれ",
+          "こそ",
+          "だの"
+        ],
+        "answer": 3,
+        "vi": "Anh ta toàn phàn nàn, nào là họp dài, nào là tài liệu quá nhiều."
+      },
+      {
+        "q": "引っ越しの準備で、ガス（　）電気だのの手続きに追われている。",
+        "options": [
+          "なり",
+          "だの",
+          "であれ",
+          "につけ"
+        ],
+        "answer": 1,
+        "vi": "Vì chuẩn bị chuyển nhà mà tôi bận túi bụi với nào là thủ tục ga, nào là điện."
+      }
+    ],
+    "order": {
+      "pre": "息子は新しい部屋が",
+      "parts": [
+        "狭いだの",
+        "駅から",
+        "遠いだの",
+        "文句を"
+      ],
+      "star": 0,
+      "post": "言い続けている。",
+      "vi": "Con trai tôi cứ than phiền mãi, nào là phòng mới chật, nào là xa ga."
+    }
+  },
+  "n1-069": {
+    "drills": [
+      {
+        "q": "子どもが生まれ（　）、彼はすっかり家庭的になった。",
+        "options": [
+          "てからというもの",
+          "たところで",
+          "たが最後",
+          "てまで"
+        ],
+        "answer": 0,
+        "vi": "Kể từ khi con chào đời, anh ấy trở nên hết mực vì gia đình."
+      },
+      {
+        "q": "祖母が亡くなって（　）、祖父はめっきり口数が減った。",
+        "options": [
+          "からには",
+          "からして",
+          "からというもの",
+          "からこそ"
+        ],
+        "answer": 2,
+        "vi": "Kể từ khi bà mất, ông nói ít hẳn đi."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "携帯電話を",
+        "持つように",
+        "なって",
+        "からというもの"
+      ],
+      "star": 1,
+      "post": "、手紙を書かなくなった。",
+      "vi": "Kể từ khi dùng điện thoại di động, tôi không còn viết thư nữa."
+    }
+  },
+  "n1-070": {
+    "drills": [
+      {
+        "q": "見ず知らずの人のために命をかける。これが勇気（　）。",
+        "options": [
+          "にかたくない",
+          "でなくてなんだろう",
+          "といったところだ",
+          "をおいてない"
+        ],
+        "answer": 1,
+        "vi": "Liều mạng vì một người hoàn toàn xa lạ. Nếu đây không phải là dũng cảm thì là gì?"
+      },
+      {
+        "q": "二人が異国の地で偶然再会したのは、運命（　）。",
+        "options": [
+          "にかたくない",
+          "までのことだ",
+          "といったらない",
+          "でなくてなんだろうか"
+        ],
+        "answer": 3,
+        "vi": "Hai người tình cờ gặp lại nhau nơi đất khách, nếu không phải định mệnh thì là gì?"
+      }
+    ],
+    "order": {
+      "pre": "研究にすべてを捧げた",
+      "parts": [
+        "彼の生涯は",
+        "情熱",
+        "でなくて",
+        "なんだろう"
+      ],
+      "star": 2,
+      "post": "か。",
+      "vi": "Cuộc đời ông, dâng trọn cho nghiên cứu, nếu không phải là đam mê thì là gì?"
+    }
+  },
+  "n1-071": {
+    "drills": [
+      {
+        "q": "その政治家は、自分こそが次の首相にふさわしいと公言して（　）。",
+        "options": [
+          "やまない",
+          "たまらない",
+          "はばからない",
+          "ならない"
+        ],
+        "answer": 2,
+        "vi": "Chính trị gia đó không chút ngần ngại công khai tuyên bố rằng mình mới xứng làm thủ tướng kế tiếp."
+      },
+      {
+        "q": "彼は上司の前でも、会社の方針を批判して（　）。",
+        "options": [
+          "はばからない",
+          "かなわない",
+          "たまらない",
+          "やまない"
+        ],
+        "answer": 0,
+        "vi": "Ngay cả trước mặt cấp trên, anh ấy vẫn không ngần ngại phê phán chính sách công ty."
+      }
+    ],
+    "order": {
+      "pre": "その評論家は",
+      "parts": [
+        "この作品を",
+        "最高傑作だと",
+        "言って",
+        "はばからない"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Nhà phê bình đó không ngần ngại nói rằng tác phẩm này là kiệt tác."
+    }
+  },
+  "n1-072": {
+    "drills": [
+      {
+        "q": "借金をし（　）、高級車を買う必要はないだろう。",
+        "options": [
+          "たところで",
+          "てからというもの",
+          "たが最後",
+          "てまで"
+        ],
+        "answer": 3,
+        "vi": "Đâu cần phải đi vay nợ để mua xe hơi đắt tiền."
+      },
+      {
+        "q": "人を裏切って（　）、出世したいとは思わない。",
+        "options": [
+          "のみ",
+          "まで",
+          "ばかり",
+          "ほど"
+        ],
+        "answer": 1,
+        "vi": "Tôi không muốn thăng tiến đến mức phải phản bội người khác."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "睡眠時間を",
+        "削って",
+        "まで",
+        "やる"
+      ],
+      "star": 0,
+      "post": "べき仕事ではない。",
+      "vi": "Đây không phải công việc đáng làm đến mức phải cắt giảm giờ ngủ."
+    }
+  },
+  "n1-073": {
+    "drills": [
+      {
+        "q": "社長の命令（　）、従わないわけにはいかない。",
+        "options": [
+          "とあれば",
+          "ときたら",
+          "といえども",
+          "とばかりに"
+        ],
+        "answer": 0,
+        "vi": "Nếu là lệnh của giám đốc thì không thể không tuân theo."
+      },
+      {
+        "q": "子どもの命を救うため（　）、親はどんな犠牲も払うだろう。",
+        "options": [
+          "とあって",
+          "ときたら",
+          "とあれば",
+          "とみえて"
+        ],
+        "answer": 2,
+        "vi": "Nếu là để cứu mạng con, cha mẹ sẽ chấp nhận bất cứ hy sinh nào."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "お客様の",
+        "ご要望",
+        "とあれば",
+        "休日でも"
+      ],
+      "star": 1,
+      "post": "対応いたします。",
+      "vi": "Nếu là yêu cầu của quý khách, chúng tôi sẽ đáp ứng cả vào ngày nghỉ."
+    }
+  },
+  "n1-074": {
+    "drills": [
+      {
+        "q": "締め切り直前にパソコンが壊れたときの焦り（　）。",
+        "options": [
+          "といったところだった",
+          "といったらなかった",
+          "にかたくなかった",
+          "までもなかった"
+        ],
+        "answer": 1,
+        "vi": "Cảm giác cuống cuồng khi máy tính hỏng ngay trước hạn chót thì không gì tả nổi."
+      },
+      {
+        "q": "夜中に一人で山道を歩くのは、心細い（　）。",
+        "options": [
+          "ったところだ",
+          "にかたくない",
+          "にたえない",
+          "ったらない"
+        ],
+        "answer": 3,
+        "vi": "Một mình đi đường núi lúc nửa đêm thì thật hết sức trơ trọi, sợ hãi."
+      }
+    ],
+    "order": {
+      "pre": "初めて孫を",
+      "parts": [
+        "抱いた",
+        "ときの",
+        "喜び",
+        "といったらなかった"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Niềm vui khi lần đầu bế cháu thì không gì sánh bằng."
+    }
+  },
+  "n1-075": {
+    "drills": [
+      {
+        "q": "参加者は多くても五十人（　）。",
+        "options": [
+          "といったらない",
+          "にほかならない",
+          "といったところだ",
+          "でなくてなんだろう"
+        ],
+        "answer": 2,
+        "vi": "Số người tham gia nhiều lắm cũng chỉ khoảng năm mươi người."
+      },
+      {
+        "q": "新製品の売れ行きは、まあまあ（　）。",
+        "options": [
+          "といったところだ",
+          "といったらない",
+          "までのことだ",
+          "にかたくない"
+        ],
+        "answer": 0,
+        "vi": "Doanh số sản phẩm mới cũng chỉ ở mức tạm được."
+      }
+    ],
+    "order": {
+      "pre": "この店の",
+      "parts": [
+        "料理は",
+        "味も値段も",
+        "まずまず",
+        "といったところだ"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Món ăn ở quán này, cả vị lẫn giá đều chỉ ở mức tàm tạm."
+    }
+  },
+  "n1-076": {
+    "drills": [
+      {
+        "q": "大企業の社長（　）、休日もゆっくり休めないらしい。",
+        "options": [
+          "ともあろう",
+          "とあって",
+          "とばかりに",
+          "ともなると"
+        ],
+        "answer": 3,
+        "vi": "Một khi đã là giám đốc công ty lớn thì hình như ngày nghỉ cũng không được nghỉ ngơi thong thả."
+      },
+      {
+        "q": "十二月（　）、街はどこもクリスマスの飾りでにぎやかになる。",
+        "options": [
+          "ともあろう",
+          "ともなれば",
+          "なりとも",
+          "といえども"
+        ],
+        "answer": 1,
+        "vi": "Cứ đến tháng mười hai là phố phường đâu đâu cũng rộn ràng đồ trang trí Giáng sinh."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "結婚して",
+        "子どもが",
+        "生まれる",
+        "ともなると"
+      ],
+      "star": 0,
+      "post": "、生活は大きく変わる。",
+      "vi": "Khi đã kết hôn và có con thì cuộc sống thay đổi rất nhiều."
+    }
+  },
+  "n1-077": {
+    "drills": [
+      {
+        "q": "大臣（　）者が、そんな無責任な発言をするとは信じられない。",
+        "options": [
+          "ともあろう",
+          "ともなると",
+          "なりとも",
+          "ならでは"
+        ],
+        "answer": 0,
+        "vi": "Thật không thể tin một người ở cương vị bộ trưởng lại phát ngôn vô trách nhiệm như thế."
+      },
+      {
+        "q": "一流ホテル（　）ところが、客の予約を忘れるなんて。",
+        "options": [
+          "ならではの",
+          "きっての",
+          "ともあろう",
+          "からある"
+        ],
+        "answer": 2,
+        "vi": "Một khách sạn hạng nhất như thế mà lại quên đặt phòng của khách."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "警察官",
+        "ともあろう",
+        "者が",
+        "飲酒運転で"
+      ],
+      "star": 1,
+      "post": "逮捕されるとは。",
+      "vi": "Là cảnh sát mà lại bị bắt vì lái xe khi say rượu."
+    }
+  },
+  "n1-078": {
+    "drills": [
+      {
+        "q": "条件次第では、その仕事を引き受け（　）。",
+        "options": [
+          "ないではいられない",
+          "ないものでもない",
+          "ずにはおかない",
+          "ないまでも"
+        ],
+        "answer": 1,
+        "vi": "Tùy điều kiện, không phải là tôi không thể nhận công việc đó."
+      },
+      {
+        "q": "今から急げば、最終の新幹線に間に合わ（　）。",
+        "options": [
+          "ないではおかない",
+          "ずじまいだ",
+          "ないまでもない",
+          "ないこともない"
+        ],
+        "answer": 3,
+        "vi": "Nếu bây giờ khẩn trương thì không phải là không kịp chuyến tàu cao tốc cuối."
+      }
+    ],
+    "order": {
+      "pre": "彼が",
+      "parts": [
+        "心から",
+        "謝るなら",
+        "許さない",
+        "ものでもない"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Nếu anh ấy thật lòng xin lỗi thì không phải là tôi không tha thứ."
+    }
+  },
+  "n1-079": {
+    "drills": [
+      {
+        "q": "お忙しいとは存じますが、少し（　）お時間をいただけないでしょうか。",
+        "options": [
+          "たりとも",
+          "ずくめ",
+          "なりとも",
+          "すら"
+        ],
+        "answer": 2,
+        "vi": "Tôi biết anh rất bận, nhưng anh có thể dành cho tôi chút thời gian, dù chỉ một ít, được không?"
+      },
+      {
+        "q": "一目（　）、生まれた孫の顔を見たい。",
+        "options": [
+          "なりとも",
+          "たりとも",
+          "ばかりか",
+          "のみか"
+        ],
+        "answer": 0,
+        "vi": "Dù chỉ một lần thôi, tôi cũng muốn được nhìn mặt đứa cháu mới chào đời."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "わずか",
+        "なりとも",
+        "お役に",
+        "立てれば"
+      ],
+      "star": 3,
+      "post": "幸いです。",
+      "vi": "Nếu có thể giúp ích, dù chỉ một chút, thì tôi rất vui."
+    }
+  },
+  "n1-080": {
+    "drills": [
+      {
+        "q": "分からないことがあれば、先生に聞く（　）辞書で調べるなりしなさい。",
+        "options": [
+          "だの",
+          "やら",
+          "とか",
+          "なり"
+        ],
+        "answer": 3,
+        "vi": "Có gì không hiểu thì hoặc hỏi thầy, hoặc tra từ điển đi."
+      },
+      {
+        "q": "好きな料理を選んでください。和食なり洋食（　）、ご自由にどうぞ。",
+        "options": [
+          "だの",
+          "なり",
+          "であれ",
+          "ずつ"
+        ],
+        "answer": 1,
+        "vi": "Xin hãy chọn món mình thích. Món Nhật hay món Âu đều được, tùy ý."
+      }
+    ],
+    "order": {
+      "pre": "直接会うのが無理なら、手紙を",
+      "parts": [
+        "書くなり",
+        "電話を",
+        "するなりして",
+        "気持ちを"
+      ],
+      "star": 0,
+      "post": "伝えなさい。",
+      "vi": "Nếu không thể gặp trực tiếp thì hãy viết thư hoặc gọi điện để bày tỏ tình cảm."
+    }
+  },
+  "n1-081": {
+    "drills": [
+      {
+        "q": "経済が低迷する中（　）、同社は過去最高の利益を上げた。",
+        "options": [
+          "にあって",
+          "にかけて",
+          "に至って",
+          "にひきかえ"
+        ],
+        "answer": 0,
+        "vi": "Giữa lúc kinh tế trì trệ, công ty đó vẫn đạt lợi nhuận cao kỷ lục."
+      },
+      {
+        "q": "異国の地（　）も、彼女は日本の伝統を守り続けた。",
+        "options": [
+          "に至って",
+          "につけ",
+          "にあって",
+          "をもって"
+        ],
+        "answer": 2,
+        "vi": "Dù ở nơi đất khách, cô ấy vẫn tiếp tục gìn giữ truyền thống Nhật Bản."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "国の",
+        "非常事態",
+        "にあっては",
+        "個人の"
+      ],
+      "star": 1,
+      "post": "自由も制限されうる。",
+      "vi": "Trong tình trạng khẩn cấp của quốc gia, tự do cá nhân cũng có thể bị hạn chế."
+    }
+  },
+  "n1-082": {
+    "drills": [
+      {
+        "q": "野党の支持率は軒並み低く、ある党（　）一パーセントにも満たない。",
+        "options": [
+          "に至るまで",
+          "に至っては",
+          "にあって",
+          "をよそに"
+        ],
+        "answer": 1,
+        "vi": "Tỷ lệ ủng hộ các đảng đối lập đều thấp, có đảng thậm chí còn chưa tới một phần trăm."
+      },
+      {
+        "q": "家族は誰も手伝ってくれない。夫（　）、自分の食器さえ片付けない。",
+        "options": [
+          "にあっては",
+          "にもまして",
+          "にとどまらず",
+          "に至っては"
+        ],
+        "answer": 3,
+        "vi": "Chẳng ai trong nhà giúp tôi cả. Đến như chồng tôi thì còn không dọn cả bát đĩa của mình."
+      }
+    ],
+    "order": {
+      "pre": "どの店も値上げしたが、",
+      "parts": [
+        "駅前の",
+        "店に",
+        "至っては",
+        "以前の"
+      ],
+      "star": 2,
+      "post": "倍の値段だ。",
+      "vi": "Cửa hàng nào cũng tăng giá, riêng cửa hàng trước ga thì giá gấp đôi trước kia."
+    }
+  },
+  "n1-083": {
+    "drills": [
+      {
+        "q": "新しい校則は、髪型から靴下の色（　）細かく定められている。",
+        "options": [
+          "に至っては",
+          "をもって",
+          "に至るまで",
+          "にあって"
+        ],
+        "answer": 2,
+        "vi": "Nội quy mới quy định chi tiết từ kiểu tóc cho đến cả màu tất."
+      },
+      {
+        "q": "その事件は、発生から解決（　）十年もの歳月を要した。",
+        "options": [
+          "に至るまでに",
+          "に至っては",
+          "にあっては",
+          "をよそに"
+        ],
+        "answer": 0,
+        "vi": "Vụ án đó mất tới mười năm từ khi xảy ra cho đến khi được giải quyết."
+      }
+    ],
+    "order": {
+      "pre": "この店では、",
+      "parts": [
+        "食器から",
+        "家具に",
+        "至るまで",
+        "手作りの"
+      ],
+      "star": 3,
+      "post": "品ばかりだ。",
+      "vi": "Ở cửa hàng này, từ bát đĩa cho đến đồ nội thất toàn là đồ thủ công."
+    }
+  },
+  "n1-084": {
+    "drills": [
+      {
+        "q": "個人情報の流出は、企業の信用（　）重大な問題だ。",
+        "options": [
+          "にひきかえ",
+          "に足る",
+          "にたえない",
+          "にかかわる"
+        ],
+        "answer": 3,
+        "vi": "Rò rỉ thông tin cá nhân là vấn đề nghiêm trọng ảnh hưởng đến uy tín doanh nghiệp."
+      },
+      {
+        "q": "早く手術しないと、命（　）ことになりかねない。",
+        "options": [
+          "にかたくない",
+          "にかかわる",
+          "にもまして",
+          "にとどまらない"
+        ],
+        "answer": 1,
+        "vi": "Nếu không phẫu thuật sớm thì có thể nguy đến tính mạng."
+      }
+    ],
+    "order": {
+      "pre": "これは",
+      "parts": [
+        "会社の",
+        "存続",
+        "にかかわる",
+        "問題なので"
+      ],
+      "star": 0,
+      "post": "慎重に判断したい。",
+      "vi": "Đây là vấn đề liên quan đến sự tồn vong của công ty nên tôi muốn quyết định thận trọng."
+    }
+  },
+  "n1-085": {
+    "drills": [
+      {
+        "q": "被災者たちがどれほど不安な夜を過ごしたかは、想像（　）。",
+        "options": [
+          "にかたくない",
+          "に足りない",
+          "をおいてない",
+          "までもない"
+        ],
+        "answer": 0,
+        "vi": "Không khó để hình dung những người bị nạn đã trải qua những đêm bất an đến nhường nào."
+      },
+      {
+        "q": "長年の努力が報われた彼の喜びは、察する（　）。",
+        "options": [
+          "にほかならない",
+          "に至る",
+          "にかたくない",
+          "をよそに"
+        ],
+        "answer": 2,
+        "vi": "Niềm vui của anh ấy khi bao năm nỗ lực được đền đáp thì dễ dàng đoán được."
+      }
+    ],
+    "order": {
+      "pre": "一人娘を",
+      "parts": [
+        "失った",
+        "両親の",
+        "悲しみは",
+        "想像にかたくない"
+      ],
+      "star": 1,
+      "post": "。",
+      "vi": "Nỗi đau của cha mẹ mất đi đứa con gái duy nhất thì không khó để hình dung."
+    }
+  },
+  "n1-086": {
+    "drills": [
+      {
+        "q": "彼は四十歳（　）ようやく自分の進むべき道を見つけた。",
+        "options": [
+          "にあって",
+          "にして",
+          "に至っては",
+          "をもって"
+        ],
+        "answer": 1,
+        "vi": "Đến tận bốn mươi tuổi anh ấy mới tìm ra con đường mình nên đi."
+      },
+      {
+        "q": "この難問は、ベテランの彼（　）初めて解ける問題だ。",
+        "options": [
+          "にとって",
+          "にあって",
+          "ともなると",
+          "にして"
+        ],
+        "answer": 3,
+        "vi": "Bài toán khó này phải là người dày dạn kinh nghiệm như anh ấy mới giải được."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "結婚",
+        "十年目",
+        "にして",
+        "初めて"
+      ],
+      "star": 2,
+      "post": "夫婦で海外旅行をした。",
+      "vi": "Đến năm thứ mười sau khi cưới, vợ chồng tôi mới lần đầu đi du lịch nước ngoài."
+    }
+  },
+  "n1-087": {
+    "drills": [
+      {
+        "q": "大気汚染の影響は国内（　）、周辺諸国にまで及んでいる。",
+        "options": [
+          "に至っては",
+          "をよそに",
+          "にとどまらず",
+          "にひきかえ"
+        ],
+        "answer": 2,
+        "vi": "Ảnh hưởng của ô nhiễm không khí không chỉ trong nước mà lan đến cả các nước lân cận."
+      },
+      {
+        "q": "彼の研究は学問の世界（　）、産業界からも注目されている。",
+        "options": [
+          "にとどまらず",
+          "にあって",
+          "にかたくなく",
+          "の至りで"
+        ],
+        "answer": 0,
+        "vi": "Nghiên cứu của ông không chỉ trong giới học thuật mà còn được giới công nghiệp chú ý."
+      }
+    ],
+    "order": {
+      "pre": "その歌手の人気は",
+      "parts": [
+        "若者",
+        "にとどまらず",
+        "幅広い",
+        "世代に"
+      ],
+      "star": 3,
+      "post": "広がっている。",
+      "vi": "Sự nổi tiếng của ca sĩ đó không chỉ ở giới trẻ mà lan rộng ra nhiều thế hệ."
+    }
+  },
+  "n1-088": {
+    "drills": [
+      {
+        "q": "今年の夏は、例年（　）暑さが厳しい。",
+        "options": [
+          "にひきかえ",
+          "にとどまらず",
+          "に至るまで",
+          "にもまして"
+        ],
+        "answer": 3,
+        "vi": "Mùa hè năm nay nóng gay gắt hơn mọi năm."
+      },
+      {
+        "q": "何（　）大切なのは、家族の健康だ。",
+        "options": [
+          "にひきかえ",
+          "にもまして",
+          "にあって",
+          "をよそに"
+        ],
+        "answer": 1,
+        "vi": "Điều quan trọng hơn bất cứ thứ gì là sức khỏe của gia đình."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "彼女は",
+        "以前",
+        "にもまして",
+        "仕事に"
+      ],
+      "star": 0,
+      "post": "打ち込むようになった。",
+      "vi": "Cô ấy trở nên dồn sức vào công việc hơn cả trước đây."
+    }
+  },
+  "n1-089": {
+    "drills": [
+      {
+        "q": "このような栄誉ある賞をいただき、光栄（　）です。",
+        "options": [
+          "の至り",
+          "ずくめ",
+          "まみれ",
+          "めく"
+        ],
+        "answer": 0,
+        "vi": "Được nhận giải thưởng vinh dự như thế này, tôi vô cùng vinh hạnh."
+      },
+      {
+        "q": "若気（　）とはいえ、あの頃は無茶なことばかりしていた。",
+        "options": [
+          "の極み",
+          "ながら",
+          "の至り",
+          "ずくめ"
+        ],
+        "answer": 2,
+        "vi": "Dù nói là do bồng bột tuổi trẻ, hồi đó tôi toàn làm những chuyện liều lĩnh."
+      }
+    ],
+    "order": {
+      "pre": "皆様に",
+      "parts": [
+        "温かく",
+        "お迎え",
+        "いただき",
+        "感激の至り"
+      ],
+      "star": 1,
+      "post": "です。",
+      "vi": "Được mọi người đón tiếp nồng hậu, tôi vô cùng cảm kích."
+    }
+  },
+  "n1-090": {
+    "drills": [
+      {
+        "q": "一流の料理人が作る料理と最高級のワイン、まさに贅沢（　）だ。",
+        "options": [
+          "の至り",
+          "の極み",
+          "めき",
+          "まみれ"
+        ],
+        "answer": 1,
+        "vi": "Món ăn do đầu bếp hàng đầu nấu cùng rượu vang thượng hạng, đúng là xa xỉ tột cùng."
+      },
+      {
+        "q": "長年の友を事故で失い、彼は悲しみ（　）にある。",
+        "options": [
+          "の至り",
+          "までの",
+          "なりの",
+          "の極み"
+        ],
+        "answer": 3,
+        "vi": "Mất người bạn lâu năm vì tai nạn, anh ấy đang đau buồn tột độ."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "このような",
+        "事態を",
+        "招いたことは",
+        "遺憾の極み"
+      ],
+      "star": 2,
+      "post": "です。",
+      "vi": "Việc để xảy ra tình trạng như thế này là điều vô cùng đáng tiếc."
+    }
+  },
+  "n1-091": {
+    "drills": [
+      {
+        "q": "冗談（　）、そろそろ本題に入りましょう。",
+        "options": [
+          "はおろか",
+          "にひきかえ",
+          "はさておき",
+          "もさることながら"
+        ],
+        "answer": 2,
+        "vi": "Đùa thì gác lại, giờ chúng ta vào vấn đề chính thôi."
+      },
+      {
+        "q": "費用の問題（　）、まずは実現可能かどうかを検討すべきだ。",
+        "options": [
+          "はさておき",
+          "はおろか",
+          "のみならず",
+          "にひきかえ"
+        ],
+        "answer": 0,
+        "vi": "Chuyện chi phí tạm gác lại, trước tiên nên xem xét có khả thi hay không."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "誰が",
+        "担当するか",
+        "はさておき",
+        "予算を"
+      ],
+      "star": 3,
+      "post": "先に決めておこう。",
+      "vi": "Ai phụ trách thì tạm gác lại, hãy quyết định ngân sách trước đã."
+    }
+  },
+  "n1-092": {
+    "drills": [
+      {
+        "q": "彼の発言は、政治家として許す（　）ものだ。",
+        "options": [
+          "べからず",
+          "べく",
+          "ごとき",
+          "べからざる"
+        ],
+        "answer": 3,
+        "vi": "Phát ngôn của ông ta là điều không thể dung thứ đối với một chính trị gia."
+      },
+      {
+        "q": "「関係者以外、立ち入る（　）」と書かれた札が掛かっていた。",
+        "options": [
+          "べからざる",
+          "べからず",
+          "まじき",
+          "べく"
+        ],
+        "answer": 1,
+        "vi": "Có tấm biển ghi \"Người không phận sự cấm vào\"."
+      }
+    ],
+    "order": {
+      "pre": "インターネットは",
+      "parts": [
+        "現代の",
+        "生活に",
+        "欠く",
+        "べからざる"
+      ],
+      "star": 0,
+      "post": "ものとなった。",
+      "vi": "Internet đã trở thành thứ không thể thiếu trong cuộc sống hiện đại."
+    }
+  },
+  "n1-093": {
+    "drills": [
+      {
+        "q": "彼は医者になる（　）、毎晩遅くまで勉強している。",
+        "options": [
+          "べく",
+          "べからず",
+          "べき",
+          "まじく"
+        ],
+        "answer": 0,
+        "vi": "Anh ấy học đến khuya mỗi tối để trở thành bác sĩ."
+      },
+      {
+        "q": "政府は、景気を回復させる（　）新たな経済対策を打ち出した。",
+        "options": [
+          "べからざる",
+          "ごとく",
+          "べく",
+          "まじき"
+        ],
+        "answer": 2,
+        "vi": "Chính phủ đưa ra biện pháp kinh tế mới nhằm phục hồi nền kinh tế."
+      }
+    ],
+    "order": {
+      "pre": "同社は",
+      "parts": [
+        "海外市場に",
+        "進出す",
+        "べく",
+        "現地法人を"
+      ],
+      "star": 1,
+      "post": "設立した。",
+      "vi": "Công ty đó đã thành lập pháp nhân tại địa phương nhằm tiến vào thị trường nước ngoài."
+    }
+  },
+  "n1-094": {
+    "drills": [
+      {
+        "q": "電車が動かないなら、歩いて帰る（　）。",
+        "options": [
+          "しまつだ",
+          "までだ",
+          "ばかりだ",
+          "きらいがある"
+        ],
+        "answer": 1,
+        "vi": "Nếu tàu không chạy thì chỉ cần đi bộ về là được."
+      },
+      {
+        "q": "別に深い意味はない。思ったことを言った（　）。",
+        "options": [
+          "しまつだ",
+          "きらいがある",
+          "にかたくない",
+          "までだ"
+        ],
+        "answer": 3,
+        "vi": "Chẳng có ý gì sâu xa. Tôi chỉ nói điều mình nghĩ thôi."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "反対されても",
+        "自分の",
+        "道を",
+        "進むまでだ"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Dù có bị phản đối thì tôi cứ đi con đường của mình là được."
+    }
+  },
+  "n1-095": {
+    "drills": [
+      {
+        "q": "彼女は危険（　）、紛争地域で取材を続けた。",
+        "options": [
+          "はおろか",
+          "もさることながら",
+          "もいとわず",
+          "はさておき"
+        ],
+        "answer": 2,
+        "vi": "Không quản hiểm nguy, cô ấy tiếp tục tác nghiệp tại vùng xung đột."
+      },
+      {
+        "q": "彼は遠回りするの（　）、彼女を家まで送った。",
+        "options": [
+          "もいとわず",
+          "はさておき",
+          "をよそに",
+          "をいいことに"
+        ],
+        "answer": 0,
+        "vi": "Không ngại đi đường vòng, anh ấy đưa cô ấy về tận nhà."
+      }
+    ],
+    "order": {
+      "pre": "彼は",
+      "parts": [
+        "長時間の",
+        "通勤も",
+        "いとわず",
+        "郊外の"
+      ],
+      "star": 3,
+      "post": "一戸建てを選んだ。",
+      "vi": "Anh ấy không ngại phải đi làm mất nhiều thời gian mà vẫn chọn một căn nhà riêng ở ngoại ô."
+    }
+  },
+  "n1-096": {
+    "drills": [
+      {
+        "q": "あれは若さ（　）の過ちだったと、彼は当時を振り返った。",
+        "options": [
+          "ずくめ",
+          "まみれ",
+          "めき",
+          "ゆえ"
+        ],
+        "answer": 3,
+        "vi": "Nhìn lại hồi đó, anh ấy nói rằng đó là sai lầm do tuổi trẻ."
+      },
+      {
+        "q": "情報が不足している（　）、正確な判断が難しい。",
+        "options": [
+          "が最後",
+          "がゆえに",
+          "ながらも",
+          "そばから"
+        ],
+        "answer": 1,
+        "vi": "Vì thiếu thông tin nên khó đưa ra phán đoán chính xác."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "彼は",
+        "正直",
+        "すぎるが",
+        "ゆえに"
+      ],
+      "star": 0,
+      "post": "損ばかりしている。",
+      "vi": "Vì quá thật thà nên anh ấy toàn chịu thiệt."
+    }
+  },
+  "n1-097": {
+    "drills": [
+      {
+        "q": "本日（　）、当店は閉店させていただきます。",
+        "options": [
+          "をもちまして",
+          "を皮切りに",
+          "をよそに",
+          "をおいて"
+        ],
+        "answer": 0,
+        "vi": "Với ngày hôm nay, cửa hàng chúng tôi xin phép ngừng kinh doanh."
+      },
+      {
+        "q": "審査の結果は、書面（　）お知らせいたします。",
+        "options": [
+          "をめぐって",
+          "をよそに",
+          "をもって",
+          "を踏まえて"
+        ],
+        "answer": 2,
+        "vi": "Kết quả xét duyệt sẽ được thông báo bằng văn bản."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "彼は",
+        "持ち前の",
+        "誠実さを",
+        "もって"
+      ],
+      "star": 1,
+      "post": "顧客の信頼を勝ち取った。",
+      "vi": "Anh ấy đã giành được lòng tin của khách hàng bằng sự chân thành vốn có."
+    }
+  },
+  "n1-098": {
+    "drills": [
+      {
+        "q": "住民の反対（　）、工事は強行された。",
+        "options": [
+          "をもって",
+          "をよそに",
+          "を踏まえて",
+          "をおいて"
+        ],
+        "answer": 1,
+        "vi": "Bất chấp sự phản đối của người dân, công trình vẫn bị tiến hành cưỡng ép."
+      },
+      {
+        "q": "親の心配（　）、息子は毎晩遅くまで遊び歩いている。",
+        "options": [
+          "をもとに",
+          "をいいことに",
+          "を限りに",
+          "をよそに"
+        ],
+        "answer": 3,
+        "vi": "Mặc kệ nỗi lo của bố mẹ, cậu con trai tối nào cũng rong chơi đến khuya."
+      }
+    ],
+    "order": {
+      "pre": "彼は",
+      "parts": [
+        "周囲の",
+        "心配を",
+        "よそに",
+        "冬の"
+      ],
+      "star": 2,
+      "post": "山に単独で登った。",
+      "vi": "Mặc kệ sự lo lắng của mọi người xung quanh, anh ấy một mình leo núi mùa đông."
+    }
+  },
+  "n1-099": {
+    "drills": [
+      {
+        "q": "前回の反省（　）、今回は準備に十分な時間をかけた。",
+        "options": [
+          "をよそに",
+          "をおして",
+          "を踏まえて",
+          "を限りに"
+        ],
+        "answer": 2,
+        "vi": "Rút kinh nghiệm từ lần trước, lần này chúng tôi đã dành đủ thời gian cho việc chuẩn bị."
+      },
+      {
+        "q": "アンケートの結果（　）改善案を作成してください。",
+        "options": [
+          "を踏まえた",
+          "をよそにした",
+          "をおいた",
+          "を皮切りにした"
+        ],
+        "answer": 0,
+        "vi": "Hãy soạn phương án cải thiện dựa trên kết quả khảo sát."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "現地",
+        "調査の",
+        "結果を",
+        "踏まえて"
+      ],
+      "star": 3,
+      "post": "今後の方針を決定する。",
+      "vi": "Dựa trên kết quả khảo sát thực địa, chúng tôi sẽ quyết định phương hướng sắp tới."
+    }
+  },
+  "n1-100": {
+    "drills": [
+      {
+        "q": "親が留守なの（　）、子どもたちは夜中までゲームをしていた。",
+        "options": [
+          "をよそに",
+          "を踏まえて",
+          "をおして",
+          "をいいことに"
+        ],
+        "answer": 3,
+        "vi": "Lợi dụng lúc bố mẹ vắng nhà, bọn trẻ chơi game đến tận nửa đêm."
+      },
+      {
+        "q": "彼は社長の甥であること（　）、好き勝手な振る舞いをしている。",
+        "options": [
+          "をもって",
+          "をいいことに",
+          "をおいて",
+          "を限りに"
+        ],
+        "answer": 1,
+        "vi": "Lợi dụng việc là cháu của giám đốc, anh ta muốn làm gì thì làm."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "誰も",
+        "見ていない",
+        "のを",
+        "いいことに"
+      ],
+      "star": 0,
+      "post": "、彼は仕事をさぼった。",
+      "vi": "Lợi dụng lúc không ai để ý, anh ta trốn việc."
+    }
+  },
+  "n1-101": {
+    "drills": [
+      {
+        "q": "現代の医療技術（　）、この病気も治せるはずだ。",
+        "options": [
+          "をもってすれば",
+          "をよそに",
+          "をおして",
+          "を限りに"
+        ],
+        "answer": 0,
+        "vi": "Với kỹ thuật y học hiện đại thì căn bệnh này hẳn cũng chữa được."
+      },
+      {
+        "q": "彼の実力（　）、優勝も夢ではない。",
+        "options": [
+          "をいいことに",
+          "を皮切りに",
+          "をもってすれば",
+          "をよそに"
+        ],
+        "answer": 2,
+        "vi": "Với thực lực của anh ấy thì chức vô địch cũng không phải là mơ."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "わが社の",
+        "技術力を",
+        "もって",
+        "すれば"
+      ],
+      "star": 1,
+      "post": "、この難題も解決できる。",
+      "vi": "Với năng lực kỹ thuật của công ty chúng ta thì vấn đề khó này cũng giải quyết được."
+    }
+  },
+  "n1-102": {
+    "drills": [
+      {
+        "q": "被害者には、十分な補償がなされて（　）。",
+        "options": [
+          "はばからない",
+          "しかるべきだ",
+          "やまない",
+          "たまらない"
+        ],
+        "answer": 1,
+        "vi": "Người bị hại đáng lẽ phải được bồi thường thỏa đáng."
+      },
+      {
+        "q": "これほどの功績があるのだから、彼はもっと評価され（　）。",
+        "options": [
+          "てはばからない",
+          "てやまない",
+          "てならない",
+          "てしかるべきだ"
+        ],
+        "answer": 3,
+        "vi": "Với thành tích lớn như thế, anh ấy đáng lẽ phải được đánh giá cao hơn."
+      }
+    ],
+    "order": {
+      "pre": "国はこの問題に",
+      "parts": [
+        "早い",
+        "段階で",
+        "対処して",
+        "しかるべきだった"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Nhà nước đáng lẽ phải xử lý vấn đề này từ giai đoạn sớm."
+    }
+  },
+  "n1-103": {
+    "drills": [
+      {
+        "q": "どんなに準備しても、当日雨が降れ（　）。",
+        "options": [
+          "ばこそだ",
+          "ばきりがない",
+          "ばそれまでだ",
+          "ばかりだ"
+        ],
+        "answer": 2,
+        "vi": "Chuẩn bị kỹ đến đâu, nếu hôm đó trời mưa thì cũng hết."
+      },
+      {
+        "q": "いくら才能があっても、努力しなけれ（　）。",
+        "options": [
+          "ばそれまでだ",
+          "ばこそだ",
+          "ばかりだ",
+          "ばきりがない"
+        ],
+        "answer": 0,
+        "vi": "Dù có tài năng đến đâu, nếu không nỗ lực thì cũng vô ích."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "せっかくの",
+        "資格も",
+        "活かさなければ",
+        "それまでだ"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Bằng cấp vất vả mới có được, nếu không tận dụng thì cũng vô nghĩa."
+    }
+  },
+  "n1-104": {
+    "drills": [
+      {
+        "q": "彼は家族の反対（　）、単身で海外へ渡った。",
+        "options": [
+          "を踏まえて",
+          "をもって",
+          "をいいことに",
+          "をおして"
+        ],
+        "answer": 3,
+        "vi": "Bất chấp gia đình phản đối, anh ấy một mình sang nước ngoài."
+      },
+      {
+        "q": "選手は足のけが（　）試合に出場し、見事に完走した。",
+        "options": [
+          "をもとに",
+          "をおして",
+          "を限りに",
+          "を皮切りに"
+        ],
+        "answer": 1,
+        "vi": "Vận động viên bất chấp chấn thương ở chân vẫn ra thi đấu và về đích ngoạn mục."
+      }
+    ],
+    "order": {
+      "pre": "社長は株主総会に、",
+      "parts": [
+        "持病の",
+        "悪化を",
+        "おして",
+        "出席した"
+      ],
+      "star": 0,
+      "post": "。",
+      "vi": "Giám đốc bất chấp bệnh cũ trở nặng vẫn tham dự đại hội cổ đông."
+    }
+  }
+}

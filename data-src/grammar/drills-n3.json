@@ -1,0 +1,4372 @@
+{
+  "n3-001": {
+    "drills": [
+      {
+        "q": "明るい（　）、家に帰りましょう。",
+        "options": [
+          "うちに",
+          "とたんに",
+          "ばかりに",
+          "くせに"
+        ],
+        "answer": 0,
+        "vi": "Hãy về nhà khi trời còn sáng."
+      },
+      {
+        "q": "日本にいる（　）、一度富士山に登ってみたい。",
+        "options": [
+          "たびに",
+          "とおりに",
+          "うちに",
+          "くせに"
+        ],
+        "answer": 2,
+        "vi": "Trong lúc còn ở Nhật, tôi muốn thử leo núi Phú Sĩ một lần."
+      }
+    ],
+    "order": {
+      "pre": "子どもが",
+      "parts": [
+        "寝て",
+        "いる",
+        "うちに",
+        "掃除を"
+      ],
+      "star": 1,
+      "post": "済ませよう。",
+      "vi": "Hãy dọn dẹp cho xong trong lúc con còn đang ngủ."
+    }
+  },
+  "n3-002": {
+    "drills": [
+      {
+        "q": "暗くなら（　）、帰ったほうがいいよ。",
+        "options": [
+          "ないまま",
+          "ないくせに",
+          "ないばかりに",
+          "ないうちに"
+        ],
+        "answer": 3,
+        "vi": "Nên về trước khi trời tối nhé."
+      },
+      {
+        "q": "忘れ（　）、メモしておこう。",
+        "options": [
+          "ないまま",
+          "ないうちに",
+          "ないとたん",
+          "ないついでに"
+        ],
+        "answer": 1,
+        "vi": "Hãy ghi chú lại trước khi quên."
+      }
+    ],
+    "order": {
+      "pre": "雨が",
+      "parts": [
+        "降ら",
+        "ないうちに",
+        "買い物に",
+        "行って"
+      ],
+      "star": 2,
+      "post": "こよう。",
+      "vi": "Hãy đi mua sắm trước khi trời mưa."
+    }
+  },
+  "n3-003": {
+    "drills": [
+      {
+        "q": "先輩が手伝ってくれた（　）、仕事が早く終わった。",
+        "options": [
+          "せいで",
+          "くせに",
+          "おかげで",
+          "わりに"
+        ],
+        "answer": 2,
+        "vi": "Nhờ đàn anh giúp đỡ mà công việc xong sớm."
+      },
+      {
+        "q": "薬の（　）、熱が下がった。",
+        "options": [
+          "おかげで",
+          "せいで",
+          "くせに",
+          "かわりに"
+        ],
+        "answer": 0,
+        "vi": "Nhờ thuốc mà tôi đã hạ sốt."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "友達が",
+        "教えて",
+        "くれた",
+        "おかげで"
+      ],
+      "star": 3,
+      "post": "宿題が全部できた。",
+      "vi": "Nhờ bạn chỉ cho mà tôi làm xong hết bài tập."
+    }
+  },
+  "n3-004": {
+    "drills": [
+      {
+        "q": "寝不足の（　）、授業中に眠くなってしまった。",
+        "options": [
+          "おかげで",
+          "せいで",
+          "ことに",
+          "ついでに"
+        ],
+        "answer": 1,
+        "vi": "Tại thiếu ngủ nên tôi buồn ngủ trong giờ học."
+      },
+      {
+        "q": "道が混んでいた（　）、約束の時間に間に合わなかった。",
+        "options": [
+          "おかげで",
+          "くせに",
+          "とおりに",
+          "せいで"
+        ],
+        "answer": 3,
+        "vi": "Tại đường đông nên tôi không kịp giờ hẹn."
+      }
+    ],
+    "order": {
+      "pre": "昨日",
+      "parts": [
+        "食べすぎた",
+        "せいで",
+        "おなかが",
+        "痛く"
+      ],
+      "star": 0,
+      "post": "なった。",
+      "vi": "Hôm qua tại ăn quá nhiều nên tôi bị đau bụng."
+    }
+  },
+  "n3-005": {
+    "drills": [
+      {
+        "q": "部長の判断で、来週の出張には私が行く（　）。",
+        "options": [
+          "ことにした",
+          "ことになった",
+          "ようになった",
+          "ことにしている"
+        ],
+        "answer": 1,
+        "vi": "Theo quyết định của trưởng phòng, tôi sẽ là người đi công tác tuần sau."
+      },
+      {
+        "q": "引っ越しでこの学校をやめる（　）、とても寂しいです。",
+        "options": [
+          "ことにして",
+          "ようにして",
+          "ばかりで",
+          "ことになって"
+        ],
+        "answer": 3,
+        "vi": "Vì chuyển nhà mà tôi phải thôi học ở trường này, thật buồn."
+      }
+    ],
+    "order": {
+      "pre": "父の仕事の都合で、家族で",
+      "parts": [
+        "九州へ",
+        "引っ越す",
+        "ことに",
+        "なり"
+      ],
+      "star": 1,
+      "post": "ました。",
+      "vi": "Vì công việc của bố, cả gia đình tôi sẽ chuyển xuống Kyushu."
+    }
+  },
+  "n3-006": {
+    "drills": [
+      {
+        "q": "この寮では、夜十時までに帰る（　）。",
+        "options": [
+          "ことになっている",
+          "ことにしている",
+          "ようにしている",
+          "ばかりだ"
+        ],
+        "answer": 0,
+        "vi": "Ở ký túc xá này, quy định là phải về trước 10 giờ tối."
+      },
+      {
+        "q": "試験中は携帯電話の電源を切る（　）ので、注意してください。",
+        "options": [
+          "ことにしている",
+          "ようになる",
+          "ことになっている",
+          "ところだ"
+        ],
+        "answer": 2,
+        "vi": "Trong giờ thi theo quy định phải tắt điện thoại, vì vậy hãy chú ý."
+      }
+    ],
+    "order": {
+      "pre": "この会社では、社員は",
+      "parts": [
+        "制服を",
+        "着る",
+        "ことに",
+        "なって"
+      ],
+      "star": 2,
+      "post": "いる。",
+      "vi": "Ở công ty này, theo quy định nhân viên phải mặc đồng phục."
+    }
+  },
+  "n3-007": {
+    "drills": [
+      {
+        "q": "健康のために、今日からお酒をやめる（　）。",
+        "options": [
+          "ようになった",
+          "ばかりだった",
+          "がちだった",
+          "ことにした"
+        ],
+        "answer": 3,
+        "vi": "Vì sức khỏe, tôi đã quyết định bỏ rượu từ hôm nay."
+      },
+      {
+        "q": "天気が悪いので、今日は散歩をやめて家で本を読む（　）。",
+        "options": [
+          "ことになろう",
+          "ことにしよう",
+          "わけにしよう",
+          "ばかりにしよう"
+        ],
+        "answer": 1,
+        "vi": "Trời xấu nên hôm nay mình quyết định không đi dạo mà ở nhà đọc sách."
+      }
+    ],
+    "order": {
+      "pre": "お金を貯めたいので、",
+      "parts": [
+        "今年の",
+        "夏休みは",
+        "国へ",
+        "帰らない"
+      ],
+      "star": 3,
+      "post": "ことにした。",
+      "vi": "Vì muốn tiết kiệm tiền nên tôi đã quyết định kỳ nghỉ hè năm nay không về nước."
+    }
+  },
+  "n3-008": {
+    "drills": [
+      {
+        "q": "私は健康のため、夜は十一時までに寝る（　）。",
+        "options": [
+          "ようになっている",
+          "ばかりいる",
+          "ことにしている",
+          "ところにしている"
+        ],
+        "answer": 2,
+        "vi": "Vì sức khỏe, tôi luôn đặt nguyên tắc ngủ trước 11 giờ đêm."
+      },
+      {
+        "q": "父は休みの日は仕事の電話に出ない（　）。",
+        "options": [
+          "ことにしている",
+          "せいにしている",
+          "ことにさせる",
+          "ものにしている"
+        ],
+        "answer": 0,
+        "vi": "Bố tôi có nguyên tắc không nghe điện thoại công việc vào ngày nghỉ."
+      }
+    ],
+    "order": {
+      "pre": "私は毎朝、",
+      "parts": [
+        "コップ",
+        "一杯の",
+        "水を",
+        "飲む"
+      ],
+      "star": 0,
+      "post": "ことにしている。",
+      "vi": "Mỗi sáng tôi có thói quen uống một cốc nước."
+    }
+  },
+  "n3-009": {
+    "drills": [
+      {
+        "q": "小さなけがだから、病院へ行く（　）よ。",
+        "options": [
+          "ことだ",
+          "ものだ",
+          "ことはない",
+          "ことにする"
+        ],
+        "answer": 2,
+        "vi": "Chỉ là vết thương nhỏ nên không cần phải đi bệnh viện đâu."
+      },
+      {
+        "q": "彼が悪いのだから、あなたが謝る（　）。",
+        "options": [
+          "ことはない",
+          "べきだ",
+          "ものだ",
+          "ことにする"
+        ],
+        "answer": 0,
+        "vi": "Anh ta sai nên bạn không cần phải xin lỗi."
+      }
+    ],
+    "order": {
+      "pre": "失敗しても、",
+      "parts": [
+        "そんなに",
+        "がっかり",
+        "する",
+        "ことは"
+      ],
+      "star": 1,
+      "post": "ないよ。",
+      "vi": "Dù có thất bại thì cũng không cần phải thất vọng đến thế đâu."
+    }
+  },
+  "n3-010": {
+    "drills": [
+      {
+        "q": "残念な（　）、楽しみにしていた花火大会が雨で中止になった。",
+        "options": [
+          "ものに",
+          "ことに",
+          "せいで",
+          "くせに"
+        ],
+        "answer": 1,
+        "vi": "Thật đáng tiếc, lễ hội pháo hoa mà tôi mong chờ đã bị hủy vì mưa."
+      },
+      {
+        "q": "驚いた（　）、十年ぶりに会った友達が隣の家に引っ越してきた。",
+        "options": [
+          "わりに",
+          "ものに",
+          "かわりに",
+          "ことに"
+        ],
+        "answer": 3,
+        "vi": "Thật ngạc nhiên, người bạn mười năm mới gặp lại đã chuyển đến nhà bên cạnh."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "不思議な",
+        "ことに",
+        "その",
+        "手紙には"
+      ],
+      "star": 2,
+      "post": "名前が書いていなかった。",
+      "vi": "Lạ thay, lá thư đó không hề ghi tên."
+    }
+  },
+  "n3-011": {
+    "drills": [
+      {
+        "q": "風邪を早く治したいなら、ゆっくり休む（　）。",
+        "options": [
+          "ことだ",
+          "ことか",
+          "ことはない",
+          "ところだ"
+        ],
+        "answer": 0,
+        "vi": "Nếu muốn mau khỏi cảm thì nên nghỉ ngơi thật thoải mái."
+      },
+      {
+        "q": "上手になりたければ、毎日少しずつでも続ける（　）。",
+        "options": [
+          "わけだ",
+          "ばかりだ",
+          "ことだ",
+          "ことに"
+        ],
+        "answer": 2,
+        "vi": "Nếu muốn giỏi lên thì nên kiên trì mỗi ngày dù chỉ một chút."
+      }
+    ],
+    "order": {
+      "pre": "人に信頼されたければ、",
+      "parts": [
+        "約束の",
+        "時間を",
+        "守る",
+        "ことだ"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Nếu muốn được người khác tin tưởng thì nên giữ đúng giờ hẹn."
+    }
+  },
+  "n3-012": {
+    "drills": [
+      {
+        "q": "合格の知らせを聞いて、両親はどんなに喜んだ（　）。",
+        "options": [
+          "ことだ",
+          "わけだ",
+          "ものだ",
+          "ことか"
+        ],
+        "answer": 3,
+        "vi": "Nghe tin tôi đỗ, bố mẹ tôi đã vui mừng biết bao."
+      },
+      {
+        "q": "この日が来るのを何度夢に見た（　）。",
+        "options": [
+          "ことに",
+          "ことか",
+          "ものの",
+          "ばかりか"
+        ],
+        "answer": 1,
+        "vi": "Không biết tôi đã mơ thấy ngày này bao nhiêu lần."
+      }
+    ],
+    "order": {
+      "pre": "この景色を",
+      "parts": [
+        "見る",
+        "ために",
+        "何年",
+        "待った"
+      ],
+      "star": 0,
+      "post": "ことか。",
+      "vi": "Không biết tôi đã chờ bao nhiêu năm để được ngắm cảnh này."
+    }
+  },
+  "n3-013": {
+    "drills": [
+      {
+        "q": "父が忙しいので、父の（　）母が学校の説明会に来た。",
+        "options": [
+          "ついでに",
+          "たびに",
+          "うちに",
+          "かわりに"
+        ],
+        "answer": 3,
+        "vi": "Vì bố bận nên mẹ đã đến buổi giới thiệu của trường thay cho bố."
+      },
+      {
+        "q": "仕事を手伝ってもらう（　）、今度昼ご飯をおごるよ。",
+        "options": [
+          "ついでに",
+          "かわりに",
+          "くせに",
+          "とおりに"
+        ],
+        "answer": 1,
+        "vi": "Đổi lại việc được giúp công việc, lần tới mình sẽ mời bữa trưa nhé."
+      }
+    ],
+    "order": {
+      "pre": "友達に英語を",
+      "parts": [
+        "教える",
+        "かわりに",
+        "日本語を",
+        "教えて"
+      ],
+      "star": 1,
+      "post": "もらっている。",
+      "vi": "Tôi dạy tiếng Anh cho bạn, đổi lại bạn dạy tiếng Nhật cho tôi."
+    }
+  },
+  "n3-014": {
+    "drills": [
+      {
+        "q": "弟は自分が約束を破った（　）、私のせいにした。",
+        "options": [
+          "おかげで",
+          "ついでに",
+          "くせに",
+          "とおりに"
+        ],
+        "answer": 2,
+        "vi": "Em trai tôi tự mình thất hứa vậy mà lại đổ lỗi cho tôi."
+      },
+      {
+        "q": "知っている（　）、どうして教えてくれなかったの？",
+        "options": [
+          "くせに",
+          "おかげで",
+          "ために",
+          "たびに"
+        ],
+        "answer": 0,
+        "vi": "Biết rồi vậy mà sao không nói cho tôi?"
+      }
+    ],
+    "order": {
+      "pre": "兄は",
+      "parts": [
+        "お金が",
+        "ない",
+        "くせに",
+        "高い"
+      ],
+      "star": 2,
+      "post": "車を買いたがっている。",
+      "vi": "Anh tôi không có tiền vậy mà cứ muốn mua xe đắt."
+    }
+  },
+  "n3-015": {
+    "drills": [
+      {
+        "q": "この写真を見る（　）、子どものころを思い出す。",
+        "options": [
+          "ついでに",
+          "たびに",
+          "とたん",
+          "くせに"
+        ],
+        "answer": 1,
+        "vi": "Mỗi lần xem bức ảnh này, tôi lại nhớ về thời thơ ấu."
+      },
+      {
+        "q": "旅行の（　）、お土産を買いすぎてしまう。",
+        "options": [
+          "うちに",
+          "ことに",
+          "まま",
+          "たびに"
+        ],
+        "answer": 3,
+        "vi": "Mỗi lần đi du lịch, tôi lại mua quá nhiều quà."
+      }
+    ],
+    "order": {
+      "pre": "祖母は",
+      "parts": [
+        "私が",
+        "遊びに",
+        "行く",
+        "たびに"
+      ],
+      "star": 3,
+      "post": "お菓子をくれる。",
+      "vi": "Mỗi lần tôi đến chơi, bà lại cho tôi bánh kẹo."
+    }
+  },
+  "n3-016": {
+    "drills": [
+      {
+        "q": "郵便局へ行く（　）、この手紙も出してきてくれない？",
+        "options": [
+          "ついでに",
+          "たびに",
+          "うちに",
+          "かわりに"
+        ],
+        "answer": 0,
+        "vi": "Nhân tiện đi bưu điện, gửi giúp mình lá thư này luôn được không?"
+      },
+      {
+        "q": "出張の（　）、昔の友達に会ってきた。",
+        "options": [
+          "とたんに",
+          "くせに",
+          "ついでに",
+          "ばかりに"
+        ],
+        "answer": 2,
+        "vi": "Nhân chuyến công tác, tôi đã tiện thể gặp lại bạn cũ."
+      }
+    ],
+    "order": {
+      "pre": "駅へ",
+      "parts": [
+        "友達を",
+        "迎えに",
+        "行った",
+        "ついでに"
+      ],
+      "star": 0,
+      "post": "本屋に寄った。",
+      "vi": "Nhân tiện ra ga đón bạn, tôi ghé qua hiệu sách."
+    }
+  },
+  "n3-017": {
+    "drills": [
+      {
+        "q": "説明書に書いてある（　）、組み立ててください。",
+        "options": [
+          "とおりに",
+          "ついでに",
+          "たびに",
+          "くせに"
+        ],
+        "answer": 0,
+        "vi": "Hãy lắp ráp đúng theo như hướng dẫn ghi trong sách."
+      },
+      {
+        "q": "天気予報（　）、午後から雨が降り出した。",
+        "options": [
+          "とおり",
+          "ように",
+          "どおり",
+          "まま"
+        ],
+        "answer": 2,
+        "vi": "Đúng như dự báo thời tiết, từ chiều trời bắt đầu mưa."
+      }
+    ],
+    "order": {
+      "pre": "先生に",
+      "parts": [
+        "言われた",
+        "とおりに",
+        "薬を",
+        "飲んだら"
+      ],
+      "star": 1,
+      "post": "すぐに治った。",
+      "vi": "Uống thuốc đúng như bác sĩ dặn thì tôi khỏi ngay."
+    }
+  },
+  "n3-018": {
+    "drills": [
+      {
+        "q": "彼は留学生（　）この大学に来た。",
+        "options": [
+          "にとって",
+          "について",
+          "に対して",
+          "として"
+        ],
+        "answer": 3,
+        "vi": "Anh ấy đến trường đại học này với tư cách là du học sinh."
+      },
+      {
+        "q": "この建物は昔、学校（　）使われていた。",
+        "options": [
+          "にとって",
+          "として",
+          "について",
+          "にしては"
+        ],
+        "answer": 1,
+        "vi": "Tòa nhà này ngày xưa được sử dụng làm trường học."
+      }
+    ],
+    "order": {
+      "pre": "私は",
+      "parts": [
+        "チームの",
+        "代表",
+        "として",
+        "大会に"
+      ],
+      "star": 2,
+      "post": "出場した。",
+      "vi": "Tôi đã tham gia giải đấu với tư cách là đại diện của đội."
+    }
+  },
+  "n3-019": {
+    "drills": [
+      {
+        "q": "子どもたち（　）、夏休みは一年で一番楽しい時期だ。",
+        "options": [
+          "として",
+          "について",
+          "にとって",
+          "に対して"
+        ],
+        "answer": 2,
+        "vi": "Đối với bọn trẻ, kỳ nghỉ hè là thời gian vui nhất trong năm."
+      },
+      {
+        "q": "この写真は私（　）何よりも大切な宝物です。",
+        "options": [
+          "にとって",
+          "として",
+          "によって",
+          "について"
+        ],
+        "answer": 0,
+        "vi": "Bức ảnh này đối với tôi là báu vật quý giá hơn bất cứ thứ gì."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "忙しい",
+        "社会人",
+        "にとって",
+        "自由な"
+      ],
+      "star": 3,
+      "post": "時間はとても貴重だ。",
+      "vi": "Đối với người đi làm bận rộn, thời gian rảnh rất quý giá."
+    }
+  },
+  "n3-020": {
+    "drills": [
+      {
+        "q": "日本の歴史（　）レポートを書いている。",
+        "options": [
+          "にとって",
+          "について",
+          "として",
+          "によって"
+        ],
+        "answer": 1,
+        "vi": "Tôi đang viết báo cáo về lịch sử Nhật Bản."
+      },
+      {
+        "q": "環境問題（　）の講演会に参加した。",
+        "options": [
+          "にとって",
+          "として",
+          "にしては",
+          "について"
+        ],
+        "answer": 3,
+        "vi": "Tôi đã tham dự buổi diễn thuyết về vấn đề môi trường."
+      }
+    ],
+    "order": {
+      "pre": "この",
+      "parts": [
+        "町の",
+        "歴史",
+        "について",
+        "詳しく"
+      ],
+      "star": 0,
+      "post": "調べてみたい。",
+      "vi": "Tôi muốn tìm hiểu kỹ về lịch sử của thị trấn này."
+    }
+  },
+  "n3-021": {
+    "drills": [
+      {
+        "q": "客の苦情（　）、店長はすぐに謝った。",
+        "options": [
+          "にとって",
+          "に対して",
+          "として",
+          "にしては"
+        ],
+        "answer": 1,
+        "vi": "Trước lời phàn nàn của khách, cửa hàng trưởng đã xin lỗi ngay."
+      },
+      {
+        "q": "兄は背が高いの（　）、弟は低い。",
+        "options": [
+          "にとって",
+          "として",
+          "について",
+          "に対して"
+        ],
+        "answer": 3,
+        "vi": "Anh trai thì cao, trái lại em trai thì thấp."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "目上の人",
+        "に対して",
+        "そんな",
+        "言葉を"
+      ],
+      "star": 1,
+      "post": "使ってはいけない。",
+      "vi": "Không được dùng những lời như thế đối với người trên."
+    }
+  },
+  "n3-022": {
+    "drills": [
+      {
+        "q": "国（　）、習慣や文化が違う。",
+        "options": [
+          "によって",
+          "にとって",
+          "について",
+          "として"
+        ],
+        "answer": 0,
+        "vi": "Tùy theo đất nước mà phong tục và văn hóa khác nhau."
+      },
+      {
+        "q": "この絵は有名な画家（　）描かれた。",
+        "options": [
+          "にとって",
+          "に対して",
+          "によって",
+          "として"
+        ],
+        "answer": 2,
+        "vi": "Bức tranh này được vẽ bởi một họa sĩ nổi tiếng."
+      }
+    ],
+    "order": {
+      "pre": "料金は",
+      "parts": [
+        "利用する",
+        "時間",
+        "によって",
+        "変わり"
+      ],
+      "star": 2,
+      "post": "ます。",
+      "vi": "Giá tiền thay đổi tùy theo thời gian sử dụng."
+    }
+  },
+  "n3-023": {
+    "drills": [
+      {
+        "q": "地震（　）被害は思ったより大きかった。",
+        "options": [
+          "についての",
+          "にとって",
+          "に対する",
+          "による"
+        ],
+        "answer": 3,
+        "vi": "Thiệt hại do động đất gây ra lớn hơn tôi nghĩ."
+      },
+      {
+        "q": "専門家（　）調査の結果が発表された。",
+        "options": [
+          "にとって",
+          "による",
+          "に対して",
+          "として"
+        ],
+        "answer": 1,
+        "vi": "Kết quả cuộc điều tra do các chuyên gia thực hiện đã được công bố."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "たばこ",
+        "の火",
+        "による",
+        "火事が"
+      ],
+      "star": 3,
+      "post": "増えている。",
+      "vi": "Các vụ hỏa hoạn do lửa thuốc lá đang gia tăng."
+    }
+  },
+  "n3-024": {
+    "drills": [
+      {
+        "q": "初めて作った（　）、このケーキはよくできている。",
+        "options": [
+          "にしても",
+          "にとって",
+          "にしては",
+          "として"
+        ],
+        "answer": 2,
+        "vi": "So với lần đầu làm thì chiếc bánh này khá ngon."
+      },
+      {
+        "q": "彼は日本に来て半年（　）、日本語がとても上手だ。",
+        "options": [
+          "にしては",
+          "にとって",
+          "として",
+          "ばかりか"
+        ],
+        "answer": 0,
+        "vi": "So với mới đến Nhật nửa năm thì anh ấy nói tiếng Nhật rất giỏi."
+      }
+    ],
+    "order": {
+      "pre": "今日は",
+      "parts": [
+        "十月",
+        "にしては",
+        "ずいぶん",
+        "暑い"
+      ],
+      "star": 0,
+      "post": "ですね。",
+      "vi": "Hôm nay nóng quá so với tháng Mười nhỉ."
+    }
+  },
+  "n3-025": {
+    "drills": [
+      {
+        "q": "忙しい（　）、電話一本くらいかけられるでしょう。",
+        "options": [
+          "にしては",
+          "おかげで",
+          "にしても",
+          "ばかりか"
+        ],
+        "answer": 2,
+        "vi": "Dù bận đi nữa thì cũng gọi được một cuộc điện thoại chứ."
+      },
+      {
+        "q": "冗談（　）、それは言いすぎだよ。",
+        "options": [
+          "にしても",
+          "にとって",
+          "について",
+          "によって"
+        ],
+        "answer": 0,
+        "vi": "Dù là nói đùa thì câu đó cũng quá lời rồi."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "たとえ",
+        "失敗する",
+        "にしても",
+        "一度は"
+      ],
+      "star": 1,
+      "post": "挑戦してみたい。",
+      "vi": "Dù có thất bại đi nữa, tôi cũng muốn thử thách một lần."
+    }
+  },
+  "n3-026": {
+    "drills": [
+      {
+        "q": "彼は十年もアメリカに住んでいたそうだ。英語が上手な（　）。",
+        "options": [
+          "はずがない",
+          "わけだ",
+          "わけがない",
+          "ことか"
+        ],
+        "answer": 1,
+        "vi": "Nghe nói anh ấy đã sống ở Mỹ những mười năm. Thảo nào tiếng Anh giỏi."
+      },
+      {
+        "q": "「駅前の店、今月で閉店するんだって。」「それで最近セールをしている（　）。」",
+        "options": [
+          "わけではない",
+          "はずがない",
+          "ことはない",
+          "わけだ"
+        ],
+        "answer": 3,
+        "vi": "A: \"Nghe nói cửa hàng trước ga sẽ đóng cửa vào tháng này.\" B: \"Thảo nào dạo này họ giảm giá.\""
+      }
+    ],
+    "order": {
+      "pre": "一時間に",
+      "parts": [
+        "六十キロ",
+        "走る",
+        "から",
+        "二時間で"
+      ],
+      "star": 2,
+      "post": "百二十キロ進むわけだ。",
+      "vi": "Một giờ chạy 60 km, nghĩa là hai giờ sẽ đi được 120 km."
+    }
+  },
+  "n3-027": {
+    "drills": [
+      {
+        "q": "料理が嫌いな（　）が、毎日作るのは面倒だ。",
+        "options": [
+          "わけではない",
+          "わけだ",
+          "わけがない",
+          "はずだ"
+        ],
+        "answer": 0,
+        "vi": "Không phải là tôi ghét nấu ăn, nhưng ngày nào cũng nấu thì phiền."
+      },
+      {
+        "q": "お金があれば必ず幸せになれるという（　）。",
+        "options": [
+          "ことにする",
+          "ばかりか",
+          "わけではない",
+          "はずだ"
+        ],
+        "answer": 2,
+        "vi": "Không phải cứ có tiền là chắc chắn sẽ hạnh phúc."
+      }
+    ],
+    "order": {
+      "pre": "この問題は",
+      "parts": [
+        "全然",
+        "わからない",
+        "わけでは",
+        "ない"
+      ],
+      "star": 3,
+      "post": "けど、少し難しい。",
+      "vi": "Không phải là tôi hoàn toàn không hiểu bài này, nhưng nó hơi khó."
+    }
+  },
+  "n3-028": {
+    "drills": [
+      {
+        "q": "あんなに優しい彼が、そんなひどいことを言う（　）。",
+        "options": [
+          "わけだ",
+          "はずだ",
+          "ことにする",
+          "わけがない"
+        ],
+        "answer": 3,
+        "vi": "Người tốt bụng như anh ấy không lý nào lại nói điều tệ hại như vậy."
+      },
+      {
+        "q": "一度も練習していないのだから、うまくできる（　）。",
+        "options": [
+          "わけだ",
+          "わけがない",
+          "に違いない",
+          "ことにする"
+        ],
+        "answer": 1,
+        "vi": "Chưa luyện tập lần nào thì không thể nào làm tốt được."
+      }
+    ],
+    "order": {
+      "pre": "あのまじめな人が",
+      "parts": [
+        "そんな",
+        "うそを",
+        "つく",
+        "わけが"
+      ],
+      "star": 0,
+      "post": "ない。",
+      "vi": "Người nghiêm túc như thế không lý nào lại nói dối như vậy."
+    }
+  },
+  "n3-029": {
+    "drills": [
+      {
+        "q": "明日は大事な試験があるので、休む（　）。",
+        "options": [
+          "ことになっている",
+          "ばかりだ",
+          "ようになる",
+          "わけにはいかない"
+        ],
+        "answer": 3,
+        "vi": "Ngày mai có kỳ thi quan trọng nên tôi không thể nghỉ được."
+      },
+      {
+        "q": "友達が困っているのを見て、何もしない（　）。",
+        "options": [
+          "ことにしている",
+          "わけにはいかない",
+          "ばかりだ",
+          "ところだった"
+        ],
+        "answer": 1,
+        "vi": "Thấy bạn đang gặp khó khăn, tôi không thể không làm gì."
+      }
+    ],
+    "order": {
+      "pre": "先生から",
+      "parts": [
+        "借りた",
+        "本だから",
+        "なくす",
+        "わけには"
+      ],
+      "star": 1,
+      "post": "いかない。",
+      "vi": "Vì là sách mượn của thầy nên tôi không thể làm mất được."
+    }
+  },
+  "n3-030": {
+    "drills": [
+      {
+        "q": "彼は毎日練習しているから、明日の試合に勝てる（　）。",
+        "options": [
+          "わけがない",
+          "ことはない",
+          "はずだ",
+          "ものか"
+        ],
+        "answer": 2,
+        "vi": "Anh ấy luyện tập mỗi ngày nên chắc chắn sẽ thắng trận đấu ngày mai."
+      },
+      {
+        "q": "荷物は昨日送ったので、今日中に届く（　）です。",
+        "options": [
+          "はず",
+          "こと",
+          "もの",
+          "ばかり"
+        ],
+        "answer": 0,
+        "vi": "Hành lý tôi đã gửi hôm qua nên chắc chắn sẽ đến trong hôm nay."
+      }
+    ],
+    "order": {
+      "pre": "会議は",
+      "parts": [
+        "三時に",
+        "始まる",
+        "はず",
+        "なのに"
+      ],
+      "star": 2,
+      "post": "誰も来ていない。",
+      "vi": "Cuộc họp lẽ ra bắt đầu lúc 3 giờ vậy mà chẳng ai đến."
+    }
+  },
+  "n3-031": {
+    "drills": [
+      {
+        "q": "あの店はいつも込んでいるから、今から行っても席が空いている（　）。",
+        "options": [
+          "はずだ",
+          "はずがない",
+          "わけだ",
+          "ことになる"
+        ],
+        "answer": 1,
+        "vi": "Quán đó lúc nào cũng đông nên giờ đi thì chắc chắn không còn chỗ trống."
+      },
+      {
+        "q": "まじめな田中さんが会議を無断で休む（　）。",
+        "options": [
+          "ことにする",
+          "ようにする",
+          "ことだ",
+          "はずがない"
+        ],
+        "answer": 3,
+        "vi": "Anh Tanaka nghiêm túc như thế không thể nào tự ý nghỉ họp."
+      }
+    ],
+    "order": {
+      "pre": "ちゃんと鍵をかけたから、",
+      "parts": [
+        "泥棒が",
+        "入れる",
+        "はずが",
+        "ない"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Tôi đã khóa cửa cẩn thận nên trộm không thể nào vào được."
+    }
+  },
+  "n3-032": {
+    "drills": [
+      {
+        "q": "彼は宿題を忘れた（　）、教科書も持ってこなかった。",
+        "options": [
+          "ばかりか",
+          "かわりに",
+          "くせに",
+          "うちに"
+        ],
+        "answer": 0,
+        "vi": "Cậu ấy không chỉ quên bài tập mà còn không mang cả sách giáo khoa."
+      },
+      {
+        "q": "この店は値段が安い（　）、味もいい。",
+        "options": [
+          "せいで",
+          "ことに",
+          "ばかりか",
+          "ほど"
+        ],
+        "answer": 2,
+        "vi": "Quán này không chỉ rẻ mà còn ngon."
+      }
+    ],
+    "order": {
+      "pre": "その歌手は",
+      "parts": [
+        "日本",
+        "ばかりか",
+        "アジア中で",
+        "人気が"
+      ],
+      "star": 0,
+      "post": "ある。",
+      "vi": "Ca sĩ đó không chỉ nổi tiếng ở Nhật mà còn khắp châu Á."
+    }
+  },
+  "n3-033": {
+    "drills": [
+      {
+        "q": "子ども（　）、大人もこのゲームに夢中だ。",
+        "options": [
+          "ばかりでなく",
+          "にとって",
+          "として",
+          "によって"
+        ],
+        "answer": 0,
+        "vi": "Không chỉ trẻ em mà cả người lớn cũng mê trò chơi này."
+      },
+      {
+        "q": "彼は勉強ができる（　）、スポーツも得意だ。",
+        "options": [
+          "かわりに",
+          "くせに",
+          "ばかりでなく",
+          "ために"
+        ],
+        "answer": 2,
+        "vi": "Anh ấy không chỉ học giỏi mà còn giỏi thể thao."
+      }
+    ],
+    "order": {
+      "pre": "運動は",
+      "parts": [
+        "体の",
+        "健康",
+        "ばかりでなく",
+        "心にも"
+      ],
+      "star": 1,
+      "post": "いい。",
+      "vi": "Vận động không chỉ tốt cho cơ thể mà còn tốt cho cả sức khỏe tinh thần."
+    }
+  },
+  "n3-034": {
+    "drills": [
+      {
+        "q": "弟は毎日ゲームをして（　）、全然勉強しない。",
+        "options": [
+          "しまって",
+          "ほしくて",
+          "いただいて",
+          "ばかりいて"
+        ],
+        "answer": 3,
+        "vi": "Em trai tôi ngày nào cũng chỉ toàn chơi game, chẳng học hành gì."
+      },
+      {
+        "q": "泣いて（　）いないで、何があったのか話してごらん。",
+        "options": [
+          "ほど",
+          "ばかり",
+          "まで",
+          "こそ"
+        ],
+        "answer": 1,
+        "vi": "Đừng chỉ khóc mãi thế, hãy kể xem đã có chuyện gì."
+      }
+    ],
+    "order": {
+      "pre": "夫は休みの日に",
+      "parts": [
+        "寝て",
+        "ばかり",
+        "いて",
+        "家事を"
+      ],
+      "star": 2,
+      "post": "手伝ってくれない。",
+      "vi": "Ngày nghỉ chồng tôi chỉ toàn ngủ, chẳng giúp việc nhà."
+    }
+  },
+  "n3-035": {
+    "drills": [
+      {
+        "q": "日本に来た（　）のころは、何もわからなかった。",
+        "options": [
+          "まま",
+          "うち",
+          "ばかり",
+          "ほど"
+        ],
+        "answer": 2,
+        "vi": "Hồi mới đến Nhật, tôi chẳng hiểu gì cả."
+      },
+      {
+        "q": "今起きた（　）で、まだ顔も洗っていない。",
+        "options": [
+          "ばかり",
+          "ほど",
+          "だらけ",
+          "さえ"
+        ],
+        "answer": 0,
+        "vi": "Tôi vừa mới dậy nên còn chưa rửa mặt."
+      }
+    ],
+    "order": {
+      "pre": "さっき",
+      "parts": [
+        "昼ご飯を",
+        "食べた",
+        "ばかり",
+        "なのに"
+      ],
+      "star": 3,
+      "post": "、もうおなかがすいた。",
+      "vi": "Vừa mới ăn trưa lúc nãy vậy mà đã đói rồi."
+    }
+  },
+  "n3-036": {
+    "drills": [
+      {
+        "q": "足が痛くて、もう一歩も歩けない（　）疲れた。",
+        "options": [
+          "ばかり",
+          "ほど",
+          "まま",
+          "ついでに"
+        ],
+        "answer": 1,
+        "vi": "Tôi mệt đến mức chân đau, không thể bước thêm một bước nào nữa."
+      },
+      {
+        "q": "その知らせを聞いて、泣きたくなる（　）うれしかった。",
+        "options": [
+          "ばかり",
+          "だらけ",
+          "っぽい",
+          "ほど"
+        ],
+        "answer": 3,
+        "vi": "Nghe tin đó, tôi vui đến mức muốn khóc."
+      }
+    ],
+    "order": {
+      "pre": "昨日の試験は",
+      "parts": [
+        "頭が",
+        "痛く",
+        "なる",
+        "ほど"
+      ],
+      "star": 0,
+      "post": "難しかった。",
+      "vi": "Bài thi hôm qua khó đến mức nhức cả đầu."
+    }
+  },
+  "n3-037": {
+    "drills": [
+      {
+        "q": "日本語は勉強すれば（　）、おもしろくなる。",
+        "options": [
+          "勉強したほど",
+          "勉強するほど",
+          "勉強しないほど",
+          "勉強するまで"
+        ],
+        "answer": 1,
+        "vi": "Tiếng Nhật càng học càng thấy thú vị."
+      },
+      {
+        "q": "部屋は広ければ（　）いいというわけではない。",
+        "options": [
+          "広くほど",
+          "広いなほど",
+          "広ければほど",
+          "広いほど"
+        ],
+        "answer": 3,
+        "vi": "Không phải phòng càng rộng thì càng tốt."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "練習",
+        "すれば",
+        "する",
+        "ほど"
+      ],
+      "star": 1,
+      "post": "上手になる。",
+      "vi": "Càng luyện tập càng giỏi lên."
+    }
+  },
+  "n3-038": {
+    "drills": [
+      {
+        "q": "今年の夏は去年（　）暑くない。",
+        "options": [
+          "ほど",
+          "だけ",
+          "しか",
+          "ばかり"
+        ],
+        "answer": 0,
+        "vi": "Mùa hè năm nay không nóng bằng năm ngoái."
+      },
+      {
+        "q": "私の料理は、母の料理ほど（　）。",
+        "options": [
+          "おいしい",
+          "おいしかった",
+          "おいしくない",
+          "おいしそうだ"
+        ],
+        "answer": 2,
+        "vi": "Món ăn của tôi không ngon bằng món mẹ nấu."
+      }
+    ],
+    "order": {
+      "pre": "この町は人が",
+      "parts": [
+        "東京",
+        "ほど",
+        "多く",
+        "ない"
+      ],
+      "star": 2,
+      "post": "ので住みやすい。",
+      "vi": "Thị trấn này không đông người bằng Tokyo nên dễ sống."
+    }
+  },
+  "n3-039": {
+    "drills": [
+      {
+        "q": "医者に、お酒を飲みすぎない（　）言われた。",
+        "options": [
+          "ために",
+          "ことに",
+          "ほど",
+          "ように"
+        ],
+        "answer": 3,
+        "vi": "Tôi bị bác sĩ dặn là đừng uống rượu quá nhiều."
+      },
+      {
+        "q": "母は私に、早く部屋を片付ける（　）言った。",
+        "options": [
+          "ために",
+          "ように",
+          "ことで",
+          "ほど"
+        ],
+        "answer": 1,
+        "vi": "Mẹ bảo tôi mau dọn phòng."
+      }
+    ],
+    "order": {
+      "pre": "先生は学生たちに、図書館では",
+      "parts": [
+        "大きな",
+        "声を",
+        "出さない",
+        "ように"
+      ],
+      "star": 3,
+      "post": "注意した。",
+      "vi": "Thầy giáo nhắc học sinh không được nói to trong thư viện."
+    }
+  },
+  "n3-040": {
+    "drills": [
+      {
+        "q": "後ろの席の人にも見える（　）、字を大きく書いた。",
+        "options": [
+          "ために",
+          "ことに",
+          "ように",
+          "ほど"
+        ],
+        "answer": 2,
+        "vi": "Tôi viết chữ to để người ngồi ở hàng ghế sau cũng nhìn thấy."
+      },
+      {
+        "q": "風邪をひかない（　）、毎日うがいをしている。",
+        "options": [
+          "ように",
+          "ことに",
+          "ばかりに",
+          "くせに"
+        ],
+        "answer": 0,
+        "vi": "Tôi súc miệng mỗi ngày để không bị cảm."
+      }
+    ],
+    "order": {
+      "pre": "大事な会議に",
+      "parts": [
+        "遅れない",
+        "ように",
+        "目覚まし",
+        "時計を"
+      ],
+      "star": 0,
+      "post": "二つかけた。",
+      "vi": "Để không bị muộn cuộc họp quan trọng, tôi đặt hai cái đồng hồ báo thức."
+    }
+  },
+  "n3-041": {
+    "drills": [
+      {
+        "q": "毎日練習して、やっと自転車に乗れる（　）。",
+        "options": [
+          "ことになった",
+          "ようにした",
+          "ようになった",
+          "ことにした"
+        ],
+        "answer": 2,
+        "vi": "Luyện tập mỗi ngày, cuối cùng tôi đã đi được xe đạp."
+      },
+      {
+        "q": "子どもが生まれてから、夜遅くまで飲みに行かない（　）。",
+        "options": [
+          "ようになった",
+          "ばかりになった",
+          "ところになった",
+          "ほどになった"
+        ],
+        "answer": 0,
+        "vi": "Từ khi có con, tôi không còn đi uống đến khuya nữa."
+      }
+    ],
+    "order": {
+      "pre": "三か月勉強して、",
+      "parts": [
+        "簡単な",
+        "漢字が",
+        "読める",
+        "ように"
+      ],
+      "star": 1,
+      "post": "なった。",
+      "vi": "Học ba tháng, tôi đã đọc được những chữ Hán đơn giản."
+    }
+  },
+  "n3-042": {
+    "drills": [
+      {
+        "q": "体のために、できるだけ毎日野菜を食べる（　）。",
+        "options": [
+          "ようになった",
+          "ようにしている",
+          "ばかりだ",
+          "ところだ"
+        ],
+        "answer": 1,
+        "vi": "Vì sức khỏe, tôi cố gắng ăn rau mỗi ngày nhiều nhất có thể."
+      },
+      {
+        "q": "約束の時間には遅れない（　）ください。",
+        "options": [
+          "ようになって",
+          "ことにして",
+          "ばかりで",
+          "ようにして"
+        ],
+        "answer": 3,
+        "vi": "Hãy chú ý đừng đến muộn giờ hẹn."
+      }
+    ],
+    "order": {
+      "pre": "目が疲れるので、夜は",
+      "parts": [
+        "パソコンを",
+        "使わない",
+        "ように",
+        "して"
+      ],
+      "star": 2,
+      "post": "いる。",
+      "vi": "Vì mỏi mắt nên buổi tối tôi cố gắng không dùng máy tính."
+    }
+  },
+  "n3-043": {
+    "drills": [
+      {
+        "q": "彼はすぐ怒るし、子ども（　）ところがある。",
+        "options": [
+          "っぽい",
+          "がちな",
+          "気味な",
+          "だらけな"
+        ],
+        "answer": 0,
+        "vi": "Anh ấy hay nổi giận, có phần trẻ con."
+      },
+      {
+        "q": "このスープは水（　）て、あまり味がしない。",
+        "options": [
+          "らしく",
+          "がちで",
+          "っぽく",
+          "だらけで"
+        ],
+        "answer": 2,
+        "vi": "Món súp này loãng như nước, chẳng có vị gì mấy."
+      }
+    ],
+    "order": {
+      "pre": "彼女は",
+      "parts": [
+        "白っぽい",
+        "服を",
+        "着て",
+        "いる"
+      ],
+      "star": 3,
+      "post": "ことが多い。",
+      "vi": "Cô ấy lúc nào cũng mặc quần áo màu trắng trắng."
+    }
+  },
+  "n3-044": {
+    "drills": [
+      {
+        "q": "冬は外に出ないので、運動不足になり（　）。",
+        "options": [
+          "っぽい",
+          "ばかりだ",
+          "ほどだ",
+          "がちだ"
+        ],
+        "answer": 3,
+        "vi": "Mùa đông ít ra ngoài nên dễ bị thiếu vận động."
+      },
+      {
+        "q": "彼女は病気（　）で、よく学校を休む。",
+        "options": [
+          "っぽい",
+          "がち",
+          "らしい",
+          "だらけ"
+        ],
+        "answer": 1,
+        "vi": "Cô ấy hay đau ốm nên thường nghỉ học."
+      }
+    ],
+    "order": {
+      "pre": "忙しい時は",
+      "parts": [
+        "朝ご飯を",
+        "抜き",
+        "がち",
+        "になる"
+      ],
+      "star": 0,
+      "post": "。",
+      "vi": "Lúc bận tôi hay bỏ bữa sáng."
+    }
+  },
+  "n3-045": {
+    "drills": [
+      {
+        "q": "昨日から少し風邪（　）なので、今日は早く寝ます。",
+        "options": [
+          "っぽい",
+          "だらけ",
+          "ばかり",
+          "気味"
+        ],
+        "answer": 3,
+        "vi": "Từ hôm qua tôi hơi bị cảm nên hôm nay sẽ ngủ sớm."
+      },
+      {
+        "q": "最近仕事が忙しくて、少し疲れ（　）だ。",
+        "options": [
+          "だらけ",
+          "気味",
+          "ばかり",
+          "ほど"
+        ],
+        "answer": 1,
+        "vi": "Dạo này công việc bận nên tôi hơi mệt."
+      }
+    ],
+    "order": {
+      "pre": "最近",
+      "parts": [
+        "少し",
+        "寝不足",
+        "気味",
+        "なので"
+      ],
+      "star": 1,
+      "post": "コーヒーを飲んだ。",
+      "vi": "Dạo này hơi thiếu ngủ nên tôi đã uống cà phê."
+    }
+  },
+  "n3-046": {
+    "drills": [
+      {
+        "q": "家を出（　）としたとき、電話が鳴った。",
+        "options": [
+          "る",
+          "た",
+          "よう",
+          "ない"
+        ],
+        "answer": 2,
+        "vi": "Đúng lúc tôi định ra khỏi nhà thì điện thoại reo."
+      },
+      {
+        "q": "赤ちゃんが一人で立ち上がろう（　）している。",
+        "options": [
+          "と",
+          "に",
+          "を",
+          "で"
+        ],
+        "answer": 0,
+        "vi": "Em bé đang cố gắng tự mình đứng dậy."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "ドアを",
+        "開け",
+        "ようと",
+        "したら"
+      ],
+      "star": 2,
+      "post": "鍵がかかっていた。",
+      "vi": "Tôi định mở cửa thì thấy cửa đã khóa."
+    }
+  },
+  "n3-047": {
+    "drills": [
+      {
+        "q": "息子は何度言っても野菜を食べ（　）。",
+        "options": [
+          "ようとする",
+          "ようとしない",
+          "ようにしない",
+          "ようになる"
+        ],
+        "answer": 1,
+        "vi": "Con trai tôi nói bao nhiêu lần cũng nhất định không chịu ăn rau."
+      },
+      {
+        "q": "彼は自分の間違いをなかなか認め（　）。",
+        "options": [
+          "ようとする",
+          "ないようにする",
+          "ようにならない",
+          "ようとしない"
+        ],
+        "answer": 3,
+        "vi": "Anh ta mãi không chịu thừa nhận sai lầm của mình."
+      }
+    ],
+    "order": {
+      "pre": "弟はいくら聞いても",
+      "parts": [
+        "遅れた",
+        "理由を",
+        "話そうと",
+        "しない"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Hỏi bao nhiêu em trai tôi cũng không chịu nói lý do đến muộn."
+    }
+  },
+  "n3-048": {
+    "drills": [
+      {
+        "q": "朝ご飯を（　）、学校へ行った。",
+        "options": [
+          "食べずに",
+          "食べないずに",
+          "食べずで",
+          "食べなくずに"
+        ],
+        "answer": 0,
+        "vi": "Tôi đến trường mà không ăn sáng."
+      },
+      {
+        "q": "勉強（　）テストを受けたら、ひどい点だった。",
+        "options": [
+          "しずに",
+          "さずに",
+          "せずに",
+          "しないずに"
+        ],
+        "answer": 2,
+        "vi": "Đi thi mà không học nên điểm rất tệ."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "傘を",
+        "持た",
+        "ずに",
+        "出かけたら"
+      ],
+      "star": 0,
+      "post": "雨に降られた。",
+      "vi": "Ra ngoài mà không mang ô nên tôi bị dính mưa."
+    }
+  },
+  "n3-049": {
+    "drills": [
+      {
+        "q": "少し遠いけど、歩いて行け（　）。",
+        "options": [
+          "ないことはない",
+          "ないことにする",
+          "ないばかりだ",
+          "ないことか"
+        ],
+        "answer": 0,
+        "vi": "Hơi xa nhưng không phải là không đi bộ được."
+      },
+      {
+        "q": "このくらいの量なら、一日で終わら（　）が、かなり大変だ。",
+        "options": [
+          "ないうちに",
+          "ないまま",
+          "ないことはない",
+          "ないように"
+        ],
+        "answer": 2,
+        "vi": "Với khối lượng này thì không phải là không thể xong trong một ngày, nhưng khá vất vả."
+      }
+    ],
+    "order": {
+      "pre": "その気持ちは",
+      "parts": [
+        "わから",
+        "ないことは",
+        "ない",
+        "けれど"
+      ],
+      "star": 1,
+      "post": "、賛成はできない。",
+      "vi": "Không phải là tôi không hiểu cảm giác đó, nhưng tôi không thể tán thành."
+    }
+  },
+  "n3-050": {
+    "drills": [
+      {
+        "q": "人は誰でも失敗する（　）。",
+        "options": [
+          "ことだ",
+          "ことか",
+          "ところだ",
+          "ものだ"
+        ],
+        "answer": 3,
+        "vi": "Con người ai cũng có lúc thất bại."
+      },
+      {
+        "q": "子どもは外で遊びたがる（　）だ。",
+        "options": [
+          "こと",
+          "もの",
+          "ところ",
+          "ばかり"
+        ],
+        "answer": 1,
+        "vi": "Trẻ con vốn dĩ thích chơi ở ngoài."
+      }
+    ],
+    "order": {
+      "pre": "親というのは",
+      "parts": [
+        "子どもの",
+        "ことを",
+        "心配する",
+        "もの"
+      ],
+      "star": 2,
+      "post": "だ。",
+      "vi": "Cha mẹ thì vốn dĩ luôn lo lắng cho con cái."
+    }
+  },
+  "n3-051": {
+    "drills": [
+      {
+        "q": "学生のころは、よくこの喫茶店に来た（　）。",
+        "options": [
+          "ことだ",
+          "ばかりだ",
+          "ものだ",
+          "ところだ"
+        ],
+        "answer": 2,
+        "vi": "Hồi còn là sinh viên, tôi thường hay đến quán cà phê này."
+      },
+      {
+        "q": "子どものころは、毎日暗くなるまで外で遊んだ（　）なあ。",
+        "options": [
+          "ものだ",
+          "ことだ",
+          "ことか",
+          "わけだ"
+        ],
+        "answer": 0,
+        "vi": "Hồi nhỏ, ngày nào tôi cũng chơi ngoài trời đến tối mịt."
+      }
+    ],
+    "order": {
+      "pre": "昔は夏になると、よく",
+      "parts": [
+        "この",
+        "川で",
+        "泳いだ",
+        "もの"
+      ],
+      "star": 3,
+      "post": "だ。",
+      "vi": "Ngày xưa cứ đến mùa hè là tôi lại hay bơi ở con sông này."
+    }
+  },
+  "n3-052": {
+    "drills": [
+      {
+        "q": "「どうして宿題をしなかったの？」「だって、時間がなかったんだ（　）。」",
+        "options": [
+          "こと",
+          "もの",
+          "わけ",
+          "はず"
+        ],
+        "answer": 1,
+        "vi": "A: \"Sao con không làm bài tập?\" B: \"Tại vì con không có thời gian mà.\""
+      },
+      {
+        "q": "「一人で行けるよ。もう子どもじゃないんだ（　）。」",
+        "options": [
+          "こと",
+          "ほど",
+          "ばかり",
+          "もん"
+        ],
+        "answer": 3,
+        "vi": "\"Con tự đi được mà. Con đâu còn là trẻ con nữa.\""
+      }
+    ],
+    "order": {
+      "pre": "「なぜ傘を持ってこなかったの？」「だって、",
+      "parts": [
+        "朝は",
+        "晴れて",
+        "いたん",
+        "だもの"
+      ],
+      "star": 0,
+      "post": "。」",
+      "vi": "A: \"Sao không mang ô?\" B: \"Tại vì buổi sáng trời nắng mà.\""
+    }
+  },
+  "n3-053": {
+    "drills": [
+      {
+        "q": "約束は守る（　）だ。",
+        "options": [
+          "はず",
+          "べき",
+          "わけ",
+          "まま"
+        ],
+        "answer": 1,
+        "vi": "Đã hứa thì phải giữ lời."
+      },
+      {
+        "q": "困っている人がいたら、助ける（　）だと思う。",
+        "options": [
+          "ほど",
+          "うち",
+          "まま",
+          "べき"
+        ],
+        "answer": 3,
+        "vi": "Tôi nghĩ nếu có người gặp khó khăn thì nên giúp đỡ."
+      }
+    ],
+    "order": {
+      "pre": "人の話は",
+      "parts": [
+        "最後まで",
+        "聞く",
+        "べきだと",
+        "思う"
+      ],
+      "star": 1,
+      "post": "。",
+      "vi": "Tôi nghĩ nên nghe người khác nói đến cuối."
+    }
+  },
+  "n3-054": {
+    "drills": [
+      {
+        "q": "人の悪口を言う（　）。",
+        "options": [
+          "べきではない",
+          "べきだった",
+          "はずではない",
+          "ものだ"
+        ],
+        "answer": 0,
+        "vi": "Không nên nói xấu người khác."
+      },
+      {
+        "q": "体調が悪いときは、無理をする（　）。",
+        "options": [
+          "ようにする",
+          "ことにする",
+          "べきではない",
+          "ばかりだ"
+        ],
+        "answer": 2,
+        "vi": "Khi sức khỏe không tốt thì không nên cố quá sức."
+      }
+    ],
+    "order": {
+      "pre": "他人の手紙を",
+      "parts": [
+        "勝手に",
+        "読む",
+        "べきでは",
+        "ない"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Không nên tự tiện đọc thư của người khác."
+    }
+  },
+  "n3-055": {
+    "drills": [
+      {
+        "q": "席に座った（　）、電車が急に止まった。",
+        "options": [
+          "うちに",
+          "ついでに",
+          "たびに",
+          "とたん"
+        ],
+        "answer": 3,
+        "vi": "Vừa ngồi xuống ghế thì tàu đột ngột dừng lại."
+      },
+      {
+        "q": "急に立ち上がった（　）に、めまいがした。",
+        "options": [
+          "うち",
+          "とたん",
+          "たび",
+          "まま"
+        ],
+        "answer": 1,
+        "vi": "Vừa đột ngột đứng dậy thì tôi bị chóng mặt."
+      }
+    ],
+    "order": {
+      "pre": "子どもは",
+      "parts": [
+        "母親の",
+        "顔を",
+        "見た",
+        "とたん"
+      ],
+      "star": 3,
+      "post": "泣き出した。",
+      "vi": "Đứa trẻ vừa nhìn thấy mặt mẹ là òa khóc."
+    }
+  },
+  "n3-056": {
+    "drills": [
+      {
+        "q": "会議の（　）に、携帯電話が鳴ってしまった。",
+        "options": [
+          "うち",
+          "ところ",
+          "最中",
+          "まま"
+        ],
+        "answer": 2,
+        "vi": "Đúng lúc đang họp thì điện thoại lại reo."
+      },
+      {
+        "q": "料理をしている（　）に、停電した。",
+        "options": [
+          "最中",
+          "とたん",
+          "ばかり",
+          "ついで"
+        ],
+        "answer": 0,
+        "vi": "Đúng lúc đang nấu ăn thì mất điện."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "大事な",
+        "話を",
+        "している",
+        "最中に"
+      ],
+      "star": 0,
+      "post": "電話がかかってきた。",
+      "vi": "Đúng lúc đang nói chuyện quan trọng thì có điện thoại gọi đến."
+    }
+  },
+  "n3-057": {
+    "drills": [
+      {
+        "q": "最近、物の値段は上がる（　）。",
+        "options": [
+          "ばかりか",
+          "ことにした",
+          "一方だ",
+          "ところだった"
+        ],
+        "answer": 2,
+        "vi": "Gần đây giá cả cứ tăng lên mãi."
+      },
+      {
+        "q": "彼の病気は悪くなる（　）で、とても心配だ。",
+        "options": [
+          "一方",
+          "ほど",
+          "まま",
+          "だらけ"
+        ],
+        "answer": 0,
+        "vi": "Bệnh của anh ấy ngày càng nặng thêm, tôi rất lo."
+      }
+    ],
+    "order": {
+      "pre": "この町の",
+      "parts": [
+        "人口は",
+        "年々",
+        "減る",
+        "一方"
+      ],
+      "star": 1,
+      "post": "だ。",
+      "vi": "Dân số của thị trấn này cứ giảm dần qua từng năm."
+    }
+  },
+  "n3-058": {
+    "drills": [
+      {
+        "q": "電気がついているから、彼は家にいる（　）。",
+        "options": [
+          "わけがない",
+          "に違いない",
+          "ことはない",
+          "ようにする"
+        ],
+        "answer": 1,
+        "vi": "Đèn đang sáng nên chắc chắn anh ấy đang ở nhà."
+      },
+      {
+        "q": "彼女の顔色が悪い。きっと疲れている（　）。",
+        "options": [
+          "ことにする",
+          "ばかりだ",
+          "べきだ",
+          "に違いない"
+        ],
+        "answer": 3,
+        "vi": "Sắc mặt cô ấy không tốt. Chắc chắn là cô ấy đang mệt."
+      }
+    ],
+    "order": {
+      "pre": "あの店はいつも込んでいるから、",
+      "parts": [
+        "料理が",
+        "おいしい",
+        "に違い",
+        "ない"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Quán đó lúc nào cũng đông nên chắc chắn đồ ăn ngon."
+    }
+  },
+  "n3-059": {
+    "drills": [
+      {
+        "q": "友達が車で送ってくれたので、タクシーを使わ（　）。",
+        "options": [
+          "ずに済んだ",
+          "ないところだった",
+          "ないばかりだった",
+          "ないくせだった"
+        ],
+        "answer": 0,
+        "vi": "Bạn chở tôi bằng ô tô nên tôi không cần phải đi taxi."
+      },
+      {
+        "q": "早く病院へ行ったので、手術をし（　）。",
+        "options": [
+          "ないところだった",
+          "ないまま済んだ",
+          "ないで済んだ",
+          "ないうちに済んだ"
+        ],
+        "answer": 2,
+        "vi": "Vì đi bệnh viện sớm nên tôi không cần phải phẫu thuật."
+      }
+    ],
+    "order": {
+      "pre": "近くに",
+      "parts": [
+        "コンビニが",
+        "できた",
+        "ので",
+        "遠くまで"
+      ],
+      "star": 3,
+      "post": "行かずに済む。",
+      "vi": "Gần nhà đã có cửa hàng tiện lợi nên không cần phải đi xa nữa."
+    }
+  },
+  "n3-060": {
+    "drills": [
+      {
+        "q": "思ったより軽いけがで、一週間の入院（　）。",
+        "options": [
+          "に済んだ",
+          "と済んだ",
+          "へ済んだ",
+          "で済んだ"
+        ],
+        "answer": 3,
+        "vi": "Vết thương nhẹ hơn tôi nghĩ nên chỉ cần nằm viện một tuần là xong."
+      },
+      {
+        "q": "電話（　）用事なら、わざわざ行かなくてもいい。",
+        "options": [
+          "に済む",
+          "で済む",
+          "が済む",
+          "を済む"
+        ],
+        "answer": 1,
+        "vi": "Nếu là việc chỉ cần gọi điện là xong thì không cần phải cất công đi."
+      }
+    ],
+    "order": {
+      "pre": "謝って",
+      "parts": [
+        "済む",
+        "こと",
+        "では",
+        "ない"
+      ],
+      "star": 0,
+      "post": "でしょう。",
+      "vi": "Đây đâu phải chuyện chỉ cần xin lỗi là xong."
+    }
+  },
+  "n3-061": {
+    "drills": [
+      {
+        "q": "この部屋のパソコンは自由に使っても（　）。",
+        "options": [
+          "いけません",
+          "なりません",
+          "たまりません",
+          "構いません"
+        ],
+        "answer": 3,
+        "vi": "Máy tính trong phòng này có thể dùng thoải mái cũng không sao."
+      },
+      {
+        "q": "字は下手（　）から、丁寧に書いてください。",
+        "options": [
+          "では構わない",
+          "でも構わない",
+          "でも構う",
+          "だけ構わない"
+        ],
+        "answer": 1,
+        "vi": "Chữ xấu cũng không sao, nên hãy viết cẩn thận."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "支払いは",
+        "来月",
+        "でも",
+        "構いません"
+      ],
+      "star": 1,
+      "post": "よ。",
+      "vi": "Việc thanh toán để tháng sau cũng không sao đâu."
+    }
+  },
+  "n3-062": {
+    "drills": [
+      {
+        "q": "窓を開けた（　）寝てしまって、風邪をひいた。",
+        "options": [
+          "うちに",
+          "ついでに",
+          "まま",
+          "たびに"
+        ],
+        "answer": 2,
+        "vi": "Tôi để nguyên cửa sổ mở rồi ngủ quên nên bị cảm."
+      },
+      {
+        "q": "この野菜は生の（　）食べられます。",
+        "options": [
+          "まま",
+          "うち",
+          "たび",
+          "ついで"
+        ],
+        "answer": 0,
+        "vi": "Loại rau này có thể ăn sống nguyên như vậy."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "眼鏡を",
+        "かけた",
+        "まま",
+        "お風呂に"
+      ],
+      "star": 2,
+      "post": "入ってしまった。",
+      "vi": "Tôi lỡ vào bồn tắm mà vẫn đeo nguyên kính."
+    }
+  },
+  "n3-063": {
+    "drills": [
+      {
+        "q": "この地図は駅（　）描かれている。",
+        "options": [
+          "にとって",
+          "を中心に",
+          "について",
+          "に対して"
+        ],
+        "answer": 1,
+        "vi": "Tấm bản đồ này được vẽ lấy nhà ga làm trung tâm."
+      },
+      {
+        "q": "今回の会議では、来年の予算（　）話し合った。",
+        "options": [
+          "にとって",
+          "に比べて",
+          "として",
+          "を中心に"
+        ],
+        "answer": 3,
+        "vi": "Trong cuộc họp lần này, chúng tôi thảo luận chủ yếu về ngân sách năm sau."
+      }
+    ],
+    "order": {
+      "pre": "この",
+      "parts": [
+        "祭りは",
+        "若者",
+        "を中心に",
+        "盛り上がって"
+      ],
+      "star": 3,
+      "post": "いる。",
+      "vi": "Lễ hội này đang sôi động với lực lượng chính là giới trẻ."
+    }
+  },
+  "n3-064": {
+    "drills": [
+      {
+        "q": "校長先生（　）、多くの先生方が卒業式に出席した。",
+        "options": [
+          "をはじめ",
+          "にとって",
+          "について",
+          "に比べて"
+        ],
+        "answer": 0,
+        "vi": "Đứng đầu là thầy hiệu trưởng, nhiều thầy cô đã đến dự lễ tốt nghiệp."
+      },
+      {
+        "q": "京都には金閣寺（　）、有名なお寺がたくさんある。",
+        "options": [
+          "にとって",
+          "として",
+          "をはじめ",
+          "によって"
+        ],
+        "answer": 2,
+        "vi": "Ở Kyoto có nhiều ngôi chùa nổi tiếng, tiêu biểu là chùa Kinkakuji."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "父を",
+        "はじめ",
+        "家族",
+        "みんなが"
+      ],
+      "star": 0,
+      "post": "私の合格を喜んでくれた。",
+      "vi": "Cả gia đình, mà trước hết là bố, đều vui mừng vì tôi thi đỗ."
+    }
+  },
+  "n3-065": {
+    "drills": [
+      {
+        "q": "時間がたつ（　）、悲しい気持ちも少しずつ薄れていった。",
+        "options": [
+          "につれて",
+          "とたんに",
+          "ついでに",
+          "たびに"
+        ],
+        "answer": 0,
+        "vi": "Thời gian trôi qua, nỗi buồn cũng dần dần phai nhạt."
+      },
+      {
+        "q": "秋が深まる（　）、木の葉が赤くなっていく。",
+        "options": [
+          "ついでに",
+          "たびに",
+          "につれて",
+          "くせに"
+        ],
+        "answer": 2,
+        "vi": "Thu càng sâu thì lá cây càng đỏ dần."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "山を",
+        "高く",
+        "登る",
+        "につれて"
+      ],
+      "star": 1,
+      "post": "空気が冷たくなった。",
+      "vi": "Càng leo lên cao, không khí càng lạnh."
+    }
+  },
+  "n3-066": {
+    "drills": [
+      {
+        "q": "今夜から明日の朝（　）、大雨が降るでしょう。",
+        "options": [
+          "について",
+          "に対して",
+          "として",
+          "にかけて"
+        ],
+        "answer": 3,
+        "vi": "Từ đêm nay đến sáng mai có lẽ sẽ có mưa lớn."
+      },
+      {
+        "q": "関東から東北（　）の地域で、大きな地震があった。",
+        "options": [
+          "にとって",
+          "にかけて",
+          "によって",
+          "として"
+        ],
+        "answer": 1,
+        "vi": "Đã xảy ra trận động đất lớn ở khu vực từ Kanto đến Tohoku."
+      }
+    ],
+    "order": {
+      "pre": "日本では",
+      "parts": [
+        "七月",
+        "から",
+        "九月",
+        "にかけて"
+      ],
+      "star": 2,
+      "post": "台風が多い。",
+      "vi": "Ở Nhật, từ tháng Bảy đến tháng Chín có nhiều bão."
+    }
+  },
+  "n3-067": {
+    "drills": [
+      {
+        "q": "わからないことがあったら、先生に聞け（　）。",
+        "options": [
+          "ばいけない",
+          "ばならない",
+          "ばいい",
+          "ばかりだ"
+        ],
+        "answer": 2,
+        "vi": "Nếu có điều gì không hiểu thì chỉ cần hỏi thầy là được."
+      },
+      {
+        "q": "明日は何時に来れ（　）ですか。",
+        "options": [
+          "ばいい",
+          "ばいけない",
+          "ばならない",
+          "ばかり"
+        ],
+        "answer": 0,
+        "vi": "Ngày mai tôi nên đến lúc mấy giờ ạ?"
+      }
+    ],
+    "order": {
+      "pre": "この薬は",
+      "parts": [
+        "一日",
+        "一回",
+        "飲めば",
+        "いい"
+      ],
+      "star": 3,
+      "post": "です。",
+      "vi": "Thuốc này chỉ cần uống mỗi ngày một lần là được."
+    }
+  },
+  "n3-068": {
+    "drills": [
+      {
+        "q": "誰に相談し（　）いいか、わからない。",
+        "options": [
+          "ても",
+          "たら",
+          "ては",
+          "ながら"
+        ],
+        "answer": 1,
+        "vi": "Tôi không biết nên tìm ai để bàn bạc."
+      },
+      {
+        "q": "明日、晴れ（　）いいなあ。",
+        "options": [
+          "ても",
+          "ては",
+          "ながら",
+          "たら"
+        ],
+        "answer": 3,
+        "vi": "Giá mà ngày mai trời nắng thì tốt nhỉ."
+      }
+    ],
+    "order": {
+      "pre": "このプレゼントを",
+      "parts": [
+        "誰に",
+        "渡し",
+        "たら",
+        "いいか"
+      ],
+      "star": 0,
+      "post": "わからない。",
+      "vi": "Tôi không biết nên trao món quà này cho ai."
+    }
+  },
+  "n3-069": {
+    "drills": [
+      {
+        "q": "社長は何時ごろ会社に（　）か。",
+        "options": [
+          "参ります",
+          "いらっしゃいます",
+          "おります",
+          "伺います"
+        ],
+        "answer": 1,
+        "vi": "Giám đốc khoảng mấy giờ sẽ đến công ty ạ?"
+      },
+      {
+        "q": "先生、この写真をもう（　）か。",
+        "options": [
+          "拝見しました",
+          "見られになりました",
+          "お見しました",
+          "ご覧になりました"
+        ],
+        "answer": 3,
+        "vi": "Thưa thầy, thầy đã xem bức ảnh này chưa ạ?"
+      }
+    ],
+    "order": {
+      "pre": "先生が",
+      "parts": [
+        "授業で",
+        "おっしゃった",
+        "ことを",
+        "忘れて"
+      ],
+      "star": 1,
+      "post": "しまった。",
+      "vi": "Tôi lỡ quên mất điều thầy đã nói trong giờ học."
+    }
+  },
+  "n3-070": {
+    "drills": [
+      {
+        "q": "社長はもう（　）か。",
+        "options": [
+          "お帰りになりました",
+          "お帰りしました",
+          "お帰りいたしました",
+          "お帰りされました"
+        ],
+        "answer": 0,
+        "vi": "Giám đốc đã về rồi ạ?"
+      },
+      {
+        "q": "何時ごろ（　）ますか。",
+        "options": [
+          "お出かけし",
+          "お出かけいたし",
+          "お出かけになり",
+          "ご出かけになり"
+        ],
+        "answer": 2,
+        "vi": "Khoảng mấy giờ ngài sẽ ra ngoài ạ?"
+      }
+    ],
+    "order": {
+      "pre": "部長は",
+      "parts": [
+        "もう",
+        "お帰りに",
+        "なり",
+        "ました"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Trưởng phòng đã về rồi ạ."
+    }
+  },
+  "n3-071": {
+    "drills": [
+      {
+        "q": "先生は毎朝何時に起き（　）か。",
+        "options": [
+          "させます",
+          "れます",
+          "させられます",
+          "られます"
+        ],
+        "answer": 3,
+        "vi": "Thầy thường dậy lúc mấy giờ mỗi sáng ạ?"
+      },
+      {
+        "q": "社長は明日、大阪へ行か（　）予定です。",
+        "options": [
+          "せる",
+          "れる",
+          "される",
+          "せられる"
+        ],
+        "answer": 1,
+        "vi": "Giám đốc dự định ngày mai sẽ đi Osaka."
+      }
+    ],
+    "order": {
+      "pre": "社長は",
+      "parts": [
+        "新しい",
+        "計画に",
+        "ついて",
+        "話され"
+      ],
+      "star": 3,
+      "post": "ました。",
+      "vi": "Giám đốc đã nói về kế hoạch mới."
+    }
+  },
+  "n3-072": {
+    "drills": [
+      {
+        "q": "先生の作品を（　）。とてもすばらしかったです。",
+        "options": [
+          "ご覧になりました",
+          "お見えになりました",
+          "拝見しました",
+          "拝見になりました"
+        ],
+        "answer": 2,
+        "vi": "Em đã được xem tác phẩm của thầy. Thật tuyệt vời ạ."
+      },
+      {
+        "q": "はじめまして。私、山田と（　）。",
+        "options": [
+          "申します",
+          "おっしゃいます",
+          "言われます",
+          "申されます"
+        ],
+        "answer": 0,
+        "vi": "Xin chào, tôi tên là Yamada."
+      }
+    ],
+    "order": {
+      "pre": "明日の",
+      "parts": [
+        "午後",
+        "三時に",
+        "そちらへ",
+        "伺い"
+      ],
+      "star": 0,
+      "post": "ます。",
+      "vi": "Ba giờ chiều mai tôi sẽ đến chỗ anh chị ạ."
+    }
+  },
+  "n3-073": {
+    "drills": [
+      {
+        "q": "重そうですね。荷物を（　）。",
+        "options": [
+          "お持ちになりましょう",
+          "持たれましょう",
+          "お持ちしましょう",
+          "お持ちくださいましょう"
+        ],
+        "answer": 2,
+        "vi": "Trông nặng quá nhỉ. Để tôi xách hành lý giúp."
+      },
+      {
+        "q": "会議の資料は、明日までに（　）します。",
+        "options": [
+          "お送り",
+          "お送りに",
+          "ご送り",
+          "お送って"
+        ],
+        "answer": 0,
+        "vi": "Tài liệu cuộc họp tôi sẽ gửi trước ngày mai."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "新しい",
+        "商品を",
+        "ご紹介",
+        "します"
+      ],
+      "star": 1,
+      "post": "。",
+      "vi": "Tôi xin giới thiệu sản phẩm mới."
+    }
+  },
+  "n3-074": {
+    "drills": [
+      {
+        "q": "体調が悪いので、今日は早く帰ら（　）。",
+        "options": [
+          "せてくださいます",
+          "せていただきます",
+          "れていただきます",
+          "せていたします"
+        ],
+        "answer": 1,
+        "vi": "Vì không khỏe nên hôm nay tôi xin phép được về sớm."
+      },
+      {
+        "q": "では、私から説明（　）。",
+        "options": [
+          "していただきます",
+          "させてくださいます",
+          "させられます",
+          "させていただきます"
+        ],
+        "answer": 3,
+        "vi": "Vậy thì, tôi xin phép được giải thích."
+      }
+    ],
+    "order": {
+      "pre": "本日は",
+      "parts": [
+        "これで",
+        "失礼",
+        "させて",
+        "いただき"
+      ],
+      "star": 2,
+      "post": "ます。",
+      "vi": "Hôm nay tôi xin phép cáo từ tại đây."
+    }
+  },
+  "n3-075": {
+    "drills": [
+      {
+        "q": "お手洗いはあちら（　）。",
+        "options": [
+          "でございます",
+          "でいらっしゃいます",
+          "でおります",
+          "でいたします"
+        ],
+        "answer": 0,
+        "vi": "Nhà vệ sinh ở đằng kia ạ."
+      },
+      {
+        "q": "申し訳ございません。店長は今、席を外して（　）。",
+        "options": [
+          "ございます",
+          "いたします",
+          "おります",
+          "なさいます"
+        ],
+        "answer": 2,
+        "vi": "Thành thật xin lỗi. Cửa hàng trưởng hiện đang không có ở chỗ ạ."
+      }
+    ],
+    "order": {
+      "pre": "エレベーターは",
+      "parts": [
+        "あちらの",
+        "右側に",
+        "ござい",
+        "ます"
+      ],
+      "star": 3,
+      "post": "。",
+      "vi": "Thang máy ở phía bên phải đằng kia ạ."
+    }
+  },
+  "n3-076": {
+    "drills": [
+      {
+        "q": "先生が駅まで車で送って（　）。",
+        "options": [
+          "いただきました",
+          "さしあげました",
+          "あげました",
+          "くださいました"
+        ],
+        "answer": 3,
+        "vi": "Thầy đã đưa tôi ra ga bằng ô tô."
+      },
+      {
+        "q": "部長に資料をチェックして（　）。",
+        "options": [
+          "くださいました",
+          "いただきました",
+          "さしあげました",
+          "やりました"
+        ],
+        "answer": 1,
+        "vi": "Tôi đã được trưởng phòng kiểm tra tài liệu giúp."
+      }
+    ],
+    "order": {
+      "pre": "先生に",
+      "parts": [
+        "推薦状を",
+        "書いて",
+        "いただいた",
+        "おかげで"
+      ],
+      "star": 0,
+      "post": "就職できた。",
+      "vi": "Nhờ được thầy viết thư giới thiệu mà tôi đã xin được việc."
+    }
+  },
+  "n3-077": {
+    "drills": [
+      {
+        "q": "その仕事、ぜひ私にやら（　）ください。",
+        "options": [
+          "れて",
+          "させられて",
+          "られて",
+          "せて"
+        ],
+        "answer": 3,
+        "vi": "Công việc đó, nhất định hãy để tôi làm."
+      },
+      {
+        "q": "少し考え（　）ください。",
+        "options": [
+          "させられて",
+          "させて",
+          "られて",
+          "せられて"
+        ],
+        "answer": 1,
+        "vi": "Xin hãy cho tôi suy nghĩ một chút."
+      }
+    ],
+    "order": {
+      "pre": "その荷物は",
+      "parts": [
+        "私に",
+        "持た",
+        "せて",
+        "ください"
+      ],
+      "star": 1,
+      "post": "。",
+      "vi": "Hãy để tôi xách hành lý đó."
+    }
+  },
+  "n3-078": {
+    "drills": [
+      {
+        "q": "子どものころ、母に嫌いな野菜を食べ（　）。",
+        "options": [
+          "られた",
+          "させた",
+          "させられた",
+          "させていた"
+        ],
+        "answer": 2,
+        "vi": "Hồi nhỏ, tôi bị mẹ bắt ăn những loại rau mình ghét."
+      },
+      {
+        "q": "先生に教室の掃除を（　）。",
+        "options": [
+          "させられた",
+          "させれた",
+          "されさせた",
+          "させられさせた"
+        ],
+        "answer": 0,
+        "vi": "Tôi bị thầy bắt dọn dẹp lớp học."
+      }
+    ],
+    "order": {
+      "pre": "昨日は部長に",
+      "parts": [
+        "夜遅くまで",
+        "残業",
+        "させ",
+        "られた"
+      ],
+      "star": 2,
+      "post": "。",
+      "vi": "Hôm qua tôi bị trưởng phòng bắt làm thêm đến tận khuya."
+    }
+  },
+  "n3-079": {
+    "drills": [
+      {
+        "q": "田中さん、来月結婚する（　）。",
+        "options": [
+          "ため",
+          "とか",
+          "ほど",
+          "くせ"
+        ],
+        "answer": 1,
+        "vi": "Nghe đâu anh Tanaka tháng sau sẽ kết hôn."
+      },
+      {
+        "q": "天気予報では、明日は今年一番の寒さだ（　）。",
+        "options": [
+          "ように",
+          "ほど",
+          "ばかり",
+          "とか"
+        ],
+        "answer": 3,
+        "vi": "Nghe dự báo thời tiết nói ngày mai sẽ lạnh nhất năm nay."
+      }
+    ],
+    "order": {
+      "pre": "隣の",
+      "parts": [
+        "家の",
+        "息子さんは",
+        "東京の",
+        "大学に"
+      ],
+      "star": 3,
+      "post": "合格したとか。",
+      "vi": "Nghe nói con trai nhà bên đã đỗ vào một trường đại học ở Tokyo."
+    }
+  },
+  "n3-080": {
+    "drills": [
+      {
+        "q": "駅前に新しいカフェができた（　）。",
+        "options": [
+          "って",
+          "ほど",
+          "ばかり",
+          "ため"
+        ],
+        "answer": 0,
+        "vi": "Nghe nói trước ga có một quán cà phê mới mở."
+      },
+      {
+        "q": "「明日の授業、休み（　）。」「本当？」",
+        "options": [
+          "でって",
+          "なって",
+          "だって",
+          "にって"
+        ],
+        "answer": 2,
+        "vi": "\"Nghe nói tiết học ngày mai được nghỉ đấy.\" \"Thật à?\""
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "あの",
+        "映画",
+        "すごく",
+        "おもしろい"
+      ],
+      "star": 0,
+      "post": "って。",
+      "vi": "Nghe nói bộ phim đó hay lắm."
+    }
+  },
+  "n3-081": {
+    "drills": [
+      {
+        "q": "今日は春（　）暖かい日だ。",
+        "options": [
+          "らしい",
+          "みたい",
+          "ような",
+          "がち"
+        ],
+        "answer": 0,
+        "vi": "Hôm nay là một ngày ấm áp đúng chất mùa xuân."
+      },
+      {
+        "q": "彼は男（　）、はっきりと自分の意見を言った。",
+        "options": [
+          "ように",
+          "がちに",
+          "らしく",
+          "だらけに"
+        ],
+        "answer": 2,
+        "vi": "Anh ấy đã nói rõ ràng ý kiến của mình một cách rất đàn ông."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "子ども",
+        "らしい",
+        "元気な",
+        "声が"
+      ],
+      "star": 1,
+      "post": "聞こえてきた。",
+      "vi": "Tôi nghe thấy tiếng nói khỏe khoắn đúng chất trẻ con."
+    }
+  },
+  "n3-082": {
+    "drills": [
+      {
+        "q": "顔が赤いね。熱がある（　）。",
+        "options": [
+          "っぽいだね",
+          "らしいだね",
+          "がちだね",
+          "みたいだね"
+        ],
+        "answer": 3,
+        "vi": "Mặt đỏ quá nhỉ. Hình như bị sốt rồi."
+      },
+      {
+        "q": "彼女はまるで人形（　）かわいい。",
+        "options": [
+          "みたいな",
+          "みたいに",
+          "らしい",
+          "っぽく"
+        ],
+        "answer": 1,
+        "vi": "Cô ấy dễ thương cứ như búp bê vậy."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "あの",
+        "二人は",
+        "本当の",
+        "兄弟"
+      ],
+      "star": 2,
+      "post": "みたいだ。",
+      "vi": "Hai người đó giống như anh em ruột vậy."
+    }
+  },
+  "n3-083": {
+    "drills": [
+      {
+        "q": "彼は何も知らない（　）顔をしている。",
+        "options": [
+          "ように",
+          "そうな",
+          "ような",
+          "らしい"
+        ],
+        "answer": 2,
+        "vi": "Anh ta làm bộ mặt như thể không biết gì."
+      },
+      {
+        "q": "前に説明した（　）、ここではたばこを吸ってはいけません。",
+        "options": [
+          "ように",
+          "ような",
+          "らしく",
+          "みたい"
+        ],
+        "answer": 0,
+        "vi": "Như đã giải thích trước đây, ở đây không được hút thuốc."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "まるで",
+        "雪の",
+        "ように",
+        "白い"
+      ],
+      "star": 3,
+      "post": "肌だ。",
+      "vi": "Làn da trắng như tuyết."
+    }
+  },
+  "n3-084": {
+    "drills": [
+      {
+        "q": "新聞によると、来月から電気代が上がる（　）。",
+        "options": [
+          "ことにする",
+          "ということだ",
+          "ことだ",
+          "わけがない"
+        ],
+        "answer": 1,
+        "vi": "Theo báo chí, nghe nói từ tháng sau tiền điện sẽ tăng."
+      },
+      {
+        "q": "「明日の会議は中止です。」「つまり、明日は会社に来なくてもいい（　）ですか。」",
+        "options": [
+          "ことにする",
+          "というもの",
+          "というより",
+          "ということ"
+        ],
+        "answer": 3,
+        "vi": "A: \"Cuộc họp ngày mai bị hủy.\" B: \"Có nghĩa là ngày mai không cần đến công ty phải không?\""
+      }
+    ],
+    "order": {
+      "pre": "ニュースに",
+      "parts": [
+        "よると",
+        "駅前に",
+        "大きな",
+        "ホテルが"
+      ],
+      "star": 0,
+      "post": "できるということだ。",
+      "vi": "Theo tin tức, nghe nói trước ga sẽ có một khách sạn lớn."
+    }
+  },
+  "n3-085": {
+    "drills": [
+      {
+        "q": "彼は友達（　）、家族のような存在だ。",
+        "options": [
+          "というと",
+          "というより",
+          "といっても",
+          "によって"
+        ],
+        "answer": 1,
+        "vi": "Anh ấy là người như gia đình thì đúng hơn là bạn bè."
+      },
+      {
+        "q": "今日は暖かい（　）、暑いくらいだ。",
+        "options": [
+          "といっても",
+          "ほど",
+          "ばかりか",
+          "というより"
+        ],
+        "answer": 3,
+        "vi": "Hôm nay nói là ấm thì đúng hơn là nóng."
+      }
+    ],
+    "order": {
+      "pre": "この部屋は",
+      "parts": [
+        "静か",
+        "というより",
+        "寂しい",
+        "感じが"
+      ],
+      "star": 1,
+      "post": "する。",
+      "vi": "Căn phòng này nói là yên tĩnh thì đúng hơn là có cảm giác cô quạnh."
+    }
+  },
+  "n3-086": {
+    "drills": [
+      {
+        "q": "料理ができる（　）、簡単なものしか作れない。",
+        "options": [
+          "といっても",
+          "というより",
+          "ばかりか",
+          "おかげで"
+        ],
+        "answer": 0,
+        "vi": "Nói là biết nấu ăn nhưng tôi chỉ nấu được những món đơn giản."
+      },
+      {
+        "q": "社長（　）、社員が三人だけの小さな会社だ。",
+        "options": [
+          "にとって",
+          "として",
+          "といっても",
+          "に対して"
+        ],
+        "answer": 2,
+        "vi": "Tuy nói là giám đốc nhưng đó chỉ là công ty nhỏ có ba nhân viên."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "英語が",
+        "話せる",
+        "といっても",
+        "あいさつ"
+      ],
+      "star": 2,
+      "post": "程度です。",
+      "vi": "Tuy nói là nói được tiếng Anh nhưng chỉ ở mức chào hỏi."
+    }
+  },
+  "n3-087": {
+    "drills": [
+      {
+        "q": "「坊っちゃん」（　）小説を読んだことがありますか。",
+        "options": [
+          "とか",
+          "として",
+          "について",
+          "という"
+        ],
+        "answer": 3,
+        "vi": "Bạn đã từng đọc cuốn tiểu thuyết tên là \"Botchan\" chưa?"
+      },
+      {
+        "q": "試験に合格した（　）知らせを聞いて、安心した。",
+        "options": [
+          "ような",
+          "という",
+          "らしい",
+          "ために"
+        ],
+        "answer": 1,
+        "vi": "Nghe tin là đã thi đỗ, tôi thấy yên tâm."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "さくら",
+        "という",
+        "名前の",
+        "喫茶店で"
+      ],
+      "star": 3,
+      "post": "友達と会った。",
+      "vi": "Tôi đã gặp bạn ở quán cà phê tên là Sakura."
+    }
+  },
+  "n3-088": {
+    "drills": [
+      {
+        "q": "ニュース（　）、今年の冬は寒くなるそうだ。",
+        "options": [
+          "にとって",
+          "に対して",
+          "によると",
+          "として"
+        ],
+        "answer": 2,
+        "vi": "Theo tin tức, nghe nói mùa đông năm nay sẽ lạnh."
+      },
+      {
+        "q": "先生の話（　）、来週テストがあるらしい。",
+        "options": [
+          "によれば",
+          "にとって",
+          "について",
+          "に比べて"
+        ],
+        "answer": 0,
+        "vi": "Theo lời thầy, hình như tuần sau có bài kiểm tra."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "天気",
+        "予報",
+        "によると",
+        "明日は"
+      ],
+      "star": 0,
+      "post": "雪が降るそうだ。",
+      "vi": "Theo dự báo thời tiết, ngày mai trời sẽ có tuyết."
+    }
+  },
+  "n3-089": {
+    "drills": [
+      {
+        "q": "両親にはいつまでも元気でいて（　）。",
+        "options": [
+          "ほしがる",
+          "もらいたがる",
+          "ほしい",
+          "あげる"
+        ],
+        "answer": 2,
+        "vi": "Tôi muốn bố mẹ mãi luôn khỏe mạnh."
+      },
+      {
+        "q": "人が話しているときは、邪魔しないで（　）。",
+        "options": [
+          "ほしい",
+          "ほしがる",
+          "あげる",
+          "ほしくない"
+        ],
+        "answer": 0,
+        "vi": "Khi người khác đang nói, tôi muốn bạn đừng làm phiền."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "子どもには",
+        "自分の",
+        "好きな",
+        "道を"
+      ],
+      "star": 1,
+      "post": "進んでほしい。",
+      "vi": "Tôi muốn con mình đi theo con đường mà nó yêu thích."
+    }
+  },
+  "n3-090": {
+    "drills": [
+      {
+        "q": "先生に相談してみた（　）、いいアドバイスをもらえた。",
+        "options": [
+          "ばかり",
+          "ところ",
+          "まま",
+          "ほど"
+        ],
+        "answer": 1,
+        "vi": "Thử bàn với thầy thì tôi đã nhận được lời khuyên hay."
+      },
+      {
+        "q": "駅前のレストランに行ってみた（　）、今日は休みだった。",
+        "options": [
+          "ばかり",
+          "ついでに",
+          "まま",
+          "ところ"
+        ],
+        "answer": 3,
+        "vi": "Thử đến nhà hàng trước ga thì hôm nay họ nghỉ."
+      }
+    ],
+    "order": {
+      "pre": "店に",
+      "parts": [
+        "電話で",
+        "問い合わせた",
+        "ところ",
+        "もう"
+      ],
+      "star": 2,
+      "post": "売り切れだった。",
+      "vi": "Gọi điện hỏi cửa hàng thì đã bán hết rồi."
+    }
+  },
+  "n3-091": {
+    "drills": [
+      {
+        "q": "目覚ましが鳴らなくて、もう少しで遅刻する（　）。",
+        "options": [
+          "ところだった",
+          "ばかりだった",
+          "ことにした",
+          "わけだった"
+        ],
+        "answer": 0,
+        "vi": "Đồng hồ báo thức không reo, suýt nữa thì tôi bị muộn."
+      },
+      {
+        "q": "危なかった。もう少しで大事な書類を捨てる（　）よ。",
+        "options": [
+          "ところに",
+          "ばかりだった",
+          "ところだった",
+          "ほどだった"
+        ],
+        "answer": 2,
+        "vi": "Nguy hiểm thật. Suýt nữa thì tôi vứt mất tài liệu quan trọng."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "もう",
+        "少しで",
+        "電車に",
+        "乗り遅れる"
+      ],
+      "star": 3,
+      "post": "ところだった。",
+      "vi": "Suýt nữa thì tôi bị lỡ tàu."
+    }
+  },
+  "n3-092": {
+    "drills": [
+      {
+        "q": "出かけようとしている（　）、友達が訪ねてきた。",
+        "options": [
+          "とたんに",
+          "ついでに",
+          "たびに",
+          "ところへ"
+        ],
+        "answer": 3,
+        "vi": "Đúng lúc tôi đang định ra ngoài thì bạn đến chơi."
+      },
+      {
+        "q": "ちょうどあなたの話をしていた（　）、本人が来た。",
+        "options": [
+          "ばかりに",
+          "ところに",
+          "たびに",
+          "くせに"
+        ],
+        "answer": 1,
+        "vi": "Đúng lúc đang nói chuyện về bạn thì chính bạn đến."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "ご飯を",
+        "食べている",
+        "ところに",
+        "友達から"
+      ],
+      "star": 0,
+      "post": "電話があった。",
+      "vi": "Đúng lúc đang ăn cơm thì có điện thoại của bạn gọi đến."
+    }
+  },
+  "n3-093": {
+    "drills": [
+      {
+        "q": "この歌は日本（　）、海外でも人気がある。",
+        "options": [
+          "にとって",
+          "として",
+          "に対して",
+          "はもちろん"
+        ],
+        "answer": 3,
+        "vi": "Bài hát này nổi tiếng ở Nhật là đương nhiên, mà ở nước ngoài cũng vậy."
+      },
+      {
+        "q": "彼女はピアノ（　）、バイオリンも上手に弾ける。",
+        "options": [
+          "にとって",
+          "はもちろん",
+          "について",
+          "によって"
+        ],
+        "answer": 1,
+        "vi": "Cô ấy chơi piano giỏi là đương nhiên, đến cả violin cũng chơi giỏi."
+      }
+    ],
+    "order": {
+      "pre": "その店は",
+      "parts": [
+        "土日",
+        "はもちろん",
+        "平日も",
+        "客で"
+      ],
+      "star": 1,
+      "post": "いっぱいだ。",
+      "vi": "Cửa hàng đó cuối tuần thì khỏi nói, ngày thường cũng đông nghịt khách."
+    }
+  },
+  "n3-094": {
+    "drills": [
+      {
+        "q": "彼は歌も歌え（　）、ダンスもできる。",
+        "options": [
+          "ても",
+          "ほど",
+          "ば",
+          "なら"
+        ],
+        "answer": 2,
+        "vi": "Anh ấy vừa hát được lại vừa nhảy được."
+      },
+      {
+        "q": "この町には海も（　）、山もある。",
+        "options": [
+          "あれば",
+          "あったら",
+          "あっても",
+          "あるなら"
+        ],
+        "answer": 0,
+        "vi": "Thị trấn này có biển mà cũng có núi."
+      }
+    ],
+    "order": {
+      "pre": "人生には",
+      "parts": [
+        "いい",
+        "ことも",
+        "あれば",
+        "悪い"
+      ],
+      "star": 2,
+      "post": "こともある。",
+      "vi": "Trong cuộc đời có chuyện tốt mà cũng có chuyện xấu."
+    }
+  },
+  "n3-095": {
+    "drills": [
+      {
+        "q": "忙しくて、昼ご飯を食べる時間（　）ない。",
+        "options": [
+          "こそ",
+          "さえ",
+          "ばかり",
+          "ほど"
+        ],
+        "answer": 1,
+        "vi": "Bận đến mức ngay cả thời gian ăn trưa cũng không có."
+      },
+      {
+        "q": "そんな簡単なことは、子どもで（　）知っている。",
+        "options": [
+          "こそ",
+          "なんか",
+          "ばかり",
+          "さえ"
+        ],
+        "answer": 3,
+        "vi": "Chuyện đơn giản như vậy thì ngay cả trẻ con cũng biết."
+      }
+    ],
+    "order": {
+      "pre": "疲れていて、",
+      "parts": [
+        "もう",
+        "立ち",
+        "上がる",
+        "力さえ"
+      ],
+      "star": 3,
+      "post": "残っていない。",
+      "vi": "Mệt đến mức ngay cả sức để đứng dậy cũng không còn."
+    }
+  },
+  "n3-096": {
+    "drills": [
+      {
+        "q": "この薬を飲み（　）すれば、すぐに治りますよ。",
+        "options": [
+          "さえ",
+          "こそ",
+          "ほど",
+          "ばかり"
+        ],
+        "answer": 0,
+        "vi": "Chỉ cần uống thuốc này là sẽ khỏi ngay."
+      },
+      {
+        "q": "道（　）わかれば、一人で行けます。",
+        "options": [
+          "こそ",
+          "なんか",
+          "さえ",
+          "ほど"
+        ],
+        "answer": 2,
+        "vi": "Chỉ cần biết đường là tôi có thể đi một mình."
+      }
+    ],
+    "order": {
+      "pre": "明日は",
+      "parts": [
+        "天気",
+        "さえ",
+        "よければ",
+        "山に"
+      ],
+      "star": 0,
+      "post": "登るつもりだ。",
+      "vi": "Ngày mai chỉ cần thời tiết đẹp là tôi định đi leo núi."
+    }
+  },
+  "n3-097": {
+    "drills": [
+      {
+        "q": "「どうぞよろしくお願いします。」「こちら（　）、よろしくお願いします。」",
+        "options": [
+          "こそ",
+          "さえ",
+          "ばかり",
+          "なんか"
+        ],
+        "answer": 0,
+        "vi": "\"Rất mong được giúp đỡ.\" \"Chính tôi mới là người mong được anh giúp đỡ.\""
+      },
+      {
+        "q": "去年は失敗したので、今年（　）絶対に試験に合格したい。",
+        "options": [
+          "さえ",
+          "なんか",
+          "こそ",
+          "ほど"
+        ],
+        "answer": 2,
+        "vi": "Năm ngoái đã trượt nên chính năm nay tôi nhất định muốn thi đỗ."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "苦しい",
+        "時こそ",
+        "笑顔を",
+        "忘れない"
+      ],
+      "star": 1,
+      "post": "ようにしたい。",
+      "vi": "Chính những lúc khó khăn, tôi muốn không quên nụ cười."
+    }
+  },
+  "n3-098": {
+    "drills": [
+      {
+        "q": "私（　）に、こんな難しい仕事ができるはずがない。",
+        "options": [
+          "こそ",
+          "さえ",
+          "ばかり",
+          "なんか"
+        ],
+        "answer": 3,
+        "vi": "Người như tôi thì không thể nào làm được công việc khó thế này."
+      },
+      {
+        "q": "あの二人が結婚する（　）、信じられない。",
+        "options": [
+          "なんか",
+          "なんて",
+          "こそ",
+          "さえ"
+        ],
+        "answer": 1,
+        "vi": "Hai người đó mà kết hôn ư, thật không thể tin được."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "一人で",
+        "海外旅行",
+        "なんて",
+        "無理"
+      ],
+      "star": 2,
+      "post": "だよ。",
+      "vi": "Đi du lịch nước ngoài một mình á, không thể được đâu."
+    }
+  },
+  "n3-099": {
+    "drills": [
+      {
+        "q": "値段が高い（　）、品質がいいとは限らない。",
+        "options": [
+          "からこそ",
+          "ばかりか",
+          "からといって",
+          "としたら"
+        ],
+        "answer": 2,
+        "vi": "Không phải cứ giá cao là chất lượng tốt."
+      },
+      {
+        "q": "少し失敗した（　）、あきらめてはいけない。",
+        "options": [
+          "からといって",
+          "おかげで",
+          "くせに",
+          "からこそ"
+        ],
+        "answer": 0,
+        "vi": "Không thể chỉ vì thất bại một chút mà bỏ cuộc."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "忙しい",
+        "からといって",
+        "食事を",
+        "抜くのは"
+      ],
+      "star": 3,
+      "post": "よくない。",
+      "vi": "Không thể vì bận mà bỏ bữa, như vậy không tốt."
+    }
+  },
+  "n3-100": {
+    "drills": [
+      {
+        "q": "去年（　）、今年は雨が少ない。",
+        "options": [
+          "にとって",
+          "に比べて",
+          "について",
+          "として"
+        ],
+        "answer": 1,
+        "vi": "So với năm ngoái, năm nay ít mưa."
+      },
+      {
+        "q": "都会（　）、田舎は物価が安い。",
+        "options": [
+          "にとって",
+          "として",
+          "によって",
+          "に比べて"
+        ],
+        "answer": 3,
+        "vi": "So với thành phố, ở nông thôn giá cả rẻ hơn."
+      }
+    ],
+    "order": {
+      "pre": "この町は",
+      "parts": [
+        "十年前",
+        "に比べて",
+        "ずいぶん",
+        "にぎやかに"
+      ],
+      "star": 0,
+      "post": "なった。",
+      "vi": "So với mười năm trước, thị trấn này đã nhộn nhịp hơn nhiều."
+    }
+  },
+  "n3-101": {
+    "drills": [
+      {
+        "q": "強い風（　）、雨も降ってきた。",
+        "options": [
+          "に比べて",
+          "に加えて",
+          "に対して",
+          "にとって"
+        ],
+        "answer": 1,
+        "vi": "Thêm vào gió mạnh, trời còn bắt đầu mưa."
+      },
+      {
+        "q": "彼は英語（　）、フランス語も話せる。",
+        "options": [
+          "について",
+          "によって",
+          "にとって",
+          "に加えて"
+        ],
+        "answer": 3,
+        "vi": "Ngoài tiếng Anh, anh ấy còn nói được cả tiếng Pháp."
+      }
+    ],
+    "order": {
+      "pre": "この仕事は",
+      "parts": [
+        "給料が",
+        "安い",
+        "のに加えて",
+        "休みも"
+      ],
+      "star": 1,
+      "post": "少ない。",
+      "vi": "Công việc này lương đã thấp, thêm vào đó ngày nghỉ cũng ít."
+    }
+  },
+  "n3-102": {
+    "drills": [
+      {
+        "q": "この件（　）、何か質問はありますか。",
+        "options": [
+          "に関して",
+          "にとって",
+          "によって",
+          "として"
+        ],
+        "answer": 0,
+        "vi": "Liên quan đến vấn đề này, có ai có câu hỏi gì không?"
+      },
+      {
+        "q": "環境問題（　）本を何冊か読んだ。",
+        "options": [
+          "に関して",
+          "にとって",
+          "に関する",
+          "によって"
+        ],
+        "answer": 2,
+        "vi": "Tôi đã đọc vài cuốn sách liên quan đến vấn đề môi trường."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "事故の",
+        "原因",
+        "に関して",
+        "詳しく"
+      ],
+      "star": 2,
+      "post": "調査が行われた。",
+      "vi": "Một cuộc điều tra chi tiết liên quan đến nguyên nhân vụ tai nạn đã được tiến hành."
+    }
+  },
+  "n3-103": {
+    "drills": [
+      {
+        "q": "友人（　）、今の妻と知り合った。",
+        "options": [
+          "にとって",
+          "について",
+          "として",
+          "を通して"
+        ],
+        "answer": 3,
+        "vi": "Thông qua một người bạn, tôi đã quen người vợ hiện tại."
+      },
+      {
+        "q": "この地域は一年（　）暖かい。",
+        "options": [
+          "にとって",
+          "を通じて",
+          "によって",
+          "に対して"
+        ],
+        "answer": 1,
+        "vi": "Vùng này ấm áp quanh năm."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "インターネット",
+        "を通じて",
+        "世界中の",
+        "人と"
+      ],
+      "star": 3,
+      "post": "つながることができる。",
+      "vi": "Thông qua Internet, ta có thể kết nối với mọi người trên khắp thế giới."
+    }
+  },
+  "n3-104": {
+    "drills": [
+      {
+        "q": "経済の発展（　）、人々の生活も豊かになった。",
+        "options": [
+          "に対して",
+          "にとって",
+          "とともに",
+          "について"
+        ],
+        "answer": 2,
+        "vi": "Cùng với sự phát triển kinh tế, cuộc sống của người dân cũng sung túc hơn."
+      },
+      {
+        "q": "家族（　）、新しい年を迎えた。",
+        "options": [
+          "とともに",
+          "にとって",
+          "として",
+          "について"
+        ],
+        "answer": 0,
+        "vi": "Tôi đã đón năm mới cùng với gia đình."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "春の",
+        "訪れ",
+        "とともに",
+        "桜が"
+      ],
+      "star": 0,
+      "post": "咲き始めた。",
+      "vi": "Cùng với mùa xuân đến, hoa anh đào bắt đầu nở."
+    }
+  },
+  "n3-105": {
+    "drills": [
+      {
+        "q": "この店の料理は値段の（　）、量が多い。",
+        "options": [
+          "せいで",
+          "ために",
+          "わりに",
+          "たびに"
+        ],
+        "answer": 2,
+        "vi": "Món ăn ở quán này so với giá tiền thì khá nhiều."
+      },
+      {
+        "q": "彼女はよく食べる（　）、太らない。",
+        "options": [
+          "わりに",
+          "ことに",
+          "ついでに",
+          "たびに"
+        ],
+        "answer": 0,
+        "vi": "Cô ấy ăn nhiều vậy mà không béo."
+      }
+    ],
+    "order": {
+      "pre": "この映画は",
+      "parts": [
+        "評判が",
+        "いい",
+        "わりには",
+        "あまり"
+      ],
+      "star": 1,
+      "post": "おもしろくなかった。",
+      "vi": "Bộ phim này so với lời khen thì không hay lắm."
+    }
+  },
+  "n3-106": {
+    "drills": [
+      {
+        "q": "このまま雨が続くと、川の水があふれる（　）。",
+        "options": [
+          "ようにする",
+          "おそれがある",
+          "ことにする",
+          "ばかりだ"
+        ],
+        "answer": 1,
+        "vi": "Nếu mưa cứ tiếp tục thế này, có nguy cơ nước sông sẽ tràn."
+      },
+      {
+        "q": "この薬は、副作用の（　）。",
+        "options": [
+          "おそれる",
+          "わけがある",
+          "はずがある",
+          "おそれがある"
+        ],
+        "answer": 3,
+        "vi": "Thuốc này có nguy cơ gây tác dụng phụ."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "明日は",
+        "大雪に",
+        "なる",
+        "おそれが"
+      ],
+      "star": 2,
+      "post": "あります。",
+      "vi": "Ngày mai có nguy cơ tuyết rơi dày."
+    }
+  },
+  "n3-107": {
+    "drills": [
+      {
+        "q": "もし宝くじが当たった（　）、何に使いますか。",
+        "options": [
+          "としたら",
+          "とたん",
+          "ばかりに",
+          "くせに"
+        ],
+        "answer": 0,
+        "vi": "Nếu giả sử trúng xổ số, bạn sẽ dùng tiền vào việc gì?"
+      },
+      {
+        "q": "彼の話が本当だ（　）、大変なことになる。",
+        "options": [
+          "ところ",
+          "とたん",
+          "とすれば",
+          "まま"
+        ],
+        "answer": 2,
+        "vi": "Nếu giả sử câu chuyện của anh ta là thật thì sẽ thành chuyện lớn."
+      }
+    ],
+    "order": {
+      "pre": "もし",
+      "parts": [
+        "生まれ",
+        "変われる",
+        "としたら",
+        "何に"
+      ],
+      "star": 3,
+      "post": "なりたいですか。",
+      "vi": "Nếu giả sử được sinh ra lần nữa, bạn muốn trở thành gì?"
+    }
+  },
+  "n3-108": {
+    "drills": [
+      {
+        "q": "今日の会議、何時からだった（　）。",
+        "options": [
+          "もの",
+          "ほど",
+          "ばかり",
+          "っけ"
+        ],
+        "answer": 3,
+        "vi": "Cuộc họp hôm nay bắt đầu lúc mấy giờ nhỉ?"
+      },
+      {
+        "q": "あの人の名前、何だ（　）。",
+        "options": [
+          "もん",
+          "っけ",
+          "ほど",
+          "だけ"
+        ],
+        "answer": 1,
+        "vi": "Tên người đó là gì nhỉ?"
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "山田さんの",
+        "誕生日",
+        "いつ",
+        "だっけ"
+      ],
+      "star": 0,
+      "post": "。",
+      "vi": "Sinh nhật anh Yamada là ngày nào nhỉ?"
+    }
+  },
+  "n3-109": {
+    "drills": [
+      {
+        "q": "昨日あまり寝ていないので、眠くて（　）。",
+        "options": [
+          "ほしい",
+          "もらえない",
+          "かまわない",
+          "しょうがない"
+        ],
+        "answer": 3,
+        "vi": "Hôm qua ngủ ít nên tôi buồn ngủ không chịu nổi."
+      },
+      {
+        "q": "一人で外国に住んでいると、家族に会いたくて（　）。",
+        "options": [
+          "かまわない",
+          "たまらない",
+          "ほしい",
+          "おかない"
+        ],
+        "answer": 1,
+        "vi": "Sống một mình ở nước ngoài, tôi nhớ gia đình vô cùng."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "試験に",
+        "合格して",
+        "うれしくて",
+        "しょうがない"
+      ],
+      "star": 1,
+      "post": "。",
+      "vi": "Thi đỗ nên tôi vui không tả xiết."
+    }
+  },
+  "n3-110": {
+    "drills": [
+      {
+        "q": "雨の中でサッカーをしたので、服が泥（　）になった。",
+        "options": [
+          "っぽい",
+          "がち",
+          "だらけ",
+          "気味"
+        ],
+        "answer": 2,
+        "vi": "Chơi bóng đá dưới mưa nên quần áo dính đầy bùn."
+      },
+      {
+        "q": "彼の作文は間違い（　）で、読みにくい。",
+        "options": [
+          "だらけ",
+          "がち",
+          "っぽい",
+          "気味"
+        ],
+        "answer": 0,
+        "vi": "Bài văn của cậu ấy toàn lỗi nên khó đọc."
+      }
+    ],
+    "order": {
+      "pre": "弟は",
+      "parts": [
+        "顔が",
+        "傷だらけに",
+        "なって",
+        "帰って"
+      ],
+      "star": 2,
+      "post": "きた。",
+      "vi": "Em trai tôi trở về với khuôn mặt đầy vết thương."
+    }
+  },
+  "n3-111": {
+    "drills": [
+      {
+        "q": "読み（　）の本が机の上に置いてある。",
+        "options": [
+          "がち",
+          "かけ",
+          "気味",
+          "っぽい"
+        ],
+        "answer": 1,
+        "vi": "Cuốn sách đang đọc dở được đặt trên bàn."
+      },
+      {
+        "q": "彼は何か言い（　）て、途中でやめた。",
+        "options": [
+          "がち",
+          "っぽく",
+          "ばかり",
+          "かけ"
+        ],
+        "answer": 3,
+        "vi": "Anh ấy định nói gì đó rồi bỏ dở giữa chừng."
+      }
+    ],
+    "order": {
+      "pre": "",
+      "parts": [
+        "書き",
+        "かけの",
+        "手紙が",
+        "机の"
+      ],
+      "star": 3,
+      "post": "上に残っていた。",
+      "vi": "Lá thư đang viết dở vẫn còn nằm trên bàn."
+    }
+  },
+  "n3-112": {
+    "drills": [
+      {
+        "q": "こんなにたくさんの料理は、一人では食べ（　）。",
+        "options": [
+          "きれない",
+          "かけない",
+          "がちだ",
+          "気味だ"
+        ],
+        "answer": 0,
+        "vi": "Nhiều món thế này thì một mình không thể ăn hết."
+      },
+      {
+        "q": "マラソンで四十二キロを最後まで走り（　）。",
+        "options": [
+          "かけた",
+          "がちだった",
+          "きった",
+          "っぽかった"
+        ],
+        "answer": 2,
+        "vi": "Tôi đã chạy hết 42 km marathon đến cùng."
+      }
+    ],
+    "order": {
+      "pre": "店の前には",
+      "parts": [
+        "数え",
+        "きれない",
+        "ほどの",
+        "人が"
+      ],
+      "star": 0,
+      "post": "並んでいた。",
+      "vi": "Trước cửa hàng có vô số người xếp hàng, đếm không xuể."
+    }
+  },
+  "n3-113": {
+    "drills": [
+      {
+        "q": "有名な大学を出た人が、必ず仕事ができる（　）。",
+        "options": [
+          "とは限らない",
+          "わけにはいかない",
+          "ようにする",
+          "ことにする"
+        ],
+        "answer": 0,
+        "vi": "Người tốt nghiệp đại học danh tiếng chưa chắc đã làm việc giỏi."
+      },
+      {
+        "q": "新しいものがいつもいい（　）。",
+        "options": [
+          "ことにする",
+          "ばかりだ",
+          "とは限らない",
+          "おそれがある"
+        ],
+        "answer": 2,
+        "vi": "Đồ mới chưa chắc lúc nào cũng tốt."
+      }
+    ],
+    "order": {
+      "pre": "先生の言うことが",
+      "parts": [
+        "いつも",
+        "正しい",
+        "とは",
+        "限らない"
+      ],
+      "star": 1,
+      "post": "。",
+      "vi": "Lời thầy nói chưa chắc lúc nào cũng đúng."
+    }
+  },
+  "n3-114": {
+    "drills": [
+      {
+        "q": "一晩中ゲームをしていたら、明日眠くなる（　）。",
+        "options": [
+          "ことにする",
+          "ようにする",
+          "わけにはいかない",
+          "に決まっている"
+        ],
+        "answer": 3,
+        "vi": "Chơi game suốt đêm thì chắc chắn mai sẽ buồn ngủ."
+      },
+      {
+        "q": "そんな高い店、学生の私に払えない（　）じゃない。",
+        "options": [
+          "ことにする",
+          "に決まってる",
+          "ばかり",
+          "ようにする"
+        ],
+        "answer": 1,
+        "vi": "Quán đắt như vậy thì sinh viên như tôi đương nhiên là không trả nổi rồi."
+      }
+    ],
+    "order": {
+      "pre": "あんなに",
+      "parts": [
+        "練習した",
+        "のだから",
+        "合格するに",
+        "決まって"
+      ],
+      "star": 2,
+      "post": "いる。",
+      "vi": "Đã luyện tập nhiều như thế thì chắc chắn sẽ đỗ."
+    }
+  },
+  "n3-115": {
+    "drills": [
+      {
+        "q": "一人暮らしは自由な（　）、寂しいこともある。",
+        "options": [
+          "ために",
+          "おかげで",
+          "反面",
+          "ついでに"
+        ],
+        "answer": 2,
+        "vi": "Sống một mình thì tự do, nhưng mặt khác cũng có lúc cô đơn."
+      },
+      {
+        "q": "この仕事は給料が高い（　）、休みが少ない。",
+        "options": [
+          "反面",
+          "うえに",
+          "おかげで",
+          "ばかりか"
+        ],
+        "answer": 0,
+        "vi": "Công việc này lương cao, nhưng mặt khác ngày nghỉ lại ít."
+      }
+    ],
+    "order": {
+      "pre": "都会の生活は",
+      "parts": [
+        "便利",
+        "である",
+        "反面",
+        "ストレスも"
+      ],
+      "star": 3,
+      "post": "多い。",
+      "vi": "Cuộc sống đô thị tiện lợi, nhưng mặt khác cũng nhiều căng thẳng."
+    }
+  }
+}
