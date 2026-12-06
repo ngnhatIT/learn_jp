@@ -38,7 +38,13 @@ Người học bật/tắt furigana bằng nút ふ ở thanh bên (trên điệ
 ## Triển khai
 Thư mục `site/` là toàn bộ website — đưa lên GitHub Pages, Netlify, Cloudflare Pages… là chạy.
 
-Bản chính chạy tại https://ngnhatit.github.io/learn_jp/ — mỗi lần push lên `main`, workflow `.github/workflows/pages.yml` chạy test rồi đăng thư mục `site/` lên GitHub Pages.
+Bản chính chạy tại https://ngnhatit.github.io/learn_jp/, đăng từ nhánh `gh-pages` (chỉ chứa nội dung thư mục `site/`). Sau khi commit lên `main`, cập nhật trang bằng:
+
+```bash
+git subtree split --prefix site -b gh-pages && git push origin gh-pages
+```
+
+Workflow `.github/workflows/pages.yml` (chạy test rồi đăng `site/` mỗi lần push lên `main`) đã có sẵn nhưng hiện chưa chạy được vì GitHub Actions của tài khoản đang bị khoá. Khi Actions chạy lại, vào Settings › Pages chọn Source là "GitHub Actions" để dùng nó thay cho nhánh `gh-pages`.
 
 ## Lưu ý
 - Chính tả tiếng Việt được chuẩn hoá khi build (dấu kiểu cũ: hóa, thủy; âm Hán‑Việt dùng y: lý, kỳ).
