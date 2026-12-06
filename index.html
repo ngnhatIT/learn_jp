@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nihongo Michi — Học tiếng Nhật N5→N1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try { const t = JSON.parse(localStorage.getItem('nihongo-michi-v1') || '{}').theme; if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+  <a href="#/" class="brand"><span class="brand-jp" lang="ja">日本語の道</span><span class="brand-vi">Nihongo Michi</span></a>
+  <nav id="nav" aria-label="Mục chính">
+    <p class="nav-h">Mỗi ngày</p>
+    <a href="#/"><i lang="ja" aria-hidden="true">駅</i>Tổng quan</a>
+    <a href="#/plan"><i lang="ja" aria-hidden="true">道</i>Lộ trình</a>
+    <a href="#/learn"><i lang="ja" aria-hidden="true">学</i>Học hôm nay</a>
+    <a href="#/review"><i lang="ja" aria-hidden="true">復</i>Ôn tập<span class="badge due-badge" hidden></span></a>
+    <a href="#/mistakes"><i lang="ja" aria-hidden="true">誤</i>Sổ lỗi sai</a>
+    <p class="nav-h">Thư viện</p>
+    <a href="#/kana"><i lang="ja" aria-hidden="true">あ</i>Kana</a>
+    <a href="#/vocab/5"><i lang="ja" aria-hidden="true">語</i>Từ vựng</a>
+    <a href="#/kanji/5"><i lang="ja" aria-hidden="true">字</i>Kanji</a>
+    <a href="#/grammar/5"><i lang="ja" aria-hidden="true">文</i>Ngữ pháp</a>
+    <a href="#/reading/5"><i lang="ja" aria-hidden="true">読</i>Đọc hiểu</a>
+    <a href="#/listen/5"><i lang="ja" aria-hidden="true">聴</i>Nghe hiểu</a>
+    <a href="#/test/3"><i lang="ja" aria-hidden="true">試</i>Thi thử</a>
+  </nav>
+  <div class="side-tools">
+    <button class="theme-btn" id="furiBtn" type="button" aria-pressed="true" aria-label="Furigana (cách đọc trên kanji)"><span lang="ja" aria-hidden="true">ふ</span><span class="lbl"> Furigana</span></button>
+    <button class="theme-btn" id="themeBtn" type="button"></button>
+  </div>
+</aside>
+<div class="content">
+<main id="app" tabindex="-1"><p class="muted">Đang tải…</p></main>
+<footer class="foot">Dữ liệu: JLPT lists (J. Waller, CC BY), KANJIDIC2 (EDRDG, CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR), Unihan (Unicode License v3). <a href="#/about">Chi tiết nguồn</a></footer>
+</div>
+</div>
+<nav class="tabbar" aria-label="Điều hướng nhanh">
+  <a href="#/"><i lang="ja" aria-hidden="true">駅</i>Tổng quan</a>
+  <a href="#/learn"><i lang="ja" aria-hidden="true">学</i>Học</a>
+  <a href="#/review"><i lang="ja" aria-hidden="true">復</i>Ôn tập<span class="badge due-badge" hidden></span></a>
+  <button type="button" id="moreBtn" aria-expanded="false" aria-controls="nav"><i lang="ja" aria-hidden="true">本</i>Thư viện</button>
+</nav>
+<script type="module" src="app.js"></script>
+</body>
+</html>
